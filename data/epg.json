@@ -1,93 +1,9 @@
 {
-  "updatedAt": "2026-12-05T15:07:02.400633Z",
+  "updatedAt": "2026-12-05T23:45:52.152663Z",
   "channels": {
     "joj": {
       "name": "JOJ",
       "programmes": [
-        {
-          "start": "20261204230000 +0000",
-          "stop": "20261204233000 +0000",
-          "title": "Noviny TV JOJ",
-          "description": "",
-          "category": ""
-        },
-        {
-          "start": "20261204230000 +0000",
-          "stop": "20261204235000 +0000",
-          "title": "Hitler: Osudová príťažlivosť Nemecka",
-          "description": "S1 E3 — Smrt, zkáza a odkaz\nNěmecko - období po první světové válce. Ze světové velmoci se stal ponížený národ zmítající se v hospodářské krizi a strachu. Na scénu přichází Adolf Hitler a jeho nebezpečná iluze. Jeho metody jsou brutální. Nacistická ideologie proniká do každodenního života. Symboly, obrazy, hesla. vše slouží jedinému účelu - umlčet rozum a posílit poslušnost. Sledujte příběh o tom, jak propaganda a fanatismus ovládly celý národ a přivedly ho do nejničivější války v dějinách.",
-          "category": "Dokument"
-        },
-        {
-          "start": "20261204230500 +0000",
-          "stop": "20261204231500 +0000",
-          "title": "Zabi nudu!",
-          "description": "",
-          "category": "Pro Děti"
-        },
-        {
-          "start": "20261204231500 +0000",
-          "stop": "20261204232500 +0000",
-          "title": "Knihy od Stonožky",
-          "description": "Slovenská relácia (2021). Ponorte sa do sveta fantázie, nazrite na miesta, o ktorých ste ani nesnívali alebo sa naučte čosi nové s parádnymi knihami. Televízia Jojko vám prinesie tipy na pekné, užitočné či nové tituly. Deti sa zabavia a dospelí získajú cenné informácie o tom, ako čítať s deťmi a ako ich viesť k čítaniu. Knižka, to je kamoška.",
-          "category": ""
-        },
-        {
-          "start": "20261204232500 +0000",
-          "stop": "20261204234500 +0000",
-          "title": "Fidlivareška",
-          "description": "Haruľa Kde bolo, tam bolo, za tromi horami jabĺk, za tromi vŕškami z tvarohu, kde sa mak lial a mlieko sypalo bola raz jedna vareška. Táto vareška mala čarovnú moc a každý, kto ju stretol, v okamihu vedel variť. Verte či neverte, Fidlikanti ju na svojich cestách stretli a ona ich naučila variť skvelé tradičné slovenské dobroty. Pozorne sledujte a naučte sa ich spolu s nimi. Dobru chuť, fidli-fidli. Slovenská hudobno-náučná relácia, 2021. (do 12 rokov).",
-          "category": ""
-        },
-        {
-          "start": "20261204233000 +0000",
-          "stop": "20261204234000 +0000",
-          "title": "Šport",
-          "description": "",
-          "category": ""
-        },
-        {
-          "start": "20261204233500 +0000",
-          "stop": "20261205002000 +0000",
-          "title": "Kriminálka Kraj",
-          "description": "S1 E6 — Nemé priznanie\nKdyž policejní hlídka zadrží opilého řidiče, ukáže se, že má krev nejen na oblečení, ale i v kufru auta. Z testů DNA je zřejmé, že není jeho, a protože muž zarytě mlčí, musí Jano se Zuzanou zjistit, komu krev patří, a najít oběť. Policie zadrží řidiče, který se jí sám dobrovolně vydá do rukou. Je totálně namol a v jeho autě se najdou stopy lidské krve. Odmítá však jakkoli spolupracovat a vytrvale mlčí o tom, jak se krev do auta dostala. Vyšetřovatelé Jano a Zuzana musí zjistit, komu krev patří a co přesně se stalo. Celou situaci navíc zamotá exkluzivní papír, inkoust a exotická kočka. Kriminalisté Zuzana Vicenová a Jano Tesár vyšetřují závažné zločiny na Záhorí. Přináší zajímavé případy, v nichž závažné trestné činy... sice páchají obyčejní lidé, ale na jejich realizaci či zahlazení stop vynaloží mimořádnou námahu. Dv ojice vyšetřovatelů tak vždy stojí proti inteligentnímu pachateli. Kriminalisté Zuzana Vicenová a Jano Tesár přitom nejsou žádní superhrdinové, ale běžní lidé se svými osobními i pracovními problémy. Stejnými, jaké mají i oběti a pachatelé zločinů, které musí vypátrat a usvědčit. Zároveň nám dovolí nahlédnout i do soukromých životů hlavních hrdinů a jejich vztahů.",
-          "category": "Krimi"
-        },
-        {
-          "start": "20261204233500 +0000",
-          "stop": "20261205002500 +0000",
-          "title": "Profesionáli",
-          "description": "S7 E4 — Důkaz\nNadporučík Miki Hric se s ostatními vsadí, že sbalí majorku Riu Demovič. O radu, jak to udělat, se obrátí na toho nejpovolanějšího - hospodského Miňa, jejího bývalého manžela. Ve hře jsou velké peníze, ale kdo je získá, je nakonec překvapením i pro samotného Miňa.",
-          "category": "Komedie"
-        },
-        {
-          "start": "20261204234000 +0000",
-          "stop": "20261204235000 +0000",
-          "title": "Najlepšie počasie",
-          "description": "",
-          "category": ""
-        },
-        {
-          "start": "20261204234500 +0000",
-          "stop": "20261205000500 +0000",
-          "title": "Tani tani s Nely",
-          "description": "Slovenská náučno-zábavná relácia (2019). Roztancujte sa s nami v novej zábavnej relácii! Tanečníčka Nely vás naučí základné kroky rôznych tancov. Dozviete sa, ako bojovať s trémou, prečo je dôležitý pitný režim, čo všetko urobí vaše vystúpenie výnimočným, alebo aké sú rôzne národné tance. Zaspievajte si a zatancujte na veselé pesničky exkluzívne na TV JOJKO.",
-          "category": ""
-        },
-        {
-          "start": "20261204235000 +0000",
-          "stop": "20261205001500 +0000",
-          "title": "Krimi",
-          "description": "",
-          "category": ""
-        },
-        {
-          "start": "20261204235000 +0000",
-          "stop": "20261205003500 +0000",
-          "title": "Príbehy dvoch sestier",
-          "description": "(Tale of two sisters) Kráľovná Alžbeta II. a Margaréta Britský dokumentárny seriál (2018). Alžbeta II. a jej mladšia sestra, princezná Margaréta, boli výrazne odlišné osobnosti, no každá z nich zohrala významnú úlohu v dejinách britskej monarchie. Alžbeta, staršia a vážnejšia, sa po abdikácii strýka a smrti otca stala kráľovnou - symbolom stability a kontinuity počas vyše siedmich desaťročí. Margaréta svojím temperamentom, umeleckými záľubami a výrazným spoločenským štýlom predstavovala slobodnejší, často aj kontroverznejší obraz kráľovskej rodiny. Ich puto bolo silné, hoci... poznačené rozdielnymi životnými úlohami a očakávaniami, ktoré na ne kládol osud aj spoločnosť.",
-          "category": ""
-        },
         {
           "start": "20261205000500 +0000",
           "stop": "20261205022500 +0000",
@@ -13086,34 +13002,6 @@
       "name": "Markíza",
       "programmes": [
         {
-          "start": "20261204231500 +0000",
-          "stop": "20261204235500 +0000",
-          "title": "Kosti",
-          "description": "S4 E15 — Kost, která pěnila\nPod skálou je nalezeno tělo prodejce aut. Při zkoumání ostatků začne z těla vycházet pěna, která rozkládá kosti. Doktorka Brennanová se obává, že dříve, než stačí tělo prozkoumat, důkazy o vraždě zmizí.. Novomanželé objeví při bungee jumpingu pod skálou mrtvolu muže. Tým Jeffersonova institutu zjistí, že muž byl udeřen do nosu a krvácel do čelistních oblouků. Při zkoumání jeho ostatků se v těle začne tvořit pěna, která rozkládá kosti oběti. Tým se obává, že přijde o důkazy dřív, než stačí tělo prozkoumat. Když na tělo zamíří světelnou lupu, vychází z něj plynný vodík - a mrtvola vzplane. Tým přijde na to, že kosti rozkládá kyselina fluorovodíková, kterou obsahují prostředky na čištění kovů.... Na hrudní kosti se podaří objevit smrtelné zranění způsobené nějakým nástrojem, které perforovalo pá teř... Podle zubů identifikují v mrtvole Alexe Newcomba, který pracoval jako prodejce aut ve firmě Jungle Jima. V téže firmě pracuje také Alexův bratr Chet, který má nemocné ledviny. Chetovi se v práci moc nedaří a stará se o něj jeho žena Vanessa, která je švadlenou. Chet sdělí doktorce Temperance Brennanové a agentovi Seeleymu Boothovi, že se jeho bratr s majitelem pohádal. Když Kůstka a Booth později hovoří s majitelem Jungle Jimem, ten prohlásí, že Alex byl jeho nejlepším prodejcem. Ze záhadných důvodů ale náhle spadl z prvního místa v počtu prodaných aut na třetí. Jungle Jim mu dal výpověď a Alex nastoupil do obchodu s automobily hned naproti, který patří bratrům Shiraziovým. Buddy Shirazi informuje Bootha, že Alex chtěl, aby přijali také jeho bratra Cheta. Kvůli jeho nemoci to však Shiraziovi odmítli... Záhy vyjde najevo, že ten večer, kdy byl Alex zavražděn, byl v místním striptérském klubu a popral se tam s Buddym Shirazim. Buddy poté přizná, že mu dal do zubů, protože mu Alex ukradl klienta. Opilý Alex prý potom jel za Jungle Jimem..",
-          "category": "Komedie"
-        },
-        {
-          "start": "20261204231500 +0000",
-          "stop": "20261205001000 +0000",
-          "title": "Horná Dolná",
-          "description": "S12 E11\nChlpáči sa rozhodnú dať znovu dohromady kapelu a prizvú aj známeho rodáka - rockera Joža Sliackeho. Keď Jožo dorazí, všetci ostanú veľmi prekvapení.",
-          "category": "Komedie"
-        },
-        {
-          "start": "20261204232500 +0000",
-          "stop": "20261205010500 +0000",
-          "title": "Dvojitá hra",
-          "description": "CIA se nebojí dělat věci, které by někdy dělat neměla. Hlavní hrdina, agent Harris, to ví, ale když se do médií dostane informace o nepovedeném mučení, které skončilo velmi špatně, zjistí, že jeho nadřízení chtějí na něj vše svalit. Agent CIA Harris vyslýchá vězně během ilegálních operací. Jedna akce se ošklivě zvrtne, když zemře Harrisův šéf Bill i jeho vyslýchaný Omar. Vina je neprávem svalená na Harrise, který se dá na útěk. Tým agentů, kteří byli pověřeni jeho dopadením, však začne zpochybňovat příkazy svých nadřízených i sebe navzájem. Jsou připraveni spojit se s Harrisem, aby zjistili skutečnou pravdu, ale jejich velitel Olsen má v týmu loajálního agenta, který je připraven odmítání rozkazů zatrhnout.",
-          "category": "Akční"
-        },
-        {
-          "start": "20261204235500 +0000",
-          "stop": "20261205004000 +0000",
-          "title": "Vraždy v Kitzbühele",
-          "description": "S18 E9 — Opuštěná v horách\nHannes čelí konkurencii, keď sa v Kitzbüheli otvorí nové špičkové reštauračné zariadenie 6 Senses. Prevádzkuje ho mladý tím okolo šéfkuchára Marca Kupku, ktorý je však čoskoro nájdený zavraždený. Krátko nato je zastrelený aj jeho kolega Gerhard Ortner. Spočiatku všetko nasvedčuje intrigám v tíme, no tímu SOKO je jasné: vrah koná tak precízne, že musí byť profesionál. Počas pátrania po neznámom sa aj Lukas a Nina ocitajú v nebezpečenstve.",
-          "category": "Akční"
-        },
-        {
           "start": "20261205001000 +0000",
           "stop": "20261205010000 +0000",
           "title": "Aj múdry schybí",
@@ -13261,13 +13149,6 @@
           "category": "Komedie"
         },
         {
-          "start": "20261205070000 +0000",
-          "stop": "20261205080000 +0000",
-          "title": "No Data",
-          "description": "https://iptv-epg.org/help",
-          "category": ""
-        },
-        {
           "start": "20261205070500 +0000",
           "stop": "20261205075000 +0000",
           "title": "Zmiznutí a zabití",
@@ -13282,13 +13163,6 @@
           "category": "Krimi"
         },
         {
-          "start": "20261205080000 +0000",
-          "stop": "20261205090000 +0000",
-          "title": "No Data",
-          "description": "https://iptv-epg.org/help",
-          "category": ""
-        },
-        {
           "start": "20261205081500 +0000",
           "stop": "20261205092500 +0000",
           "title": "Pán profesor",
@@ -13301,13 +13175,6 @@
           "title": "Špecialisti",
           "description": "S1 E220 — Temná triáda\nKdyž milionář Borovička a jeho syn beze stopy zmizí, vypadá vše nejdříve jako obyčejný únos. Specialisté ale začnou rozkrývat, že počátky tohoto zločinu leží více než desetiletí zpět. Keď milionár Borovička a jeho syn Milan bez stopy zmiznú, vyzerá všetko od začiatku ako obyčajný únos. Milanovi sa podarí utiecť a kriminalisti vidia šancu nájsť úkryt únoscov. Milan ale dostal silné sedatíva a nemôže si na nič spomenúť. Pri rekonštrukcii udalostí vychádza najavo stále viac detailov o bezohľadnosti Milanovho uneseného otca, ktoré nakoniec ukazujú zločin v úplne novom svetle. Špecialisti najskôr podozrievajú recidivistu Zíka, ktorý pred jedenástimi rokmi uniesol Borovičkove... deti, Milana a jeho sestru. Ten je ale stále vo väzení a popiera, že by mal vtedy komplica. Tím rozpl etá klbko krehkých osobných vzťahov a hrá o čas.",
           "category": "Krimi"
-        },
-        {
-          "start": "20261205090000 +0000",
-          "stop": "20261205100000 +0000",
-          "title": "No Data",
-          "description": "https://iptv-epg.org/help",
-          "category": ""
         },
         {
           "start": "20261205092000 +0000",
@@ -13331,13 +13198,6 @@
           "category": "Krimi"
         },
         {
-          "start": "20261205100000 +0000",
-          "stop": "20261205110000 +0000",
-          "title": "No Data",
-          "description": "https://iptv-epg.org/help",
-          "category": ""
-        },
-        {
           "start": "20261205102000 +0000",
           "stop": "20261205124000 +0000",
           "title": "SuperStar",
@@ -13359,13 +13219,6 @@
           "category": "Krimi"
         },
         {
-          "start": "20261205110000 +0000",
-          "stop": "20261205120000 +0000",
-          "title": "No Data",
-          "description": "https://iptv-epg.org/help",
-          "category": ""
-        },
-        {
           "start": "20261205120000 +0000",
           "stop": "20261205131000 +0000",
           "title": "NCIS - Námorný vyšetrovací úrad",
@@ -13373,24 +13226,10 @@
           "category": "Akční"
         },
         {
-          "start": "20261205120000 +0000",
-          "stop": "20261205130000 +0000",
-          "title": "No Data",
-          "description": "https://iptv-epg.org/help",
-          "category": ""
-        },
-        {
           "start": "20261205124000 +0000",
           "stop": "20261205143000 +0000",
           "title": "Hurikán",
           "description": "Zábavná šou. Smršť nezabudnuteľnej televíznej zábavy s Petrom Marcinom a Andym Krausom!\\nLegendárna televízna šou, ktorá bola akýmsi prirodzeným pokračovaním obľúbeného Uragánu, z ktorej vzišiel napríklad aj azda najznámejší internacionálny, nedobrovoľne vtipný tandem, ktorý tvoria Slovák ako repa František Stromokocúr a jeho štíhlejšie maďarské druhé ja László Komárom! Okrem nekorunovaných majstrov skvelej televíznej zábavy Petra Marcina a Andyho Krausa divákov vtedy i dnes teší i množstvo zaujímavých... hostí z radov celebrít v zvyčajných i nezvyčajných úlohách..",
-          "category": ""
-        },
-        {
-          "start": "20261205130000 +0000",
-          "stop": "20261205140000 +0000",
-          "title": "No Data",
-          "description": "https://iptv-epg.org/help",
           "category": ""
         },
         {
@@ -13408,13 +13247,6 @@
           "category": "Pohádka"
         },
         {
-          "start": "20261205140000 +0000",
-          "stop": "20261205150000 +0000",
-          "title": "No Data",
-          "description": "https://iptv-epg.org/help",
-          "category": ""
-        },
-        {
           "start": "20261205142000 +0000",
           "stop": "20261205151500 +0000",
           "title": "Polícia Chicago",
@@ -13427,13 +13259,6 @@
           "title": "Horná Dolná",
           "description": "S6 E4\nErika dostane skvelý nápad - zorganizuje hromadnú stanovačku.",
           "category": "Komedie"
-        },
-        {
-          "start": "20261205150000 +0000",
-          "stop": "20261205160000 +0000",
-          "title": "No Data",
-          "description": "https://iptv-epg.org/help",
-          "category": ""
         },
         {
           "start": "20261205151500 +0000",
@@ -13464,25 +13289,11 @@
           "category": "Akční"
         },
         {
-          "start": "20261205160000 +0000",
-          "stop": "20261205170000 +0000",
-          "title": "No Data",
-          "description": "https://iptv-epg.org/help",
-          "category": ""
-        },
-        {
           "start": "20261205161000 +0000",
           "stop": "20261205172000 +0000",
           "title": "Horná Dolná",
           "description": "S6 E6\nHranice národného parku sa majú posúvať. Chce doň patriť Horná, lenže aj Dolná.",
           "category": "Komedie"
-        },
-        {
-          "start": "20261205170000 +0000",
-          "stop": "20261205180000 +0000",
-          "title": "No Data",
-          "description": "https://iptv-epg.org/help",
-          "category": ""
         },
         {
           "start": "20261205170500 +0000",
@@ -13527,13 +13338,6 @@
           "category": ""
         },
         {
-          "start": "20261205180000 +0000",
-          "stop": "20261205190000 +0000",
-          "title": "No Data",
-          "description": "https://iptv-epg.org/help",
-          "category": ""
-        },
-        {
           "start": "20261205185500 +0000",
           "stop": "20261205195000 +0000",
           "title": "Bez stopy",
@@ -13552,13 +13356,6 @@
           "stop": "20261205191500 +0000",
           "title": "Počasie",
           "description": "Aktuálna predpoveď počasia na najbližšie dni.",
-          "category": ""
-        },
-        {
-          "start": "20261205190000 +0000",
-          "stop": "20261205200000 +0000",
-          "title": "No Data",
-          "description": "https://iptv-epg.org/help",
           "category": ""
         },
         {
@@ -13604,13 +13401,6 @@
           "category": "Krimi"
         },
         {
-          "start": "20261205200000 +0000",
-          "stop": "20261205210000 +0000",
-          "title": "No Data",
-          "description": "https://iptv-epg.org/help",
-          "category": ""
-        },
-        {
           "start": "20261205200500 +0000",
           "stop": "20261205204000 +0000",
           "title": "Susedia",
@@ -13630,13 +13420,6 @@
           "title": "Špecialisti",
           "description": "S1 E220 — Temná triáda\nKdyž milionář Borovička a jeho syn beze stopy zmizí, vypadá vše nejdříve jako obyčejný únos. Specialisté ale začnou rozkrývat, že počátky tohoto zločinu leží více než desetiletí zpět. Keď milionár Borovička a jeho syn Milan bez stopy zmiznú, vyzerá všetko od začiatku ako obyčajný únos. Milanovi sa podarí utiecť a kriminalisti vidia šancu nájsť úkryt únoscov. Milan ale dostal silné sedatíva a nemôže si na nič spomenúť. Pri rekonštrukcii udalostí vychádza najavo stále viac detailov o bezohľadnosti Milanovho uneseného otca, ktoré nakoniec ukazujú zločin v úplne novom svetle. Špecialisti najskôr podozrievajú recidivistu Zíka, ktorý pred jedenástimi rokmi uniesol Borovičkove... deti, Milana a jeho sestru. Ten je ale stále vo väzení a popiera, že by mal vtedy komplica. Tím rozpl etá klbko krehkých osobných vzťahov a hrá o čas.",
           "category": "Krimi"
-        },
-        {
-          "start": "20261205210000 +0000",
-          "stop": "20261205220000 +0000",
-          "title": "No Data",
-          "description": "https://iptv-epg.org/help",
-          "category": ""
         },
         {
           "start": "20261205211500 +0000",
@@ -13665,13 +13448,6 @@
           "title": "Zmiznutí a zabití",
           "description": "",
           "category": "Dokument"
-        },
-        {
-          "start": "20261205220000 +0000",
-          "stop": "20261205230000 +0000",
-          "title": "No Data",
-          "description": "https://iptv-epg.org/help",
-          "category": ""
         },
         {
           "start": "20261205225500 +0000",
@@ -15151,6 +14927,13 @@
           "category": "Krimi"
         },
         {
+          "start": "20261208070000 +0000",
+          "stop": "20261208080000 +0000",
+          "title": "No Data",
+          "description": "https://iptv-epg.org/help",
+          "category": ""
+        },
+        {
           "start": "20261208070500 +0000",
           "stop": "20261208075000 +0000",
           "title": "Vraždy v Kitzbühele",
@@ -15186,6 +14969,13 @@
           "category": "Komedie"
         },
         {
+          "start": "20261208080000 +0000",
+          "stop": "20261208090000 +0000",
+          "title": "No Data",
+          "description": "https://iptv-epg.org/help",
+          "category": ""
+        },
+        {
           "start": "20261208083000 +0000",
           "stop": "20261208091000 +0000",
           "title": "Susedia",
@@ -15198,6 +14988,13 @@
           "title": "NCIS - Námorný vyšetrovací úrad",
           "description": "S4 E16 — Dead Man Walking\nPoručík Sanders, který pracuje pro Mezinárodní organizaci pro atomovou energii, navštívil elektrárnu v Brazílii. Poté jeho dozimetr naměřil smrtelné hodnoty. Jeho kolegové se zprvu domnívali, že jde pouze o otravu z jídla, neboť oni byli v Brazílii s ním a zasaženi radiací nebyli.. Poručík Sanders žádá Gibbse, aby vyřešil jeho vraždu. Byl totiž zasažen radiací. Sanders pracuje pro Mezinárodní organizaci pro atomovou energii a poté, co navštívil elektrárnu v Brazílii, jeho dozimetr naměřil smrtelné hodnoty. Jeho kolegové, Mark Sadowski a Diane Russio, kteří tam byli s ním a nic se jim nestalo, se zprvu domnívali, že Sanders má otravu z jídla. NCIS ale zjistí, že se jedná o otravu thaliem, a došlo k ní zhruba před 72 hodinami. Ziva má za úkol tuto dobu v životě poručíka... Sanderse zmapovat.",
           "category": "Akční"
+        },
+        {
+          "start": "20261208090000 +0000",
+          "stop": "20261208100000 +0000",
+          "title": "No Data",
+          "description": "https://iptv-epg.org/help",
+          "category": ""
         },
         {
           "start": "20261208091000 +0000",
@@ -15221,6 +15018,13 @@
           "category": "Akční"
         },
         {
+          "start": "20261208100000 +0000",
+          "stop": "20261208110000 +0000",
+          "title": "No Data",
+          "description": "https://iptv-epg.org/help",
+          "category": ""
+        },
+        {
           "start": "20261208101500 +0000",
           "stop": "20261208112000 +0000",
           "title": "Rodinné prípady",
@@ -15239,6 +15043,13 @@
           "stop": "20261208114000 +0000",
           "title": "Policajné prípady",
           "description": "Pedofil, Neverný otčim, Paranoja, Nočná smena Reálni strážcovia zákona, skutočné príbehy, autentické zásahy. Pedofil: Ľubica (62) upozorní políciu na pochybného muža, Alana (32), ktorý sa rozpráva s dievčatkom od susedov, Emou (8). Alan tvrdí, že je rodinný priateľ, no privolaný otec Igor (37) to popiera. Emina mama, Elena (35), vysvetlí, že Alan je jej kolega z práce. Ema sa však preriekne, že Alan má maminu fotku v peňaženke.\\n\\nNeverný otčim: Polícia musí zakročiť v prípade násilného konfliktu na ulici. Viťo (43) sa snaží vziať Petre (17) smartfón kvôli videu, ktoré natáčala. Na videu hliadka... objaví Viťa s cudzou ženou.\\n\\nParanoja: Ivan (18) a Peter (19) sa pri spozorovaní hliadky začnú správ ať zvláštne. Peter je na pokraji zrútenia a prosí políciu, aby ho nezatvárali do väzenia. Následne sa obaja snažia utiecť.\\n\\nNočná smena: Riaditeľka Ivica (46) ohlási nočné vlámanie do školy. Polícia pri obhliadke budovy narazí na učiteľa Michala (25). Tvrdí, že v škole zostal cez noc kvôli písomkám..",
+          "category": ""
+        },
+        {
+          "start": "20261208110000 +0000",
+          "stop": "20261208120000 +0000",
+          "title": "No Data",
+          "description": "https://iptv-epg.org/help",
           "category": ""
         },
         {
@@ -15263,6 +15074,13 @@
           "category": ""
         },
         {
+          "start": "20261208120000 +0000",
+          "stop": "20261208130000 +0000",
+          "title": "No Data",
+          "description": "https://iptv-epg.org/help",
+          "category": ""
+        },
+        {
           "start": "20261208123000 +0000",
           "stop": "20261208133000 +0000",
           "title": "Rodinné prípady",
@@ -15277,6 +15095,13 @@
           "category": "Krimi"
         },
         {
+          "start": "20261208130000 +0000",
+          "stop": "20261208140000 +0000",
+          "title": "No Data",
+          "description": "https://iptv-epg.org/help",
+          "category": ""
+        },
+        {
           "start": "20261208133000 +0000",
           "stop": "20261208145000 +0000",
           "title": "Farma",
@@ -15288,6 +15113,13 @@
           "stop": "20261208145000 +0000",
           "title": "Farma",
           "description": "Reality šou, SR (2026). Moderuje Marek Fašiang. Najdlhšie vysielaná a najúspešnejšia slovenská reality šou otvára novú kapitolu. Televízia Markíza prináša už 18. sériu Farmy, ktorá divákov po prvý raz zavedie do sveta vinohradníctva a vinárstva. Dejiskom veľkolepého farmárskeho dobrodružstva sa stanú Malé Karpaty – región s bohatou vinohradníckou tradíciou, kde štrnásť súťažiacich čaká nielen boj o výhru až do výšky 100 000 eur, ale aj náročná cesta za záchranou starého vinohradu a výrobou vlastného vína.\\nTentoraz sa Farma presunie na... opustenú vinársku usadlosť v srdci Malých Karpát, kde sa farmári budú musieť naučiť remeslu, ktoré je neoddeliteľnou súčasťou slovenských tradícií. Ich úlohou nebude iba zvládnuť náročné podmienky a uspieť v hre, ale predovšetkým vdýchnuť nový život zanedbanému vinohradu. Počas celej série si osvoja vinárske postupy a na jej konci predstavia vlastné farmárske víno – výsledok mesiacov tvrdej práce, spolupráce aj odhodlania.\\nÚstredným motívom novej série bude pravda. Podtitul „Vo víne je pravda“ nebude iba odkazom na vinársku tematiku, ale stane sa jedným z kľúčových pilierov celej hry. Farmári budú opakovane čeliť situáciám, ktoré preveria ich úprimnosť, charakter, lojalitu aj odvahu postaviť sa pravde tvárou v tvár.\\nOsemnásta séria prinesie aj výrazné herné novinky. Farmári budú od začiatku rozdelení do dvoch skupín, pričom jedna získa výrazne lepšie podmienky na život a prácu, zatiaľ čo druhá bude musieť zvládať nielen náročné úlohy, ale aj podstatne skromnejšie zázemie. Samotné prostredie sa tak stane ďalšou skúškou ich odolnosti, vytrvalosti a schopnosti fungovať pod tlakom. Priebeh hry ovplyvnia aj nové mechanizmy, nečakané zvraty a strategické rozhodnutia, ktoré môžu zásadne zmeniť rozloženie síl aj podobu duelov.\\nSprievodcom novej série zostáva obľúbený herec a moderátor Marek Fašiang, na dodržiavanie farmárskeho poriadku bude opäť dohliadať skúsený hospodár Martin Bagar. Súčasťou Farmy zostáva aj umelá inteligencia Alica, ktorá bude aj v 18. sérii zohrávať dôležitú úlohu.\\nHistoricky prvýkrát zároveň dostane hospodár po svojom boku odborného garanta. Stane sa ním uznávaný vinár Tomáš Dudo, ktorý pochádza z vinárskej rodiny s viac ako 400-ročnou tradíciou. Počas celej série bude farmárov sprevádzať pri plnení vinárskych úloh, odovzdávať im svoje skúsenosti a dohliadať na to, aby zvládli jednotlivé postupy čo najlepšie.",
+          "category": ""
+        },
+        {
+          "start": "20261208140000 +0000",
+          "stop": "20261208150000 +0000",
+          "title": "No Data",
+          "description": "https://iptv-epg.org/help",
           "category": ""
         },
         {
@@ -15309,6 +15141,13 @@
           "stop": "20261208160000 +0000",
           "title": "Rodinné prípady",
           "description": "Srdcu nerozkážeš Skutočné príbehy ľudí, ktorým sa život vymkol z rúk. Srdcu nerozkážeš: Dana je rozvedená, má dve dcéry - staršiu Soňu, ktorú mala ešte ako slobodná študentka a mladšiu Ninu, s ktorou žije v jednej domácnosti. Nina čoskoro maturuje a Dana do nej vkladá veľké nádeje, tá sa však chce vydať úplne iným smerom..",
+          "category": ""
+        },
+        {
+          "start": "20261208150000 +0000",
+          "stop": "20261208160000 +0000",
+          "title": "No Data",
+          "description": "https://iptv-epg.org/help",
           "category": ""
         },
         {
@@ -15337,6 +15176,13 @@
           "stop": "20261208162500 +0000",
           "title": "Prvé televízne noviny",
           "description": "Aktuálne a dynamické informácie z politickej a spoločensko-kultúrnej sféry z domova i zo zahraničia.",
+          "category": ""
+        },
+        {
+          "start": "20261208160000 +0000",
+          "stop": "20261208170000 +0000",
+          "title": "No Data",
+          "description": "https://iptv-epg.org/help",
           "category": ""
         },
         {
@@ -15389,6 +15235,13 @@
           "category": "Akční"
         },
         {
+          "start": "20261208170000 +0000",
+          "stop": "20261208180000 +0000",
+          "title": "No Data",
+          "description": "https://iptv-epg.org/help",
+          "category": ""
+        },
+        {
           "start": "20261208180000 +0000",
           "stop": "20261208185500 +0000",
           "title": "NCIS - Námorný vyšetrovací úrad",
@@ -15410,6 +15263,13 @@
           "category": ""
         },
         {
+          "start": "20261208180000 +0000",
+          "stop": "20261208190000 +0000",
+          "title": "No Data",
+          "description": "https://iptv-epg.org/help",
+          "category": ""
+        },
+        {
           "start": "20261208185500 +0000",
           "stop": "20261208195000 +0000",
           "title": "NCIS - Námorný vyšetrovací úrad",
@@ -15428,6 +15288,13 @@
           "stop": "20261208191500 +0000",
           "title": "Počasie",
           "description": "Aktuálna predpoveď počasia na najbližšie dni.",
+          "category": ""
+        },
+        {
+          "start": "20261208190000 +0000",
+          "stop": "20261208200000 +0000",
+          "title": "No Data",
+          "description": "https://iptv-epg.org/help",
           "category": ""
         },
         {
@@ -15473,6 +15340,13 @@
           "category": "Krimi"
         },
         {
+          "start": "20261208200000 +0000",
+          "stop": "20261208210000 +0000",
+          "title": "No Data",
+          "description": "https://iptv-epg.org/help",
+          "category": ""
+        },
+        {
           "start": "20261208205000 +0000",
           "stop": "20261208220500 +0000",
           "title": "Policie Modrava",
@@ -15494,10 +15368,24 @@
           "category": "Krimi"
         },
         {
+          "start": "20261208210000 +0000",
+          "stop": "20261208220000 +0000",
+          "title": "No Data",
+          "description": "https://iptv-epg.org/help",
+          "category": ""
+        },
+        {
           "start": "20261208214500 +0000",
           "stop": "20261208225500 +0000",
           "title": "Partička",
           "description": "Záruka najlepšej zábavy. Petra Polnišová, Lukáš Latinák, Marián Miezga, Robo Jakab a Roman Pomajbo sú absolútni profesionáli, ktorí bez väčších problémov - hoc aj o polnoci, poslepiačky či pospiatky - zahrajú... V podstate úplne čokoľvek! A presne o to v medzičasom už kultovej zábavnej šou Partička ide - nenechať sa zaskočiť hocako absurdne znejúcim zadaním diabolského moderátora Dana Dangla a na veľkú radosť divákov v štúdiu i pred obrazovkami improvizovať ako o život! To, že ide o kráľovsky zábavný test... invenčnosti a talentu všetkých zúčastnených, ale aj poriadny záber na ich nervy, napnuté na prasknutie, hádam ani netreba zvlášť zdôrazňovať. Nik si totiž nemôže byť istý tým, čo sa stane a ako celý večer dopadne, ani len oni sami nie.",
+          "category": ""
+        },
+        {
+          "start": "20261208220000 +0000",
+          "stop": "20261208230000 +0000",
+          "title": "No Data",
+          "description": "https://iptv-epg.org/help",
           "category": ""
         },
         {
