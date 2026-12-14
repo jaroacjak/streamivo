@@ -1,135 +1,9 @@
 {
-  "updatedAt": "2026-12-13T20:50:06.918713Z",
+  "updatedAt": "2026-12-14T12:09:06.135800Z",
   "channels": {
     "joj": {
       "name": "JOJ",
       "programmes": [
-        {
-          "start": "20261212230000 +0000",
-          "stop": "20261212233000 +0000",
-          "title": "Noviny TV JOJ",
-          "description": "",
-          "category": ""
-        },
-        {
-          "start": "20261212230000 +0000",
-          "stop": "20261212234500 +0000",
-          "title": "Hviezdy strieborného plátna",
-          "description": "S6 E13 — Gina Lollobrigida\nGina Lollobrigida patřila k největším hvězdám italské a evropské kinematografie 50. a 60. let. Mezinárodní publikum si získala výrazným temperamentem, charismatem a hereckým projevem, díky nimž se prosadila i v hollywoodských produkcích. Později se věnovala především fotografii a sochařství. Mezi její nejznámější filmy patří Fanfán Tulipán, Římanka, Šalamoun a královna ze Sáby, Zvoník u Matky Boží, Visutá hrazda či Italské prázdniny.",
-          "category": "Biografický"
-        },
-        {
-          "start": "20261212230500 +0000",
-          "stop": "20261213004500 +0000",
-          "title": "Zítra je dnes",
-          "description": "Léto roku 1991. Rodina Gasparových je na dovolené, ale po hádce s otcem se Lulu rozhodne utéct se svým přítelem. Během projížďky na šlapadle zasáhne zbytek rodiny silná bouře. Když se konečně dostanou zpět na břeh, zjistí, že se přenesli do roku 2022: do šílené budoucnosti plné chytrých telefonů, selfíček a trapové hudby. Podaří se jim vrátit do 90. let. Rodina José Luise, manželka Pilar a děti Lucía-Lulú a Rodrigo, začíná svou dovolenou na pláži. Poté, co se vzpurná Lucía hlasitě pohádá se svým otcem, uteče, aby strávila narozeniny s přítelem místo s rodinou. Ostatní tráví čas na pláži. To, co měla být obyčejná projížďka po moři, se promění v noční můru, když je nečekaně zastihne obrovská bouře. Po návratu na souš zjistí, že se mísro roku 1991 ocitli v roce 2022, budoucnosti šílenější, než si kdy dokázali představit. Je plná chytrých... telefonů, selfie a rapu. Po počátečním šoku se rozhodnou Lucíu hledat, ale zjistí, že zemřela před 30 lety během koncertu Heroes of Silence. José Luís se s tím, co se stalo, nechce smířit, a neváhá se uchýlit k novým technologiím, šíleným věštkyním a čemukoli, co je potřeba, aby se vrátil do roku 1991 a pokusil se zachránit Lulú.",
-          "category": "Komedie"
-        },
-        {
-          "start": "20261212231500 +0000",
-          "stop": "20261213001000 +0000",
-          "title": "Soudní síň - Nové případy",
-          "description": "Když jedna nestačí Soudní případy plné emocí, které jsou inspirovány skutečností (2017).",
-          "category": ""
-        },
-        {
-          "start": "20261212231500 +0000",
-          "stop": "20261212232000 +0000",
-          "title": "Zabi nudu!",
-          "description": "",
-          "category": "Pro Děti"
-        },
-        {
-          "start": "20261212232000 +0000",
-          "stop": "20261212232500 +0000",
-          "title": "Zabi nudu!",
-          "description": "",
-          "category": "Pro Děti"
-        },
-        {
-          "start": "20261212232500 +0000",
-          "stop": "20261212233500 +0000",
-          "title": "Knihy od Stonožky",
-          "description": "Slovenská relácia (2026). Ponorte sa do sveta fantázie, nazrite na miesta, o ktorých ste ani nesnívali alebo sa naučte čosi nové s parádnymi knihami. Televízia Jojko vám prinesie tipy na pekné, užitočné či nové tituly. Deti sa zabavia a dospelí získajú cenné informácie o tom, ako čítať s deťmi a ako ich viesť k čítaniu. Knižka, to je kamoška.",
-          "category": ""
-        },
-        {
-          "start": "20261212233000 +0000",
-          "stop": "20261212234000 +0000",
-          "title": "Šport",
-          "description": "",
-          "category": ""
-        },
-        {
-          "start": "20261212233500 +0000",
-          "stop": "20261212234000 +0000",
-          "title": "Kikirikí",
-          "description": "S1 E1\nKohoutek a slepička se staly nerozlučnými kamarády. Mají se velmi rádi, v noci spí vedle sebe na bidýlku a přes den spolu gazdují na dvoře. Kohoutek neustále něco vymýšlí, je nespokojený a slepička s ním všechno trpělivě řeší. Každý příběh v sobě ukrývá ponaučení, jak se stát lepším a neubližovat lidem, kteří nás mají rádi.",
-          "category": "Animovaný"
-        },
-        {
-          "start": "20261212234000 +0000",
-          "stop": "20261212235000 +0000",
-          "title": "Najlepšie počasie",
-          "description": "",
-          "category": ""
-        },
-        {
-          "start": "20261212234000 +0000",
-          "stop": "20261212235000 +0000",
-          "title": "Kikirikí",
-          "description": "",
-          "category": "Animovaný"
-        },
-        {
-          "start": "20261212234500 +0000",
-          "stop": "20261213004000 +0000",
-          "title": "Katastrofy v priamom prenose",
-          "description": "S2 E6 — Tragédie při automobilových závodech\nV motoristickém sportu mohou i drobné chyby vést ke katastrofálním nehodám. Od roku 1950 přišlo při neúnavné honbě za rychlostí a vítězstvím o život 52 jezdců Formule 1. Prozkoumáme příčiny těchto tragických nehod, zjistíme, zda se jim dalo zabránit a jak ovlivnily závodní svět.",
-          "category": "Dokument"
-        },
-        {
-          "start": "20261212235000 +0000",
-          "stop": "20261213013000 +0000",
-          "title": "Piraňa 3DD",
-          "description": "Od krveprolití, způsobeného dravými prehistorickými rybkami u jezera Victoria uplynul rok a na masakr se pozapomnělo. Jenže piraňám v cestě do jiných vod nic nebrání, a tak tentokrát dorazí v plné síle do nudistického akvaparku Velký šplouch, jehož spolumajitel Chet se rozhodl místo plavčíků najmout poloobnažené krásky a přizvat Davida Hasselhoffa. Jeho adoptivní dcera Maddy, studentka mořské biologie, si jako první uvědomí nebezpečí, hrozící návštěvníkům, ale ani Chet, ani její bývalý... přítel, zástupce šerifa Kyle, ji neberou vážně, dokud dravci nezaútočí. Uplynul tomu rok od poslední jarní párty v Lake Victoria a krvelačné rybky se zuby ostrými jako nože opět pocítily hlad. Houfně se vydaly na cestu proti proudu a tentokrát se jejich cílem útoku stal nově otevřený aquapark Big Wet. Je parné léto a párty u vody i ve vodě je v plném proudu, slunce pálí do obnažených těl krásných dívek a vysportovaných svalovců. Na tuto letní pohodičkou dohlíží nejznámější plavčík David Hasselhoff spolu se sexy plavčicemi, které jsou ale více sexy než... plavčice... Návštěvníci aquaparku se nadšeně vrhají vyzkoušet nové atrakce, zatím ale netuší, že je čeká adren alinový zážitek, který si nepředstavovali ani v těch nejděsivějších snech, bude to totiž boj na život a na smrt. Ve vodě si na ně již brousí zuby tisíce piraň, které lační po jejich krvi a mase. Kdo bezradné návštěvníky koupaliště zachrání? Bude to superneohrožený David Hasselhoff? Nechte se překvapit a zažijte více akce, více zábavy i více strachu.",
-          "category": "Horor"
-        },
-        {
-          "start": "20261212235000 +0000",
-          "stop": "20261213001500 +0000",
-          "title": "Krimi",
-          "description": "",
-          "category": ""
-        },
-        {
-          "start": "20261212235000 +0000",
-          "stop": "20261213000000 +0000",
-          "title": "Sníček",
-          "description": "Slovenská náučno-zábavná relácia (2016). Hugo deťom splní každý sen! Vždy v noci snové víly prinášajú deťom sny. Hugo sa však cez deň nudí a zmyslí si, že Luciu a Damiána navštívi aj cez deň. Nevie sa však v našom svete správať, a tak ho deti učia, ako byť vychovaný. On im za to vysvetlí a ukáže, ako fungujú najznámejšie hodiny na svete Big Ben, či ako žijú rôzne zvieratá. Vezme ich do džungle, pod morskú hladinu, do vesmíru, a tiež do svojho snového sveta, kde je možné naozaj všetko. Deti si s Hugom zaspievajú, zatancujú a naučia... sa vždy niečo nové.",
-          "category": ""
-        },
-        {
-          "start": "20261213000000 +0000",
-          "stop": "20261213010000 +0000",
-          "title": "Profesionáli",
-          "description": "S8 E2 — Bojův vrtulník\nProfesionálové si oblékají uniformy a vracejí se do služby. Vedle boje s vzkvétajícím zločinem se v městečku objevuje Vladimír Bojo na vrtulníku, když však chce na něm i odletět, zjistí, že mu z něho ukradli obě vrtule. Miki dostává dopis od Miňa Demoviče, z něhož mu jasně vyplývá, že se brzy stane majitelem Café Baru Riviéra. Fero a Karol zjišťují, že jim na svobodárně přidělili stejný pokoj. To znamená, že z nich budou spolubydlící a možná i skuteční kamarádi. Kapitán Maroš Nagy s... Boborovským, Hůrkou, Skarlet Balážikovou, Mikim a Šaněm opět spojují své síly, aby v nejmenovaném městečku z ápasili s kriminálními živly a nastolili pořádek.",
-          "category": "Komedie"
-        },
-        {
-          "start": "20261213000000 +0000",
-          "stop": "20261213001500 +0000",
-          "title": "Sníček",
-          "description": "Slovenská náučno-zábavná relácia (2016). Hugo deťom splní každý sen! Vždy v noci snové víly prinášajú deťom sny. Hugo sa však cez deň nudí a zmyslí si, že Luciu a Damiána navštívi aj cez deň. Nevie sa však v našom svete správať, a tak ho deti učia, ako byť vychovaný. On im za to vysvetlí a ukáže, ako fungujú najznámejšie hodiny na svete Big Ben, či ako žijú rôzne zvieratá. Vezme ich do džungle, pod morskú hladinu, do vesmíru, a tiež do svojho snového sveta, kde je možné naozaj všetko. Deti si s Hugom zaspievajú, zatancujú a naučia... sa vždy niečo nové.",
-          "category": ""
-        },
-        {
-          "start": "20261213000000 +0000",
-          "stop": "20261213014000 +0000",
-          "title": "Krasokorčuľovanie ISU Grand Prix",
-          "description": "Chongqing, Čína - krátky program: muži Záznam krasokorčuliarskeho podujatia z ISU Grand Prix.",
-          "category": ""
-        },
         {
           "start": "20261213001000 +0000",
           "stop": "20261213010000 +0000",
@@ -13044,34 +12918,6 @@
       "name": "Markíza",
       "programmes": [
         {
-          "start": "20261212230500 +0000",
-          "stop": "20261212234500 +0000",
-          "title": "Polícia Chicago",
-          "description": "S10 E21 — New Life\nTorres sa zapletie do prípadu vraždy, pri ktorom hrozí odhalenie jeho problematickej minulosti.",
-          "category": "Akční"
-        },
-        {
-          "start": "20261212231000 +0000",
-          "stop": "20261212235500 +0000",
-          "title": "Rodinné prípady",
-          "description": "Zadné vrátka Skutočné príbehy ľudí, ktorým sa život vymkol z rúk. Zadné vrátka: Darina je dva roky vdovou po bohatom podnikateľovi. Je zvyknutá na luxus a v podobnom duchu vychovávala aj dcéru Tiffany. Tá si uvedomuje ako sa matka správa a nie je tým vôbec nadšená. Navyše sa jedného dňa zamiluje do úplne obyčajného chlapca..",
-          "category": ""
-        },
-        {
-          "start": "20261212234500 +0000",
-          "stop": "20261213002500 +0000",
-          "title": "Polícia Chicago",
-          "description": "S10 E22 — A Better Place\nRuzek a jeho tím sa snažia prekaziť plán Richarda Becka na smrtiaci útok skôr, než ho stihne uskutočniť.",
-          "category": "Akční"
-        },
-        {
-          "start": "20261212235500 +0000",
-          "stop": "20261213004500 +0000",
-          "title": "Rodinné prípady",
-          "description": "Paula Skutočné príbehy ľudí, ktorým sa život vymkol z rúk. Paula: Tridsiatnici Milan a Erika majú spolu deväťročnú dcérku Paulu. Rodičia Eriky jej zanechali veľký rodinný dom, a tak rodina nemusí riešiť, kde a za čo budú bývať. Paula lipne predovšetkým na mame, ktorá však celé dni dlho pracuje, a tak si ani nevšimne, čo sa s dcérou deje..",
-          "category": ""
-        },
-        {
           "start": "20261213002500 +0000",
           "stop": "20261213011000 +0000",
           "title": "Špecialisti",
@@ -13324,13 +13170,6 @@
           "category": "Komedie"
         },
         {
-          "start": "20261213150000 +0000",
-          "stop": "20261213160000 +0000",
-          "title": "No Data",
-          "description": "https://iptv-epg.org/help",
-          "category": ""
-        },
-        {
           "start": "20261213151000 +0000",
           "stop": "20261213160000 +0000",
           "title": "Polícia Chicago",
@@ -13357,13 +13196,6 @@
           "title": "Polícia Chicago",
           "description": "S11 E1 — Unpacking\nUptonová dostane za úlohu sprevádzať tím krízovej intervencie, no čoskoro zisťuje, že jej prístup k policajnej práci sa výrazne líši od názorov odborníčky na duševné zdravie, ktorá je súčasťou tímu. Prípad zároveň odhaľuje Uptonovej osobné problémy a vnútorné konflikty. Voight jej však stojí po boku a poskytuje jej potrebnú podporu.",
           "category": "Akční"
-        },
-        {
-          "start": "20261213160000 +0000",
-          "stop": "20261213170000 +0000",
-          "title": "No Data",
-          "description": "https://iptv-epg.org/help",
-          "category": ""
         },
         {
           "start": "20261213160500 +0000",
@@ -13394,13 +13226,6 @@
           "category": "Akční"
         },
         {
-          "start": "20261213170000 +0000",
-          "stop": "20261213180000 +0000",
-          "title": "No Data",
-          "description": "https://iptv-epg.org/help",
-          "category": ""
-        },
-        {
           "start": "20261213180000 +0000",
           "stop": "20261213185500 +0000",
           "title": "Bez stopy",
@@ -13422,13 +13247,6 @@
           "category": ""
         },
         {
-          "start": "20261213180000 +0000",
-          "stop": "20261213190000 +0000",
-          "title": "No Data",
-          "description": "https://iptv-epg.org/help",
-          "category": ""
-        },
-        {
           "start": "20261213185500 +0000",
           "stop": "20261213195000 +0000",
           "title": "Bez stopy",
@@ -13447,13 +13265,6 @@
           "stop": "20261213191500 +0000",
           "title": "Počasie",
           "description": "Aktuálna predpoveď počasia na najbližšie dni.",
-          "category": ""
-        },
-        {
-          "start": "20261213190000 +0000",
-          "stop": "20261213200000 +0000",
-          "title": "No Data",
-          "description": "https://iptv-epg.org/help",
           "category": ""
         },
         {
@@ -13499,13 +13310,6 @@
           "category": "Krimi"
         },
         {
-          "start": "20261213200000 +0000",
-          "stop": "20261213210000 +0000",
-          "title": "No Data",
-          "description": "https://iptv-epg.org/help",
-          "category": ""
-        },
-        {
           "start": "20261213205500 +0000",
           "stop": "20261213220000 +0000",
           "title": "Špecialisti",
@@ -13513,25 +13317,11 @@
           "category": "Krimi"
         },
         {
-          "start": "20261213210000 +0000",
-          "stop": "20261213220000 +0000",
-          "title": "No Data",
-          "description": "https://iptv-epg.org/help",
-          "category": ""
-        },
-        {
           "start": "20261213220000 +0000",
           "stop": "20261213230000 +0000",
           "title": "Zmiznutí a zabití",
           "description": "",
           "category": "Dokument"
-        },
-        {
-          "start": "20261213220000 +0000",
-          "stop": "20261213230000 +0000",
-          "title": "No Data",
-          "description": "https://iptv-epg.org/help",
-          "category": ""
         },
         {
           "start": "20261213221000 +0000",
@@ -15319,6 +15109,13 @@
           "category": ""
         },
         {
+          "start": "20261216150000 +0000",
+          "stop": "20261216160000 +0000",
+          "title": "No Data",
+          "description": "https://iptv-epg.org/help",
+          "category": ""
+        },
+        {
           "start": "20261216150500 +0000",
           "stop": "20261216160000 +0000",
           "title": "Kosti",
@@ -15344,6 +15141,13 @@
           "stop": "20261216162500 +0000",
           "title": "Prvé televízne noviny",
           "description": "Aktuálne a dynamické informácie z politickej a spoločensko-kultúrnej sféry z domova i zo zahraničia.",
+          "category": ""
+        },
+        {
+          "start": "20261216160000 +0000",
+          "stop": "20261216170000 +0000",
+          "title": "No Data",
+          "description": "https://iptv-epg.org/help",
           "category": ""
         },
         {
@@ -15396,6 +15200,13 @@
           "category": "Akční"
         },
         {
+          "start": "20261216170000 +0000",
+          "stop": "20261216180000 +0000",
+          "title": "No Data",
+          "description": "https://iptv-epg.org/help",
+          "category": ""
+        },
+        {
           "start": "20261216180000 +0000",
           "stop": "20261216185500 +0000",
           "title": "NCIS - Námorný vyšetrovací úrad",
@@ -15417,6 +15228,13 @@
           "category": ""
         },
         {
+          "start": "20261216180000 +0000",
+          "stop": "20261216190000 +0000",
+          "title": "No Data",
+          "description": "https://iptv-epg.org/help",
+          "category": ""
+        },
+        {
           "start": "20261216185500 +0000",
           "stop": "20261216195000 +0000",
           "title": "NCIS - Námorný vyšetrovací úrad",
@@ -15435,6 +15253,13 @@
           "stop": "20261216191500 +0000",
           "title": "Počasie",
           "description": "Aktuálna predpoveď počasia na najbližšie dni.",
+          "category": ""
+        },
+        {
+          "start": "20261216190000 +0000",
+          "stop": "20261216200000 +0000",
+          "title": "No Data",
+          "description": "https://iptv-epg.org/help",
           "category": ""
         },
         {
@@ -15480,11 +15305,25 @@
           "category": "Krimi"
         },
         {
+          "start": "20261216200000 +0000",
+          "stop": "20261216210000 +0000",
+          "title": "No Data",
+          "description": "https://iptv-epg.org/help",
+          "category": ""
+        },
+        {
           "start": "20261216205500 +0000",
           "stop": "20261216220500 +0000",
           "title": "Vraždy v Karibiku",
           "description": "S4 E6 — Rivi?re Pilote\nMélissa s pomocou psa objaví v lese mŕtve telo. Vzápätí ju však neznámy útočník napadne paralyzérom. Keď sa preberie z bezvedomia, zistí, že telo záhadne zmizlo.",
           "category": "Krimi"
+        },
+        {
+          "start": "20261216210000 +0000",
+          "stop": "20261216220000 +0000",
+          "title": "No Data",
+          "description": "https://iptv-epg.org/help",
+          "category": ""
         },
         {
           "start": "20261216215500 +0000",
@@ -15498,6 +15337,13 @@
           "stop": "20261216233500 +0000",
           "title": "Partička",
           "description": "Záruka najlepšej zábavy. Petra Polnišová, Lukáš Latinák, Marián Miezga, Robo Jakab a Roman Pomajbo sú absolútni profesionáli, ktorí bez väčších problémov - hoc aj o polnoci, poslepiačky či pospiatky - zahrajú... V podstate úplne čokoľvek! A presne o to v medzičasom už kultovej zábavnej šou Partička ide - nenechať sa zaskočiť hocako absurdne znejúcim zadaním diabolského moderátora Dana Dangla a na veľkú radosť divákov v štúdiu i pred obrazovkami improvizovať ako o život! To, že ide o kráľovsky zábavný test... invenčnosti a talentu všetkých zúčastnených, ale aj poriadny záber na ich nervy, napnuté na prasknutie, hádam ani netreba zvlášť zdôrazňovať. Nik si totiž nemôže byť istý tým, čo sa stane a ako celý večer dopadne, ani len oni sami nie.",
+          "category": ""
+        },
+        {
+          "start": "20261216220000 +0000",
+          "stop": "20261216230000 +0000",
+          "title": "No Data",
+          "description": "https://iptv-epg.org/help",
           "category": ""
         },
         {
