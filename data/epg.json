@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T08:20:24.181969Z",
+  "updatedAt": "2026-12-16T20:43:31.398286Z",
   "channels": {
     "joj": {
       "name": "JOJ",
@@ -13072,13 +13072,6 @@
           "category": "Krimi"
         },
         {
-          "start": "20261216070000 +0000",
-          "stop": "20261216080000 +0000",
-          "title": "No Data",
-          "description": "https://iptv-epg.org/help",
-          "category": ""
-        },
-        {
           "start": "20261216070500 +0000",
           "stop": "20261216074500 +0000",
           "title": "Vraždy v Kitzbühele",
@@ -13114,13 +13107,6 @@
           "category": "Komedie"
         },
         {
-          "start": "20261216080000 +0000",
-          "stop": "20261216090000 +0000",
-          "title": "No Data",
-          "description": "https://iptv-epg.org/help",
-          "category": ""
-        },
-        {
           "start": "20261216084500 +0000",
           "stop": "20261216094000 +0000",
           "title": "NCIS - Námorný vyšetrovací úrad",
@@ -13139,13 +13125,6 @@
           "stop": "20261216095000 +0000",
           "title": "Rodinné prípady",
           "description": "Nové začiatky Skutočné príbehy ľudí, ktorým sa život vymkol z rúk. Nové začiatky: Zuzana s Martinom sú tridsiatnici a nedávno sa vzali. On pracuje ako finančný poradca, ona sa rozhodla, že obetuje kariéru v jeho prospech. Dvojica predala byt, rozhodla sa kúpiť starší dom so záhradou a prebudovať ho na svoj obraz. Zuzana však časom zisťuje, že s Martinom na niektoré podstatné veci majú odlišný názor. Najmä po tom, keď niekoho v svojom príbytku objavia..",
-          "category": ""
-        },
-        {
-          "start": "20261216090000 +0000",
-          "stop": "20261216100000 +0000",
-          "title": "No Data",
-          "description": "https://iptv-epg.org/help",
           "category": ""
         },
         {
@@ -13170,13 +13149,6 @@
           "category": ""
         },
         {
-          "start": "20261216100000 +0000",
-          "stop": "20261216110000 +0000",
-          "title": "No Data",
-          "description": "https://iptv-epg.org/help",
-          "category": ""
-        },
-        {
           "start": "20261216104000 +0000",
           "stop": "20261216113500 +0000",
           "title": "Policajné prípady",
@@ -13198,13 +13170,6 @@
           "category": ""
         },
         {
-          "start": "20261216110000 +0000",
-          "stop": "20261216120000 +0000",
-          "title": "No Data",
-          "description": "https://iptv-epg.org/help",
-          "category": ""
-        },
-        {
           "start": "20261216113500 +0000",
           "stop": "20261216125000 +0000",
           "title": "Policajné prípady",
@@ -13216,13 +13181,6 @@
           "stop": "20261216122000 +0000",
           "title": "Rodinné prípady",
           "description": "Baránok Boží Skutočné príbehy ľudí, ktorým sa život vymkol z rúk. Baránok Boží: Anna a Martin žijú v bezproblémovom manželstve vyše 20 rokov. Na budúcnosť ich jediného syna Petra však majú odlišný názor. Zatiaľ čo Anna chce mať z neho bežného pracujúceho človeka, Martin ho chce obetovať Bohu..",
-          "category": ""
-        },
-        {
-          "start": "20261216120000 +0000",
-          "stop": "20261216130000 +0000",
-          "title": "No Data",
-          "description": "https://iptv-epg.org/help",
           "category": ""
         },
         {
@@ -13247,24 +13205,10 @@
           "category": "Komedie"
         },
         {
-          "start": "20261216130000 +0000",
-          "stop": "20261216140000 +0000",
-          "title": "No Data",
-          "description": "https://iptv-epg.org/help",
-          "category": ""
-        },
-        {
           "start": "20261216131000 +0000",
           "stop": "20261216141000 +0000",
           "title": "Rodinné prípady",
           "description": "Tajná známosť Skutočné príbehy ľudí, ktorým sa život vymkol z rúk. Tajná známosť: Karol je úspešným podnikateľom, ktorý vždy dokázal rodinu zabezpečiť. Je mu však ľúto, že jeho dospelé deti Klaudia a Roman nemajú k práci podobný postoj. Naopak ich laxný prístup mánegatívny vplyv na hospodárenie firmy. Karol sa preto rozhodne riešiť situáciu zásadným spôsobom..",
-          "category": ""
-        },
-        {
-          "start": "20261216140000 +0000",
-          "stop": "20261216150000 +0000",
-          "title": "No Data",
-          "description": "https://iptv-epg.org/help",
           "category": ""
         },
         {
@@ -15151,11 +15095,25 @@
           "category": "Dobrodružný"
         },
         {
+          "start": "20261219070000 +0000",
+          "stop": "20261219080000 +0000",
+          "title": "No Data",
+          "description": "https://iptv-epg.org/help",
+          "category": ""
+        },
+        {
           "start": "20261219073000 +0000",
           "stop": "20261219083000 +0000",
           "title": "Zmiznutí a zabití",
           "description": "",
           "category": "Dokument"
+        },
+        {
+          "start": "20261219080000 +0000",
+          "stop": "20261219090000 +0000",
+          "title": "No Data",
+          "description": "https://iptv-epg.org/help",
+          "category": ""
         },
         {
           "start": "20261219083000 +0000",
@@ -15170,6 +15128,13 @@
           "title": "Pán profesor",
           "description": "S4 E12\nJakubova dcéra Zuzana dočasne skončí u Sama s Klaudiou, kým je Jakub na ďalekej pracovnej ceste. Zuzana kedysi trpela sebapoškodzovaním, rezala sa na predlaktiach. Časom sa jej našťastie podarilo dostať tento problém pod kontrolu. Nešťastné zaľúbenie sa do problémového Juraja spustí u Zuzany relaps, s ktorým si Jakub nedokáže poradiť. Až Samo otvorí medzi otcom a dcérou nový, úprimný spôsob komunikácie. A Juraj si zahrávaním sa so Zuzaniným srdcom poriadne zavarí u Emmy, ktorá už k nemu... pomaly začínala meniť svoj odmietavý postoj.",
           "category": "Komedie"
+        },
+        {
+          "start": "20261219090000 +0000",
+          "stop": "20261219100000 +0000",
+          "title": "No Data",
+          "description": "https://iptv-epg.org/help",
+          "category": ""
         },
         {
           "start": "20261219091000 +0000",
@@ -15193,6 +15158,13 @@
           "category": "Komedie"
         },
         {
+          "start": "20261219100000 +0000",
+          "stop": "20261219110000 +0000",
+          "title": "No Data",
+          "description": "https://iptv-epg.org/help",
+          "category": ""
+        },
+        {
           "start": "20261219101000 +0000",
           "stop": "20261219123500 +0000",
           "title": "SuperStar",
@@ -15207,6 +15179,13 @@
           "category": "Krimi"
         },
         {
+          "start": "20261219110000 +0000",
+          "stop": "20261219120000 +0000",
+          "title": "No Data",
+          "description": "https://iptv-epg.org/help",
+          "category": ""
+        },
+        {
           "start": "20261219110500 +0000",
           "stop": "20261219125500 +0000",
           "title": "Sám doma: Stratení na letisku",
@@ -15219,6 +15198,13 @@
           "title": "Vraždy v Karibiku",
           "description": "S4 E2 — La Pagerie\nPočas vyšetrovania Mélissa a Gaëlle zistia, že Cyril pracuje v utajení v jazdeckom centre, pretože Alexis je zapletený do nelegálneho obchodovania a prania špinavých peňazí. Cyril navrhne Mélisse, aby mu pri tejto tajnej operácii pomohla.",
           "category": "Krimi"
+        },
+        {
+          "start": "20261219120000 +0000",
+          "stop": "20261219130000 +0000",
+          "title": "No Data",
+          "description": "https://iptv-epg.org/help",
+          "category": ""
         },
         {
           "start": "20261219123500 +0000",
@@ -15240,6 +15226,20 @@
           "title": "NCIS - Námorný vyšetrovací úrad",
           "description": "S5 E3 — Akta Ex\nNa námořní základně najde manželka svého muže, důstojníka tajné služby, mrtvého. Někdo ho zabil přímo u jeho počítače. Vyšetřování je komplikované i z toho důvodu, že se na něm podílí i vyšetřovatelé přímo ze základny.. Jill Reynoldsová se vrací domů z konference a nachází svého manžela, kapitána Reynoldse, mrtvého, probodnutého šípem z kuše. NCIS zabavuje jeho laptop a dává ho k dispozici Abby. Ale protože kapitán pracoval u tajné služby ministerstva obrany, je možné, že laptop obsahuje citlivé materiály. Proto oddělení vysílá počítačového technika Freda, aby na Abby dohlédl. S prvním podezřelým majorem Swegartem přichází překvapení. Jeho přítelkyní je Stapany Flynová, Gibbsova bývalá žena.",
           "category": "Akční"
+        },
+        {
+          "start": "20261219130000 +0000",
+          "stop": "20261219140000 +0000",
+          "title": "No Data",
+          "description": "https://iptv-epg.org/help",
+          "category": ""
+        },
+        {
+          "start": "20261219140000 +0000",
+          "stop": "20261219150000 +0000",
+          "title": "No Data",
+          "description": "https://iptv-epg.org/help",
+          "category": ""
         },
         {
           "start": "20261219141000 +0000",
