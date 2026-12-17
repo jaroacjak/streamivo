@@ -1,135 +1,9 @@
 {
-  "updatedAt": "2026-12-16T20:43:31.398286Z",
+  "updatedAt": "2026-12-17T04:27:41.551651Z",
   "channels": {
     "joj": {
       "name": "JOJ",
       "programmes": [
-        {
-          "start": "20261215230000 +0000",
-          "stop": "20261216002500 +0000",
-          "title": "Rozum v hrsti",
-          "description": "Hostia: Zuzana Vačková a dcéra Mária “Maruška“ Čubová, Andrej Bičan a dcéra Anička Bičanová. Slovenská rodinná zábavná šou (2019). Moderujú: Milan Junior Zimnýkoval, Marcel Forgáč. Každý myslí inak! Nazrieme do zákutí mysle slovenských celebrít. Zistíme, ako pracujú rôzne centrá ich mozgu, napríklad pamäť, logika, reč alebo orientácia v priestore. V rodinnej zábavnej šou proti sebe zabojujú známe dvojice slovenského šoubiznisu a verejného života. Nejde o to, či ste super inteligentný alebo mega skúsený, ide o to, čo všetko dokáže váš mozog, pretože každý z nás je iný. Každé zábavné interaktívne kolo súťaže je zamerané na inú časť mozgu - cez pamäť, logiku, jazyk a... orientáciu, až po sústredenie či multifunkčnosť. Jednotlivé časti hry ukážu, v čom celebrity vynikajú a aké sú ich hlavné prednosti. Originálna rodinná šou ukáže celebrity v novom svetle, ako ich verejnosť doteraz ešte nemala možnosť spoznať. Smiech, frustrácie ale aj vzrušenie z hry ich poženú k výhre jackpotu, ktorý poputuje na charitu.",
-          "category": ""
-        },
-        {
-          "start": "20261215230000 +0000",
-          "stop": "20261215233000 +0000",
-          "title": "Noviny TV JOJ",
-          "description": "",
-          "category": ""
-        },
-        {
-          "start": "20261215230000 +0000",
-          "stop": "20261216002500 +0000",
-          "title": "Královská chůva",
-          "description": "Claire je agentka MI5, která se stane královskou chůvou a musí překonávat výzvy, které ji na její misi čekají, aby zajistila bezpečí královské rodiny na Vánoce a odolala kouzlu prince Colina. Tři týdny před Vánocemi má MI 5 věrohodné důkazy o tom, že v Kensingtonském paláci došlo k potenciálnímu narušení bezpečnosti, a tím i ohrožení jeho obyvatel. Jsou to princezna Rose jako první následnice trůnu, její manžel princ Edward, který je právé na tajné misi a jejich dva dospívající potomci princezna Elle a princ Robert. Šéf MI5 chce nasadit do paláce dva agenty v utajení, aniž by si královská rodina uvědomovala, že jim něco hrozí. Jediné dostupné pozice jsou důstojník ochranky, tím... bude agent Wallace a Královská chůva, ta je přidělena agentce Claire Championové. Claire nevěří, že je nejlepší osobou pro tento specifický tajný úkol, protože o dětech nic neví, ani o tom, jak je vychovávat. Sama vyrůstala v sirotčinci, vlastní děti nikdy neměla, ani se kolem ní žádné děti nevyskytovaly. Poradkyně Juliet Lansburyová, která po celou generaci školila a poskytovala chůvy královské rodině má dvacet čtyři hodin na to, aby vyškolila Claire na správnou chůvu za každou cenu. Claire zjistí, že největší hrozbou pro ni jsou její svěřenci, princezna Elle a princ Robert, kteří si vzali za úkol zesměšnit všechny předchozí chůvy tak, aby odešly. Princezna a princ mají jako největšího spojence svého strýce, mladšího bratra princezny Rose, prince Colina, který nebydlí v paláci, ale často ho navštěvuje. Je hlavou vánoční charity královské rodiny, která poskytuje hračky dětem v sirotčincích. Kromě problémů s princeznou a princem, má Claire při svých povinnostech chůvy - agenta potíže s princem Colinem. Jak čas plyne, Claire pomalu dokáže rozbít obranu svých dvou svěřenců i jejich strýce. Claire a Colin najdou v sobě zalíbení. Problém nastává, když Taylor obdrží další důkazy, že onou hrozbou královské rodiny může být sám princ Colin.",
-          "category": "Drama"
-        },
-        {
-          "start": "20261215230500 +0000",
-          "stop": "20261215231000 +0000",
-          "title": "Zabi nudu!",
-          "description": "",
-          "category": "Pro Děti"
-        },
-        {
-          "start": "20261215231000 +0000",
-          "stop": "20261215231500 +0000",
-          "title": "Zabi nudu!",
-          "description": "",
-          "category": "Pro Děti"
-        },
-        {
-          "start": "20261215231500 +0000",
-          "stop": "20261215232500 +0000",
-          "title": "Knihy od Stonožky",
-          "description": "Slovenská relácia (2022). Ponorte sa do sveta fantázie, nazrite na miesta, o ktorých ste ani nesnívali alebo sa naučte čosi nové s parádnymi knihami. Televízia Jojko vám prinesie tipy na pekné, užitočné či nové tituly. Deti sa zabavia a dospelí získajú cenné informácie o tom, ako čítať s deťmi a ako ich viesť k čítaniu. Knižka, to je kamoška.",
-          "category": ""
-        },
-        {
-          "start": "20261215232500 +0000",
-          "stop": "20261215234000 +0000",
-          "title": "Fidlivareška",
-          "description": "Nátierky Kde bolo, tam bolo, za tromi horami jabĺk, za tromi vŕškami z tvarohu, kde sa mak lial a mlieko sypalo bola raz jedna vareška. Táto vareška mala čarovnú moc a každý, kto ju stretol, v okamihu vedel variť. Verte či neverte, Fidlikanti ju na svojich cestách stretli a ona ich naučila variť skvelé tradičné slovenské dobroty. Pozorne sledujte a naučte sa ich spolu s nimi. Dobru chuť, fidli-fidli. Slovenská hudobno-náučná relácia, 2021. (do 12 rokov).",
-          "category": ""
-        },
-        {
-          "start": "20261215232500 +0000",
-          "stop": "20261216014000 +0000",
-          "title": "Bedminton",
-          "description": "World Tour Finals - 2. deň Záznam bedmintonového zápasu.",
-          "category": ""
-        },
-        {
-          "start": "20261215233000 +0000",
-          "stop": "20261215234000 +0000",
-          "title": "Šport",
-          "description": "",
-          "category": ""
-        },
-        {
-          "start": "20261215234000 +0000",
-          "stop": "20261215235000 +0000",
-          "title": "Najlepšie počasie",
-          "description": "",
-          "category": ""
-        },
-        {
-          "start": "20261215234000 +0000",
-          "stop": "20261216003000 +0000",
-          "title": "Robert Fitzgerald Kennedy: Stratený americký prezident",
-          "description": "",
-          "category": "Biografický"
-        },
-        {
-          "start": "20261215234000 +0000",
-          "stop": "20261215234500 +0000",
-          "title": "Naše prasiatko",
-          "description": "",
-          "category": "Animovaný"
-        },
-        {
-          "start": "20261215234500 +0000",
-          "stop": "20261216004000 +0000",
-          "title": "Extrémní případy",
-          "description": "Bez dětí se oběsím Extrémní soudní případy ze Slovenska plné emocí, které jsou inspirovány skutečností (2012). Účinkují: J. Buršáková, K. Jesenská, R. Kuric, T. Balážová, R. Horváth, F. Zábojník, A. Oláh a další. Režie: I. Predmerský. Zvykne se říkat, že pro Romy jsou největším bohatstvím jejich děti. Nepřející by ironicky poznamenali, že kvůli rodinným přídavkům je to pravda, ti co znají Romy lépe potvrdí, že děti jsou pro ně opravdu vším. Rozporuplný vztah ke svým dětem má i hlavní postava dnešního příběhu - Dezider. Donedávna je miloval nade vše, odkdy však tragicky přišel o ženu, děti jsou mu doslova ukradené. Neměl by však otec stát v těchto těžkých časech o to více a pevněji při svých dětech? Nebo to vnímají Romové... jinak.",
-          "category": ""
-        },
-        {
-          "start": "20261215234500 +0000",
-          "stop": "20261216000000 +0000",
-          "title": "Tani tani s Nely",
-          "description": "Slovenská náučno-zábavná relácia (2019). Roztancujte sa s nami v novej zábavnej relácii! Tanečníčka Nely vás naučí základné kroky rôznych tancov. Dozviete sa, ako bojovať s trémou, prečo je dôležitý pitný režim, čo všetko urobí vaše vystúpenie výnimočným, alebo aké sú rôzne národné tance. Zaspievajte si a zatancujte na veselé pesničky exkluzívne na TV JOJKO.",
-          "category": ""
-        },
-        {
-          "start": "20261215235000 +0000",
-          "stop": "20261216001500 +0000",
-          "title": "Krimi",
-          "description": "",
-          "category": ""
-        },
-        {
-          "start": "20261216000000 +0000",
-          "stop": "20261216010000 +0000",
-          "title": "Profesionáli",
-          "description": "S8 E4\nKapitán Maroš Nagy se svými lidmi z policejní stanice chystá tvrdě zasáhnout proti teroristům. Referentka Skarlet si zmýlí hospodského Miňa s hercem Jankem Kronerem. Čerstvo obnovená policajná jednotka má problém. Na jej členov sa chystajú pravidelné kondičné testy a všetkým je jasné, že Skarlet ich so svojou veľkou nadváhou nemôže zvládnuť. Málokto z kolegov je však ochotný jej pomôcť aj napriek tomu, že od výsledku testov závisí budúcnosť policajnej stanice. U Josého Dusíka v krčme Café Bar Riviéra sa zjavuje tatranský podnikateľ Vladimír Bojo. José ho nahovorí na geniálny plán. Na skalnatých roliach, ktoré si Bojo dlhodobo prenajal od starého Fojtíka,... budú spolu pestovať pravý belizejský tabak.",
-          "category": "Komedie"
-        },
-        {
-          "start": "20261216000000 +0000",
-          "stop": "20261216000500 +0000",
-          "title": "Medzi nami zvieratkami",
-          "description": "",
-          "category": "Animovaný"
-        },
-        {
-          "start": "20261216000000 +0000",
-          "stop": "20261216021000 +0000",
-          "title": "Spengler Cup",
-          "description": "IFK Helsinki - HC Sparta Praha Záznam zápasu hokejového turnaja Spengler Cup.",
-          "category": ""
-        },
         {
           "start": "20261216000500 +0000",
           "stop": "20261216001000 +0000",
@@ -12918,34 +12792,6 @@
       "name": "Markíza",
       "programmes": [
         {
-          "start": "20261215231500 +0000",
-          "stop": "20261216000500 +0000",
-          "title": "Horná Dolná",
-          "description": "S13 E3\nLackov vzťah s mamou sa skomplikuje, pretože na ňu nemá čas a Zdene sa ponúkne na výpomoc Klaudius. Lacko začne žiarliť a bojovať s Klaudiom o maminu priazeň. Farár sa zatiaľ ide zblázniť z vtáčej samice, ktorá hniezdi na jeho dvore.",
-          "category": "Komedie"
-        },
-        {
-          "start": "20261215232000 +0000",
-          "stop": "20261216000000 +0000",
-          "title": "Kosti",
-          "description": "S4 E22 — Dívka v masce\nBooth pátrá po vrahovi přítelovy sestry. Boothův přítel detektiv Ken Nakamura z Tokia mu v panice zavolá, když jeho sestra Sachi zmizí ve Washingtonu. Booth si pak spolu s Brennanovou vezme na starost její případ a vyšetřování je zavede až ke kanálu, kde najdou Sachiinu useknutou hlavu. Booth a Brennanová se setkávají s Kenem a pátrají po stopách sestřina života v posledních měsících. Jejich pátrání je nasměruje na elitní eskortní službu. Když zjistí, že Sachiina spolubydlící je též pohřešována, musí bojovat s časem, aby... našli Sachiina vraha.",
-          "category": "Komedie"
-        },
-        {
-          "start": "20261215232500 +0000",
-          "stop": "20261216011000 +0000",
-          "title": "Kobra 11",
-          "description": "S28 E3 — Blutsbande\nSemir a Vicky sú privolaní na odpočívadlo pri diaľnici, kde nájdu smrteľne zraneného muža a šokovaná Vicky zistí, že ide o jej vlastného otca, s ktorým sa roky nestýkala kvôli rodinným nezhodám. V zmesi smútku, šoku a zmätku sa snaží prísť na pravdu o jeho smrti aj o temnej minulosti svojej rodiny. Stopy vedú k colnej správe, kde jej otec pracoval. Počas vyšetrovania sa Vicky zbližuje so svojou sestrou Sandrou, ktorá je tiež policajtka. Netušia však, že sú oveľa bližšie k páchateľom, než si... myslia.",
-          "category": "Akční"
-        },
-        {
-          "start": "20261216000000 +0000",
-          "stop": "20261216004500 +0000",
-          "title": "Vraždy v Kitzbühele",
-          "description": "S19 E10 — Jsou mezi námi\nStředoškolští studenti Dani, Ronja, Joe a Niko obchodují v Kitzbühelu s pervitinem a svou drogovou laboratoř si zřídili ve zchátralé budově bývalého hotelu Alpenhof. Právě tam během jedné z jejich drogových seancí dojde k neštěstí. Lukasovi někdo pošle z mobilu fotku mrtvého Daniho ležícího na zádech pod schodištěm - anonymně, ze zašifrované IP adresy. V lese pri Kitzbühele sa už nejaký čas schádzajú pozorovatelia UFO. V noci sa tam pravidelne objavuje na oblohe podivuhodný žiariaci objekt. Na jednom pozorovaní sa zúčastní aj grófka so svojou sestrou Carolin, ktorá ju prišla navštíviť. Stanú sa svedkami škaredého výstupu, jedno dievča ktosi napadne a zlomí jej nos. A práve táto mladá žena je na druhý deň nájdená uškrtená vo svojom aute na neďalekej lesnej ceste. Ide o Ivonne Prebitzerovú, ktorá pracovala v penzióne Lindler, kde sa väčšina... pozorovateľov UFO ubytováva. Nina a Lukas narazia pri vyšetrovaní na Heinera Mosbacha, výstredného a stronóma, bývalého profesora z univerzity v Heidelbergu. Ten je presvedčený, že o pár rokov bude Zem neobývateľná, ľudia musia byť pripravení na útek, a preto musia nadviazať kontakt s mimozemšťanmi. S Yvonne sa ten večer pohádal, nebol to ale on, kto ju tak surovo napadol.",
-          "category": "Akční"
-        },
-        {
           "start": "20261216000500 +0000",
           "stop": "20261216013500 +0000",
           "title": "Aj múdry schybí",
@@ -13240,13 +13086,6 @@
           "category": ""
         },
         {
-          "start": "20261216150000 +0000",
-          "stop": "20261216160000 +0000",
-          "title": "No Data",
-          "description": "https://iptv-epg.org/help",
-          "category": ""
-        },
-        {
           "start": "20261216150500 +0000",
           "stop": "20261216160000 +0000",
           "title": "Kosti",
@@ -13272,13 +13111,6 @@
           "stop": "20261216162500 +0000",
           "title": "Prvé televízne noviny",
           "description": "Aktuálne a dynamické informácie z politickej a spoločensko-kultúrnej sféry z domova i zo zahraničia.",
-          "category": ""
-        },
-        {
-          "start": "20261216160000 +0000",
-          "stop": "20261216170000 +0000",
-          "title": "No Data",
-          "description": "https://iptv-epg.org/help",
           "category": ""
         },
         {
@@ -13324,13 +13156,6 @@
           "category": "Akční"
         },
         {
-          "start": "20261216170000 +0000",
-          "stop": "20261216180000 +0000",
-          "title": "No Data",
-          "description": "https://iptv-epg.org/help",
-          "category": ""
-        },
-        {
           "start": "20261216180000 +0000",
           "stop": "20261216185500 +0000",
           "title": "NCIS - Námorný vyšetrovací úrad",
@@ -13352,13 +13177,6 @@
           "category": ""
         },
         {
-          "start": "20261216180000 +0000",
-          "stop": "20261216190000 +0000",
-          "title": "No Data",
-          "description": "https://iptv-epg.org/help",
-          "category": ""
-        },
-        {
           "start": "20261216185500 +0000",
           "stop": "20261216195000 +0000",
           "title": "NCIS - Námorný vyšetrovací úrad",
@@ -13377,13 +13195,6 @@
           "stop": "20261216191500 +0000",
           "title": "Počasie",
           "description": "Aktuálna predpoveď počasia na najbližšie dni.",
-          "category": ""
-        },
-        {
-          "start": "20261216190000 +0000",
-          "stop": "20261216200000 +0000",
-          "title": "No Data",
-          "description": "https://iptv-epg.org/help",
           "category": ""
         },
         {
@@ -13429,25 +13240,11 @@
           "category": "Krimi"
         },
         {
-          "start": "20261216200000 +0000",
-          "stop": "20261216210000 +0000",
-          "title": "No Data",
-          "description": "https://iptv-epg.org/help",
-          "category": ""
-        },
-        {
           "start": "20261216205500 +0000",
           "stop": "20261216220500 +0000",
           "title": "Vraždy v Karibiku",
           "description": "S4 E6 — Rivi?re Pilote\nMélissa s pomocou psa objaví v lese mŕtve telo. Vzápätí ju však neznámy útočník napadne paralyzérom. Keď sa preberie z bezvedomia, zistí, že telo záhadne zmizlo.",
           "category": "Krimi"
-        },
-        {
-          "start": "20261216210000 +0000",
-          "stop": "20261216220000 +0000",
-          "title": "No Data",
-          "description": "https://iptv-epg.org/help",
-          "category": ""
         },
         {
           "start": "20261216215000 +0000",
@@ -13462,13 +13259,6 @@
           "title": "Špecialisti",
           "description": "S1 E226 — Sousedka\nMajitelka vietnamské restaurace je brutálně napadena a zemře. Specialisté se domnívají, že se stala obětí mafie, která vybírá výpalné, ale svědectví souseda je upře jiným směrem. Majiteľka vietnamskej reštaurácie Trán je brutálne napadnutá a zomrie. Špecialisti sa domnievajú, že sa stala obeťou mafie, ktorá vyberá výpalné. Svedectvo suseda však ukáže na násilníckeho Machara, ktorý v reštaurácii vyvolal konflikt s rasovým podtextom. Výpoveď ale nie je kompaktná a pri dôkladnejšom prešetrení dostáva trhliny. Sused si podľa všetkého prepadnutia vymyslel, zdá sa, že páchateľom je on sám. Vietnamská majiteľka Trán, sama vo finančných ťažkostiach, ho zrejme vydierala kvôli... jeho milenke, a preto sa rozhodol Trán odstrániť. Sused nakoniec prizná, že naozaj nič nevidel, pre padnutie sa však skutočne odohralo. Len ich namiesto neho videl niekto iný, kto sa však nechcel svedectvom kompromitovať.",
           "category": "Krimi"
-        },
-        {
-          "start": "20261216220000 +0000",
-          "stop": "20261216230000 +0000",
-          "title": "No Data",
-          "description": "https://iptv-epg.org/help",
-          "category": ""
         },
         {
           "start": "20261216220500 +0000",
@@ -13488,7 +13278,7 @@
           "start": "20261216230000 +0000",
           "stop": "20261217000000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -13509,7 +13299,7 @@
           "start": "20261217000000 +0000",
           "stop": "20261217010000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -13544,7 +13334,7 @@
           "start": "20261217010000 +0000",
           "stop": "20261217020000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -13572,7 +13362,7 @@
           "start": "20261217020000 +0000",
           "stop": "20261217030000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -13600,7 +13390,7 @@
           "start": "20261217030000 +0000",
           "stop": "20261217040000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -13628,7 +13418,7 @@
           "start": "20261217040000 +0000",
           "stop": "20261217050000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -13656,7 +13446,7 @@
           "start": "20261217050000 +0000",
           "stop": "20261217060000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -13670,7 +13460,7 @@
           "start": "20261217060000 +0000",
           "stop": "20261217070000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -13684,7 +13474,7 @@
           "start": "20261217070000 +0000",
           "stop": "20261217080000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -13719,7 +13509,7 @@
           "start": "20261217080000 +0000",
           "stop": "20261217090000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -13754,7 +13544,7 @@
           "start": "20261217090000 +0000",
           "stop": "20261217100000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -13782,7 +13572,7 @@
           "start": "20261217100000 +0000",
           "stop": "20261217110000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -13810,7 +13600,7 @@
           "start": "20261217110000 +0000",
           "stop": "20261217120000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -13831,7 +13621,7 @@
           "start": "20261217120000 +0000",
           "stop": "20261217130000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -13859,7 +13649,7 @@
           "start": "20261217130000 +0000",
           "stop": "20261217140000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -13880,7 +13670,7 @@
           "start": "20261217140000 +0000",
           "stop": "20261217150000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -13915,7 +13705,7 @@
           "start": "20261217150000 +0000",
           "stop": "20261217160000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -13943,7 +13733,7 @@
           "start": "20261217160000 +0000",
           "stop": "20261217170000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -13992,7 +13782,7 @@
           "start": "20261217170000 +0000",
           "stop": "20261217180000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14020,7 +13810,7 @@
           "start": "20261217180000 +0000",
           "stop": "20261217190000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14048,7 +13838,7 @@
           "start": "20261217190000 +0000",
           "stop": "20261217200000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14097,7 +13887,7 @@
           "start": "20261217200000 +0000",
           "stop": "20261217210000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14132,7 +13922,7 @@
           "start": "20261217210000 +0000",
           "stop": "20261217220000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14146,7 +13936,7 @@
           "start": "20261217220000 +0000",
           "stop": "20261217230000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14167,7 +13957,7 @@
           "start": "20261217230000 +0000",
           "stop": "20261218000000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14209,7 +13999,7 @@
           "start": "20261218000000 +0000",
           "stop": "20261218010000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14223,7 +14013,7 @@
           "start": "20261218010000 +0000",
           "stop": "20261218020000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14251,7 +14041,7 @@
           "start": "20261218020000 +0000",
           "stop": "20261218030000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14293,7 +14083,7 @@
           "start": "20261218030000 +0000",
           "stop": "20261218040000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14321,7 +14111,7 @@
           "start": "20261218040000 +0000",
           "stop": "20261218050000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14349,7 +14139,7 @@
           "start": "20261218050000 +0000",
           "stop": "20261218060000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14363,7 +14153,7 @@
           "start": "20261218060000 +0000",
           "stop": "20261218070000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14384,7 +14174,7 @@
           "start": "20261218070000 +0000",
           "stop": "20261218080000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14426,7 +14216,7 @@
           "start": "20261218080000 +0000",
           "stop": "20261218090000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14440,7 +14230,7 @@
           "start": "20261218090000 +0000",
           "stop": "20261218100000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14468,7 +14258,7 @@
           "start": "20261218100000 +0000",
           "stop": "20261218110000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14503,7 +14293,7 @@
           "start": "20261218110000 +0000",
           "stop": "20261218120000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14531,7 +14321,7 @@
           "start": "20261218120000 +0000",
           "stop": "20261218130000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14552,7 +14342,7 @@
           "start": "20261218130000 +0000",
           "stop": "20261218140000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14580,7 +14370,7 @@
           "start": "20261218140000 +0000",
           "stop": "20261218150000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14615,7 +14405,7 @@
           "start": "20261218150000 +0000",
           "stop": "20261218160000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14643,7 +14433,7 @@
           "start": "20261218160000 +0000",
           "stop": "20261218170000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14692,7 +14482,7 @@
           "start": "20261218170000 +0000",
           "stop": "20261218180000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14720,7 +14510,7 @@
           "start": "20261218180000 +0000",
           "stop": "20261218190000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14748,7 +14538,7 @@
           "start": "20261218190000 +0000",
           "stop": "20261218200000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14797,7 +14587,7 @@
           "start": "20261218200000 +0000",
           "stop": "20261218210000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14825,7 +14615,7 @@
           "start": "20261218210000 +0000",
           "stop": "20261218220000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14846,7 +14636,7 @@
           "start": "20261218220000 +0000",
           "stop": "20261218230000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14860,7 +14650,7 @@
           "start": "20261218230000 +0000",
           "stop": "20261219000000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14888,7 +14678,7 @@
           "start": "20261219000000 +0000",
           "stop": "20261219010000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14916,7 +14706,7 @@
           "start": "20261219010000 +0000",
           "stop": "20261219020000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14944,7 +14734,7 @@
           "start": "20261219020000 +0000",
           "stop": "20261219030000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14965,7 +14755,7 @@
           "start": "20261219030000 +0000",
           "stop": "20261219040000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14993,7 +14783,7 @@
           "start": "20261219040000 +0000",
           "stop": "20261219050000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -15035,7 +14825,7 @@
           "start": "20261219050000 +0000",
           "stop": "20261219060000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -15070,7 +14860,7 @@
           "start": "20261219060000 +0000",
           "stop": "20261219070000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -15098,7 +14888,7 @@
           "start": "20261219070000 +0000",
           "stop": "20261219080000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -15112,7 +14902,7 @@
           "start": "20261219080000 +0000",
           "stop": "20261219090000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -15133,7 +14923,7 @@
           "start": "20261219090000 +0000",
           "stop": "20261219100000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -15161,7 +14951,7 @@
           "start": "20261219100000 +0000",
           "stop": "20261219110000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -15182,7 +14972,7 @@
           "start": "20261219110000 +0000",
           "stop": "20261219120000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -15203,7 +14993,7 @@
           "start": "20261219120000 +0000",
           "stop": "20261219130000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -15231,14 +15021,14 @@
           "start": "20261219130000 +0000",
           "stop": "20261219140000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
           "start": "20261219140000 +0000",
           "stop": "20261219150000 +0000",
           "title": "No Data",
-          "description": "https://iptv-epg.org/help",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -15254,6 +15044,13 @@
           "title": "Horná Dolná",
           "description": "S6 E12\nJe možné, aby farár Hornej Dolnej zradil svojich veriacich? Ak nie, prečo potom chodí potajomky do Dolnej Dolnej.",
           "category": "Komedie"
+        },
+        {
+          "start": "20261219150000 +0000",
+          "stop": "20261219160000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
         },
         {
           "start": "20261219150500 +0000",
@@ -15284,6 +15081,13 @@
           "category": "Akční"
         },
         {
+          "start": "20261219160000 +0000",
+          "stop": "20261219170000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
+        },
+        {
           "start": "20261219162000 +0000",
           "stop": "20261219172000 +0000",
           "title": "Horná Dolná",
@@ -15296,6 +15100,13 @@
           "title": "Polícia Chicago",
           "description": "S11 E4 — Escape\nTorres sa po návrate z dovolenky ujíma nebezpečného prípadu obchodovania s drogami, pri ktorom sa musí infiltrovať do zločineckého prostredia. Vyšetrovanie v utajení je plné napätia a rizika.",
           "category": "Akční"
+        },
+        {
+          "start": "20261219170000 +0000",
+          "stop": "20261219180000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
         },
         {
           "start": "20261219172000 +0000",
@@ -15333,6 +15144,13 @@
           "category": ""
         },
         {
+          "start": "20261219180000 +0000",
+          "stop": "20261219190000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
+        },
+        {
           "start": "20261219185500 +0000",
           "stop": "20261219195000 +0000",
           "title": "Bez stopy",
@@ -15351,6 +15169,13 @@
           "stop": "20261219191000 +0000",
           "title": "Počasie",
           "description": "Aktuálna predpoveď počasia na najbližšie dni.",
+          "category": ""
+        },
+        {
+          "start": "20261219190000 +0000",
+          "stop": "20261219200000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -15410,6 +15235,13 @@
           "category": "Krimi"
         },
         {
+          "start": "20261219200000 +0000",
+          "stop": "20261219210000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
+        },
+        {
           "start": "20261219201000 +0000",
           "stop": "20261219205000 +0000",
           "title": "Susedia",
@@ -15429,6 +15261,13 @@
           "title": "Špecialisti",
           "description": "S1 E226 — Sousedka\nMajitelka vietnamské restaurace je brutálně napadena a zemře. Specialisté se domnívají, že se stala obětí mafie, která vybírá výpalné, ale svědectví souseda je upře jiným směrem. Majiteľka vietnamskej reštaurácie Trán je brutálne napadnutá a zomrie. Špecialisti sa domnievajú, že sa stala obeťou mafie, ktorá vyberá výpalné. Svedectvo suseda však ukáže na násilníckeho Machara, ktorý v reštaurácii vyvolal konflikt s rasovým podtextom. Výpoveď ale nie je kompaktná a pri dôkladnejšom prešetrení dostáva trhliny. Sused si podľa všetkého prepadnutia vymyslel, zdá sa, že páchateľom je on sám. Vietnamská majiteľka Trán, sama vo finančných ťažkostiach, ho zrejme vydierala kvôli... jeho milenke, a preto sa rozhodol Trán odstrániť. Sused nakoniec prizná, že naozaj nič nevidel, pre padnutie sa však skutočne odohralo. Len ich namiesto neho videl niekto iný, kto sa však nechcel svedectvom kompromitovať.",
           "category": "Krimi"
+        },
+        {
+          "start": "20261219210000 +0000",
+          "stop": "20261219220000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
         },
         {
           "start": "20261219212000 +0000",
@@ -15457,6 +15296,13 @@
           "title": "Zmiznutí a zabití",
           "description": "",
           "category": "Dokument"
+        },
+        {
+          "start": "20261219220000 +0000",
+          "stop": "20261219230000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
         },
         {
           "start": "20261219225500 +0000",
