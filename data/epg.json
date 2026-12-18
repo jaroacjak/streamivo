@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T11:55:23.760435Z",
+  "updatedAt": "2026-12-18T17:19:56.134496Z",
   "channels": {
     "joj": {
       "name": "JOJ",
@@ -12379,13 +12379,6 @@
           "category": "Akční"
         },
         {
-          "start": "20261218070000 +0000",
-          "stop": "20261218080000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
-        },
-        {
           "start": "20261218072500 +0000",
           "stop": "20261218074000 +0000",
           "title": "Varte s nami",
@@ -12421,25 +12414,11 @@
           "category": ""
         },
         {
-          "start": "20261218080000 +0000",
-          "stop": "20261218090000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
-        },
-        {
           "start": "20261218084000 +0000",
           "stop": "20261218093500 +0000",
           "title": "NCIS - Námorný vyšetrovací úrad",
           "description": "S5 E8 — Určený cíl\nNa taxík, který převáží klienta z Pentagonu, začne střílet kolem projíždějící motorka. Auto havaruje a oba pasažéři jsou následně na místě doslova popraveni. O loupež se zjevně nejedná a vyšetřování ukáže, že hlavním cílem útoku byl taxikář.. Kontraadmirál jede taxíkem na důležitou schůzku, když po něm začne střílet posádka motocyklu. Zabije jak admirála, tak taxikáře. Tým NCIS, povolaný k případu, zjišťuje, že plánovanou obětí nebyl admirál, ale taxikář, který svým profilem odpovídá burundskému povstalci, jemuž se podařilo ze své vlasti utéct a získat ve Státech statut politického uprchlíka. Když do USA dorazí jeho manželka, aby identifikovala tělo, zjistí, že nejede o jejího manžela.",
           "category": "Akční"
-        },
-        {
-          "start": "20261218090000 +0000",
-          "stop": "20261218100000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
         },
         {
           "start": "20261218091000 +0000",
@@ -12461,13 +12440,6 @@
           "title": "NCIS - Námorný vyšetrovací úrad",
           "description": "S5 E9 — Ztráty a nálezy\nNCIS navštíví skupina malých skautů, kterým Abby nadšeně vysvětluje, jak funguje program založený na snímání otisků prstů. To ještě vůbec netuší, jaké pozdvižení způsobí, když přiloží ruku jednoho z chlapců ke scanu a program ji informuje, že tento chlapec byl unesen.. McGee jako instruktor skautů přivede svou skupinu na exkurzi do NCIS. Když procházejí Abbyinou laboratoří, chtějí vidět práci s databází AFIS. Abby namátkou vybere chlapce, sejme mu otisk a nechá ho databází projet. Vzápětí se ukáže, že chlapec je vedený jako unesený svým vlastním otcem. Tým začne otce prošetřovat, a ukáže se, že je hledaný pro vraždu majitele obchodu. Proto zřejmě utekl i se svým synem. Otec se ale cítí nevinný a Gibb mu věří. Nastraží tedy na skutečného pachatele past.",
           "category": "Akční"
-        },
-        {
-          "start": "20261218100000 +0000",
-          "stop": "20261218110000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
         },
         {
           "start": "20261218101000 +0000",
@@ -12498,13 +12470,6 @@
           "category": "Akční"
         },
         {
-          "start": "20261218110000 +0000",
-          "stop": "20261218120000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
-        },
-        {
           "start": "20261218110500 +0000",
           "stop": "20261218114500 +0000",
           "title": "Rodinné prípady",
@@ -12526,13 +12491,6 @@
           "category": ""
         },
         {
-          "start": "20261218120000 +0000",
-          "stop": "20261218130000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
-        },
-        {
           "start": "20261218122500 +0000",
           "stop": "20261218132000 +0000",
           "title": "Búrlivé víno",
@@ -12545,13 +12503,6 @@
           "title": "V mene zákona",
           "description": "",
           "category": "Krimi"
-        },
-        {
-          "start": "20261218130000 +0000",
-          "stop": "20261218140000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
         },
         {
           "start": "20261218130500 +0000",
@@ -12573,13 +12524,6 @@
           "title": "Kosti",
           "description": "S4 E25 — Konec na začátku\nCelý jeffersonský tým je ve finále 4.řady na seznamu podezřelých z vraždy. Každý se stává podezřelým, když je v populárním nočním klubu zvaném \"Laborka\" nalezeno mrtvé tělo. V neobvyklé zápletce na sebe Brennanová, Booth a jeffersonský tým berou role na hony vzdálené jejich běžným povinnostem, jako třeba servírka v nočním klubu či místní policie. A jako speciální hosty uvidíme Maxe - otce Brennanové, Jareda - Boothova bratra (Brendan Fehr) a členy skupiny Mötley Crüe.",
           "category": "Komedie"
-        },
-        {
-          "start": "20261218140000 +0000",
-          "stop": "20261218150000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
         },
         {
           "start": "20261218141000 +0000",
@@ -14339,6 +14283,13 @@
           "category": "Akční"
         },
         {
+          "start": "20261221070000 +0000",
+          "stop": "20261221080000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
+        },
+        {
           "start": "20261221072000 +0000",
           "stop": "20261221082000 +0000",
           "title": "Vraždy v Kitzbühele",
@@ -14374,11 +14325,25 @@
           "category": ""
         },
         {
+          "start": "20261221080000 +0000",
+          "stop": "20261221090000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
+        },
+        {
           "start": "20261221082000 +0000",
           "stop": "20261221092500 +0000",
           "title": "Slečna Holmesová",
           "description": "S1 E5 — -20 degrés\nMladá majsterka výroby zmrzliny Jiyoung je nájdená mŕtva, zamrznutá v mraziarni továrne, kde pracovala. Kým Chris sa zameriava na jej napäté pracovné vzťahy, Charlie sa snaží zistiť, kto vlastne Jiyoung bola. Postupne odhalí, že miesto činu pripomína improvizovanú kryoterapiu, ktorá sa zmenila na smrteľnú pascu. Vyšetrovanie privedie políciu k zisteniu, že Jiyoung mala mimomanželský pomer s Vincentom, riaditeľom továrne a práve on sa pre Chrisa stáva hlavným podozrivým. Charlie, ktorá sa... medzitým odcudzila Samymu po ich návrate z Londýna, stráca pôdu pod nohami a nedokáže Chrisa presvedčiť o Vincentovej nevine. Musí nájsť v sebe silu, aby prípad dotiahla do konca a zároveň napravila svoj vzťah so Samym. Spolu prídu v poslednej chvíli, aby zabránili ďalšej tragédii.",
           "category": "Mysteriozní"
+        },
+        {
+          "start": "20261221090000 +0000",
+          "stop": "20261221100000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
         },
         {
           "start": "20261221090500 +0000",
@@ -14416,6 +14381,13 @@
           "category": ""
         },
         {
+          "start": "20261221100000 +0000",
+          "stop": "20261221110000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
+        },
+        {
           "start": "20261221103000 +0000",
           "stop": "20261221113000 +0000",
           "title": "Policajné prípady",
@@ -14434,6 +14406,13 @@
           "stop": "20261221114000 +0000",
           "title": "Rodinné prípady",
           "description": "Tri sestry Skutočné príbehy ľudí, ktorým sa život vymkol z rúk. Tri sestry: Sestry Tamara a Táňa sú síce bohaté, no veľmi sa im nedarí. Jedna má problémy v práci, druhá sa rozvádza. Tretia Markéta žije skromnejšie, je šťastne vydatá, no aj tak je často na posmech sestrám. Nepáči sa im, že žije s mužom, ktorý ju nedokáže zabezpečiť..",
+          "category": ""
+        },
+        {
+          "start": "20261221110000 +0000",
+          "stop": "20261221120000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14458,6 +14437,13 @@
           "category": "Akční"
         },
         {
+          "start": "20261221120000 +0000",
+          "stop": "20261221130000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
+        },
+        {
           "start": "20261221124500 +0000",
           "stop": "20261221140500 +0000",
           "title": "V mene zákona",
@@ -14470,6 +14456,20 @@
           "title": "Kučeravá Sue",
           "description": "Tulák a příležitostný podvodník Bill Dancer přijíždí do Chicaga se svojí devítiletou společnicí Sue. Za pomoci starého triku, když předstírá, že je sražen autem, se mu podaří vymámit z vyděšené řidičky Frey Ellisonové večeři. Po noci strávené v noclehárně se oba tuláci znovu setkávají s Grey, která tentokrát Billa srazí doopravdy. Mladá žena, která pracuje jako úspěšná advokátka, pozve Billa i jeho kudrnatou partnerku k sobě. Má pocit, že by se především o Sue měla postarat, i když se kvůli... tomu pohádá se svým upjatým přítelem Walkerem. Opatří oběma nové šaty a přinutí Billa, aby si sehnal práci. Walker, který vycítí vzrůstající náklonnost mezi Grey a Billem, se postará, aby se Bill, který se zcela nerozloučil se svojí podvodnickou minulostí, dostal do vězení. Sue skončí v dětském domově. Walker však podcenil Greyinu odhodlanost a probouzejí se city. Mladá advokátka dosáhne toho, že Sue je svěřena do její péče a ani Bill ve vězení dlouho nepobude .. Sentimentální rodinná komedie o tom, jak nečekané setkání změní život dvou tuláků a jedné úspěšné advokátky. Úsměvný a notně dojímavý příběh se odehrává v Chicagu, kam přijíždí tulák Bill Dancer s devítiletou holčičkou, které říká Kudrnatá Sue. Poté, co jsou vyhozeni z nóbl restaurace, přesvědčí Bill dívenku, aby ho praštila klackem a pak úspěšně předstírá, že ho srazilo auto, které řídila úspěšná mladá advokátka Grey Ellisonová. Vystrašená žena, která právě pracuje na... rozvodu vlivného politika Arnolda, je vezme na jídlo do blízkého podniku. Podivná dvojice jí nejde z hlav y a když Billa další den nešťastnou náhodou opravdu srazí, odveze oba do svého přepychového bytu. V noci se pohádá se svým milencem Walterem a později také s Billem, když zjistí, že dívka neumí číst. Vyjde najevo, že Bill není dívčin otec. Žil s její matkou a když zemřela, začal se o Sue starat. Právnička se začne s dívkou sbližovat a tráví hezké chvíle také s Billem, který si našel práci na stavbě. Po příjemném večeru, který si nenechají pokazit ani urážkami samolibého Waltera, se Grey a Bill poprvé políbí. Walter však zatelefonuje úřadům, po jejichž zásahu skončí Bill ve vězení a Sue v dětském domově. Grey dosáhne propuštění Billa na kauci a od politika Arnolda získá výměnou za kompromitující materiály slib, že Sue bude svěřena do její péče. Dívenka Grey prozradí, že Bill teď asi odejde, protože jen chtěl, aby o ni bylo postaráno, a to už se stalo. Obě spěchají domů, kde na ně čeká dopis od Billa.",
           "category": "Drama"
+        },
+        {
+          "start": "20261221130000 +0000",
+          "stop": "20261221140000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
+        },
+        {
+          "start": "20261221140000 +0000",
+          "stop": "20261221150000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
         },
         {
           "start": "20261221140500 +0000",
