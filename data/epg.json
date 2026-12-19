@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:24:55.062872Z",
+  "updatedAt": "2026-12-19T16:27:13.881667Z",
   "channels": {
     "joj": {
       "name": "JOJ",
@@ -12708,25 +12708,11 @@
           "category": "Dobrodružný"
         },
         {
-          "start": "20261219070000 +0000",
-          "stop": "20261219080000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
-        },
-        {
           "start": "20261219073000 +0000",
           "stop": "20261219083000 +0000",
           "title": "Zmiznutí a zabití",
           "description": "",
           "category": "Dokument"
-        },
-        {
-          "start": "20261219080000 +0000",
-          "stop": "20261219090000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
         },
         {
           "start": "20261219083000 +0000",
@@ -12741,13 +12727,6 @@
           "title": "Pán profesor",
           "description": "S4 E12\nJakubova dcéra Zuzana dočasne skončí u Sama s Klaudiou, kým je Jakub na ďalekej pracovnej ceste. Zuzana kedysi trpela sebapoškodzovaním, rezala sa na predlaktiach. Časom sa jej našťastie podarilo dostať tento problém pod kontrolu. Nešťastné zaľúbenie sa do problémového Juraja spustí u Zuzany relaps, s ktorým si Jakub nedokáže poradiť. Až Samo otvorí medzi otcom a dcérou nový, úprimný spôsob komunikácie. A Juraj si zahrávaním sa so Zuzaniným srdcom poriadne zavarí u Emmy, ktorá už k nemu... pomaly začínala meniť svoj odmietavý postoj.",
           "category": "Komedie"
-        },
-        {
-          "start": "20261219090000 +0000",
-          "stop": "20261219100000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
         },
         {
           "start": "20261219091000 +0000",
@@ -12771,13 +12750,6 @@
           "category": "Komedie"
         },
         {
-          "start": "20261219100000 +0000",
-          "stop": "20261219110000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
-        },
-        {
           "start": "20261219101000 +0000",
           "stop": "20261219123500 +0000",
           "title": "SuperStar",
@@ -12792,13 +12764,6 @@
           "category": "Krimi"
         },
         {
-          "start": "20261219110000 +0000",
-          "stop": "20261219120000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
-        },
-        {
           "start": "20261219111000 +0000",
           "stop": "20261219130000 +0000",
           "title": "Sám doma: Stratení na letisku",
@@ -12811,13 +12776,6 @@
           "title": "Vraždy v Karibiku",
           "description": "S4 E2 — La Pagerie\nPočas vyšetrovania Mélissa a Gaëlle zistia, že Cyril pracuje v utajení v jazdeckom centre, pretože Alexis je zapletený do nelegálneho obchodovania a prania špinavých peňazí. Cyril navrhne Mélisse, aby mu pri tejto tajnej operácii pomohla.",
           "category": "Krimi"
-        },
-        {
-          "start": "20261219120000 +0000",
-          "stop": "20261219130000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
         },
         {
           "start": "20261219123500 +0000",
@@ -12839,20 +12797,6 @@
           "title": "Popoluška (1-2)",
           "description": "Moderní verze klasické pohádky, zasazená do stylového prostředí Říma padesátých let. Nadanou pianisty Auroru vychovává po smrti její matky při porodu jen otec, známý dirigent Valerio. V naději, že umožní své dceři opět vyrůstat v kompletní rodině, se ožení s její vychovatelkou Irenou. Aurora se jednoho dne seznámí s tajemným Sebastianem, citlivým chlapcem ze sousedství, který sní o tom, že se stane spisovatelem. Její štěstí se však zhroutí, když neočekávaně zemře otec Valerio a Aurora zůstane bez jeho ochrany v péči své macechy Ireny, která ji chce připravit o rodinné dědictví.",
           "category": "Drama"
-        },
-        {
-          "start": "20261219130000 +0000",
-          "stop": "20261219140000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
-        },
-        {
-          "start": "20261219140000 +0000",
-          "stop": "20261219150000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
         },
         {
           "start": "20261219141000 +0000",
@@ -14619,6 +14563,13 @@
           "category": "Akční"
         },
         {
+          "start": "20261222070000 +0000",
+          "stop": "20261222080000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
+        },
+        {
           "start": "20261222072500 +0000",
           "stop": "20261222075000 +0000",
           "title": "Varte s nami",
@@ -14654,11 +14605,25 @@
           "category": ""
         },
         {
+          "start": "20261222080000 +0000",
+          "stop": "20261222090000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
+        },
+        {
           "start": "20261222083500 +0000",
           "stop": "20261222093000 +0000",
           "title": "NCIS - Námorný vyšetrovací úrad",
           "description": "S5 E12 — Sledování\nNCIS má za úkol sledovat místo, kde kdosi schoval supertajný námořní radar pro torpédoborec. Tip dostali mailem, který šel přes několik serverů, aby autor zůstal v anonymitě. Když chce firma, která na vývoji radaru strávila deset let, přístroj vrátit, zjistí se, že je radar pryč.. Někdo ukradne právě vyvíjený, přísně tajný radarový systém, určený pro americký námořní torpédoborec. NCIS dostane tip, že je radar ukrytý ve skladu v pochybné čtvrti. Tým oblast sleduje, ale i tak se pachateli podaří radar znovu ukrást. Přitom je na ulici před jejich očima zabit neznámý muž. Jak se později ukáže, je to jejich tajemný informátor. A tak, Gibbs musí spojit síly s místní policií a kromě radaru začít hledat vraha.",
           "category": "Akční"
+        },
+        {
+          "start": "20261222090000 +0000",
+          "stop": "20261222100000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
         },
         {
           "start": "20261222092000 +0000",
@@ -14682,6 +14647,13 @@
           "category": "Akční"
         },
         {
+          "start": "20261222100000 +0000",
+          "stop": "20261222110000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
+        },
+        {
           "start": "20261222102500 +0000",
           "stop": "20261222113000 +0000",
           "title": "Policajné prípady",
@@ -14700,6 +14672,13 @@
           "stop": "20261222113000 +0000",
           "title": "Rodinné prípady",
           "description": "Dvojča Skutočné príbehy ľudí, ktorým sa život vymkol z rúk. Dvojča: Rudo a Saša sa brali len nedávno. V prvom ročníku vysokej školy Saša neplánovane otehotnela, a keďže Rudo bol jej prvou veľkou láskou, zobrali sa. Krvné testy narodeného syna však ukazujú, že, čo sa týka, rodičovstva, niečo nie je v poriadku..",
+          "category": ""
+        },
+        {
+          "start": "20261222110000 +0000",
+          "stop": "20261222120000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14724,6 +14703,13 @@
           "category": ""
         },
         {
+          "start": "20261222120000 +0000",
+          "stop": "20261222130000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
+        },
+        {
           "start": "20261222121000 +0000",
           "stop": "20261222130500 +0000",
           "title": "Búrlivé víno",
@@ -14745,6 +14731,13 @@
           "category": "Krimi"
         },
         {
+          "start": "20261222130000 +0000",
+          "stop": "20261222140000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
+        },
+        {
           "start": "20261222130500 +0000",
           "stop": "20261222140000 +0000",
           "title": "Rodinné prípady",
@@ -14763,6 +14756,13 @@
           "stop": "20261222144500 +0000",
           "title": "Aj múdry schybí - Silvester 2003",
           "description": "Silvestrovská sonda do hlbín našich nevedomostí.",
+          "category": ""
+        },
+        {
+          "start": "20261222140000 +0000",
+          "stop": "20261222150000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
