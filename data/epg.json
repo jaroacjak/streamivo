@@ -1,135 +1,9 @@
 {
-  "updatedAt": "2026-12-18T21:32:05.337064Z",
+  "updatedAt": "2026-12-19T03:40:25.459693Z",
   "channels": {
     "joj": {
       "name": "JOJ",
       "programmes": [
-        {
-          "start": "20261217230000 +0000",
-          "stop": "20261217233000 +0000",
-          "title": "Noviny TV JOJ",
-          "description": "",
-          "category": ""
-        },
-        {
-          "start": "20261217230500 +0000",
-          "stop": "20261217231000 +0000",
-          "title": "Zabi nudu!",
-          "description": "",
-          "category": "Pro Děti"
-        },
-        {
-          "start": "20261217231000 +0000",
-          "stop": "20261217231500 +0000",
-          "title": "Zabi nudu!",
-          "description": "",
-          "category": "Pro Děti"
-        },
-        {
-          "start": "20261217231000 +0000",
-          "stop": "20261217235500 +0000",
-          "title": "Bedminton",
-          "description": "World Tour Finals - finále dvojhra ženy: Wang - Chen (obe Čína) Záznam bedmintonového zápasu.",
-          "category": ""
-        },
-        {
-          "start": "20261217231500 +0000",
-          "stop": "20261217232000 +0000",
-          "title": "Knihy od Stonožky",
-          "description": "Slovenská relácia (2022). Ponorte sa do sveta fantázie, nazrite na miesta, o ktorých ste ani nesnívali alebo sa naučte čosi nové s parádnymi knihami. Televízia Jojko vám prinesie tipy na pekné, užitočné či nové tituly. Deti sa zabavia a dospelí získajú cenné informácie o tom, ako čítať s deťmi a ako ich viesť k čítaniu. Knižka, to je kamoška.",
-          "category": ""
-        },
-        {
-          "start": "20261217232000 +0000",
-          "stop": "20261217232500 +0000",
-          "title": "Naše prasiatko",
-          "description": "",
-          "category": "Animovaný"
-        },
-        {
-          "start": "20261217232500 +0000",
-          "stop": "20261217234000 +0000",
-          "title": "Fidlivareška",
-          "description": "Zmrzlina Kde bolo, tam bolo, za tromi horami jabĺk, za tromi vŕškami z tvarohu, kde sa mak lial a mlieko sypalo bola raz jedna vareška. Táto vareška mala čarovnú moc a každý, kto ju stretol, v okamihu vedel variť. Verte či neverte, Fidlikanti ju na svojich cestách stretli a ona ich naučila variť skvelé tradičné slovenské dobroty. Pozorne sledujte a naučte sa ich spolu s nimi. Dobru chuť, fidli-fidli. Slovenská hudobno-náučná relácia, 2021. (do 12 rokov).",
-          "category": ""
-        },
-        {
-          "start": "20261217233000 +0000",
-          "stop": "20261217234000 +0000",
-          "title": "Šport",
-          "description": "",
-          "category": ""
-        },
-        {
-          "start": "20261217233500 +0000",
-          "stop": "20261218024000 +0000",
-          "title": "Spengler Cup",
-          "description": "Fribourg-Gottéron - IFK Helsinki Záznam zápasu hokejového turnaja Spengler Cup.",
-          "category": ""
-        },
-        {
-          "start": "20261217234000 +0000",
-          "stop": "20261217235000 +0000",
-          "title": "Najlepšie počasie",
-          "description": "",
-          "category": ""
-        },
-        {
-          "start": "20261217234000 +0000",
-          "stop": "20261218003000 +0000",
-          "title": "Hľadači pravdy",
-          "description": "S2 E3 — Noah's Ark\nBůh, nespokojený s lidstvem, se rozhodl zaplavit svět. Ušetřen měl být pouze Noe a jeho rodina, spolu s párem od každého zvířete. Příběh o potopě světa se objevuje v mýtech a legendách téměř všech starověkých civilizací. Odehrála se katastrofická potopa tak, jak ji popisuje Bible a další texty? Leží zbytky Noemovy archy dodnes na hoře Ararat? Hledači pravdy se pokusí najít odpovědi.",
-          "category": "Historický"
-        },
-        {
-          "start": "20261217234000 +0000",
-          "stop": "20261217235500 +0000",
-          "title": "Tani tani s Nely",
-          "description": "Slovenská náučno-zábavná relácia (2019). Roztancujte sa s nami v novej zábavnej relácii! Tanečníčka Nely vás naučí základné kroky rôznych tancov. Dozviete sa, ako bojovať s trémou, prečo je dôležitý pitný režim, čo všetko urobí vaše vystúpenie výnimočným, alebo aké sú rôzne národné tance. Zaspievajte si a zatancujte na veselé pesničky exkluzívne na TV JOJKO.",
-          "category": ""
-        },
-        {
-          "start": "20261217234500 +0000",
-          "stop": "20261218004000 +0000",
-          "title": "Extrémní případy",
-          "description": "Chudák maminka Extrémní soudní případy ze Slovenska plné emocí, které jsou inspirovány skutečností (2012). Účinkují: J. Buršáková a další. Režie: B. Mišík. Marie se ani rok po maminčině smrti neumí smířit s jejím odchodem na věčnost, ale kromě toho ji trápí i fakt, že matka neodešla na druhý svět klidně. V den pohřbu totiž zjistila, že s mámou v truhle někdo manipuloval. Její podezření, že se událo něco hrozného, se bohužel naplnilo. Nebohá byla sexuálně zneužita. Přímo tam, v Domě smutku.",
-          "category": ""
-        },
-        {
-          "start": "20261217235000 +0000",
-          "stop": "20261218001500 +0000",
-          "title": "Krimi",
-          "description": "",
-          "category": ""
-        },
-        {
-          "start": "20261217235500 +0000",
-          "stop": "20261218004500 +0000",
-          "title": "Noviny TV JOJ",
-          "description": "",
-          "category": ""
-        },
-        {
-          "start": "20261217235500 +0000",
-          "stop": "20261218000500 +0000",
-          "title": "Medzi nami zvieratkami",
-          "description": "",
-          "category": "Animovaný"
-        },
-        {
-          "start": "20261217235500 +0000",
-          "stop": "20261218005500 +0000",
-          "title": "Bedminton",
-          "description": "World Tour Finals - finále štvorhra muži: Čína - Južná Kórea Záznam bedmintonového zápasu.",
-          "category": ""
-        },
-        {
-          "start": "20261218000000 +0000",
-          "stop": "20261218010000 +0000",
-          "title": "Profesionáli",
-          "description": "S8 E6\nMestečko zažíva veľkú udalosť. Olympijský oheň sa vracia zo Soči do Atén a na presun vzácnej pochodne majú dozerať muži kapitána Maroša Nagya. O získanie vzácneho plameňa majú veľký záujem aj José a Bojo, ako inak, z obchodných dôvodov. V mestečku však paralelne dochádza aj k bizarnej forme zločinu, keď záhadne miznú všetky pneumatiky priamo z áut. A v tom istom čase sa zhodou okolností na pulte Café Baru Riviéra objavujú zaručene originálne puky z olympijského hokejového turnaja, podpísané... slávnymi slovenskými hráčmi. Kapitán Maroš Nagy s Boborovským, Húrkom, Skarlet Balážikovou, Mikim a Šaňom opäť spájajú svoje sily, aby v nemenovanom mestečku zápasili s kriminálnymi živlami a nastolili poriadok. Městečko zažívá velkou událost. Olympijský oheň se vrací ze Soči do Atén a na přesun vzácné pochodně mají dohlížet muži kapitána Maroše Nagye. O získání vzácného plamene mají velký zájem i José a Bojo, jak jinak, z obchodních důvodů. V městečku však paralelně dochází i k bizarní formě zločinu, kdy záhadně mizí všechny pneumatiky přímo z aut. A v téže době se shodou okolností na pultu Café Baru Riviéra objevují zaručeně originální puky z olympijského hokejového turnaje, podepsané slavnými... slovenskými hráči. Kapitán Maroš Nagy s Boborovským, Hůrkou, Skarlet Balážikovou, Mikim a Šaněm opět sp ojují své síly, aby v nejmenovaném městečku zápasili s kriminálními živly a nastolili pořádek.",
-          "category": "Komedie"
-        },
         {
           "start": "20261218000500 +0000",
           "stop": "20261218001000 +0000",
@@ -12218,41 +12092,6 @@
       "name": "Markíza",
       "programmes": [
         {
-          "start": "20261217231000 +0000",
-          "stop": "20261217235500 +0000",
-          "title": "Horná Dolná",
-          "description": "S3 E6 — Rallye\nV Hornej Dolnej prepukne boj o funkciu starostu..",
-          "category": "Komedie"
-        },
-        {
-          "start": "20261217231500 +0000",
-          "stop": "20261218000000 +0000",
-          "title": "Kosti",
-          "description": "S4 E25 — Konec na začátku\nCelý jeffersonský tým je ve finále 4.řady na seznamu podezřelých z vraždy. Každý se stává podezřelým, když je v populárním nočním klubu zvaném \"Laborka\" nalezeno mrtvé tělo. V neobvyklé zápletce na sebe Brennanová, Booth a jeffersonský tým berou role na hony vzdálené jejich běžným povinnostem, jako třeba servírka v nočním klubu či místní policie. A jako speciální hosty uvidíme Maxe - otce Brennanové, Jareda - Boothova bratra (Brendan Fehr) a členy skupiny Mötley Crüe.",
-          "category": "Komedie"
-        },
-        {
-          "start": "20261217232500 +0000",
-          "stop": "20261218011000 +0000",
-          "title": "Kobra 11",
-          "description": "S29 E2 — Bedingungslos\nDve dievčatá ukradnú mimoriadne drahý liek, ktorý potrebuje priateľ jednej z nich. Nevyliečiteľne chorému mužovi by totiž mohol dať nádej na uzdravenie. Čoskoro sa však ukáže, že lieky sú falšované, a preto neúčinné. Po liekoch pátra aj bývalý policajt, ktorý sa zúfalo snaží zachrániť svojho syna. Osudy všetkých zúčastnených sa napokon pretnú so Semirou a Vicky, ktorí sa pokúsia vyriešiť tento komplikovaný prípad. Vyšetrovanie však bude mať aj vážne osobné dôsledky, najmä pre Semira. Napätie... a tlak spojené s prípadom výrazne zasiahnu aj do jeho vzťahu s Biancou.",
-          "category": "Akční"
-        },
-        {
-          "start": "20261217235500 +0000",
-          "stop": "20261218013000 +0000",
-          "title": "Aj múdry schybí",
-          "description": "Zábavná relácia s Elenou Vacvalovou a Oliverom Andrásym. Hostia programu: M. Paveleková, C. Kassai.",
-          "category": ""
-        },
-        {
-          "start": "20261218000000 +0000",
-          "stop": "20261218004000 +0000",
-          "title": "Vraždy v Kitzbühele",
-          "description": "S20 E2 — Ukradené sny\nTým policejních detektivů řeší komplikované případy vražd v Kitzbühelu a okolí, z nichž mnohé zahrnují příslušníky bohatých a mocných lidí. Mladý černošský tínedžer je nájdený mŕtvy na Choralpe. Tím SOKO spočiatku vyšetruje v utečeneckých kruhoch, no podozrenie sa čoskoro zameria na bývalého futbalového profesionála Gernota Halterera. Ten sa medzitým stal hráčskym agentom a sprostredkováva africké talenty klubom po celej Európe.",
-          "category": "Akční"
-        },
-        {
           "start": "20261218004000 +0000",
           "stop": "20261218013000 +0000",
           "title": "Vraždy v Karibiku",
@@ -12554,13 +12393,6 @@
           "category": ""
         },
         {
-          "start": "20261218150000 +0000",
-          "stop": "20261218160000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
-        },
-        {
           "start": "20261218160000 +0000",
           "stop": "20261218170000 +0000",
           "title": "Vraždy v Kitzbühele",
@@ -12579,13 +12411,6 @@
           "stop": "20261218162500 +0000",
           "title": "Prvé televízne noviny",
           "description": "Aktuálne a dynamické informácie z politickej a spoločensko-kultúrnej sféry z domova i zo zahraničia.",
-          "category": ""
-        },
-        {
-          "start": "20261218160000 +0000",
-          "stop": "20261218170000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -12638,13 +12463,6 @@
           "category": "Akční"
         },
         {
-          "start": "20261218170000 +0000",
-          "stop": "20261218180000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
-        },
-        {
           "start": "20261218180000 +0000",
           "stop": "20261218185500 +0000",
           "title": "NCIS - Námorný vyšetrovací úrad",
@@ -12666,13 +12484,6 @@
           "category": ""
         },
         {
-          "start": "20261218180000 +0000",
-          "stop": "20261218190000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
-        },
-        {
           "start": "20261218185500 +0000",
           "stop": "20261218195000 +0000",
           "title": "NCIS - Námorný vyšetrovací úrad",
@@ -12691,13 +12502,6 @@
           "stop": "20261218191500 +0000",
           "title": "Počasie",
           "description": "Aktuálna predpoveď počasia na najbližšie dni.",
-          "category": ""
-        },
-        {
-          "start": "20261218190000 +0000",
-          "stop": "20261218200000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -12743,13 +12547,6 @@
           "category": "Mysteriozní"
         },
         {
-          "start": "20261218200000 +0000",
-          "stop": "20261218210000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
-        },
-        {
           "start": "20261218201000 +0000",
           "stop": "20261218204500 +0000",
           "title": "Kuchyňa",
@@ -12771,13 +12568,6 @@
           "category": "Mysteriozní"
         },
         {
-          "start": "20261218210000 +0000",
-          "stop": "20261218220000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
-        },
-        {
           "start": "20261218213000 +0000",
           "stop": "20261218231500 +0000",
           "title": "Partička",
@@ -12790,13 +12580,6 @@
           "title": "Román pro ženy",
           "description": "Ovdovělá Simona Stašová marně hledá svého vysněného cizince a upřímně nesnáší \"typické\" Čechy. Když se její dcera Zuzana Kanócz zamiluje do Marka Vašuta, netuší, že je to ten buran, se kterým se před dvaceti lety rozešla. Dvacetiletá Laura, redaktorka bulvárního ženského týdeníku Vyrovnaná žena, si v metru všimne na reklamních tabulích milostného dopisu, který je podepsán Oliverem. O stejném dopisu se baví ženy v kadeřnictví, kam má namířeno. Je mezi nimi i její matka, rozvedená překladatelka Jana, která nesnáší české muže. Její první láskou byl egoista Pažout, kterému nikdy neodpustila, že přišel do divadla pozdě, a navíc ve svetru. Neuspokojil ji ani první manžel, který sice sehnal byt, ale jinak byl stejný... buran jako Pažout. Naštěstí onemocněl rakovinou a zemřel. Od té doby Jana hledá toho pravého. Hledá ho i Laura, která vypráví, jak se před dvěma lety seznámila v Tatrách s Oliverem, osamělým starším mužem. Po jedné schůzce skončí s Oliverem doma, překvapí je matka a dostane hysterický záchvat, protože v Oliverovi pozná Pažouta. Okamžitě ho vyhodí. Laura přistihne na vánočním večírku Olivera v objetí s bývalou přítelkyní, ale on si ji usmíří poukazy na Kanárské ostrovy. Po roce se však v jejich vztahu objeví první trhliny a hádky..",
           "category": "Komedie"
-        },
-        {
-          "start": "20261218220000 +0000",
-          "stop": "20261218230000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
         },
         {
           "start": "20261218220500 +0000",
@@ -14493,6 +14276,13 @@
           "category": ""
         },
         {
+          "start": "20261221150000 +0000",
+          "stop": "20261221160000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
+        },
+        {
           "start": "20261221150500 +0000",
           "stop": "20261221160000 +0000",
           "title": "Kosti",
@@ -14518,6 +14308,13 @@
           "stop": "20261221162500 +0000",
           "title": "Prvé televízne noviny",
           "description": "Aktuálne a dynamické informácie z politickej a spoločensko-kultúrnej sféry z domova i zo zahraničia.",
+          "category": ""
+        },
+        {
+          "start": "20261221160000 +0000",
+          "stop": "20261221170000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14570,6 +14367,13 @@
           "category": "Akční"
         },
         {
+          "start": "20261221170000 +0000",
+          "stop": "20261221180000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
+        },
+        {
           "start": "20261221180000 +0000",
           "stop": "20261221185500 +0000",
           "title": "NCIS - Námorný vyšetrovací úrad",
@@ -14591,6 +14395,13 @@
           "category": ""
         },
         {
+          "start": "20261221180000 +0000",
+          "stop": "20261221190000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
+        },
+        {
           "start": "20261221185500 +0000",
           "stop": "20261221195000 +0000",
           "title": "NCIS - Námorný vyšetrovací úrad",
@@ -14609,6 +14420,13 @@
           "stop": "20261221191500 +0000",
           "title": "Počasie",
           "description": "Aktuálna predpoveď počasia na najbližšie dni.",
+          "category": ""
+        },
+        {
+          "start": "20261221190000 +0000",
+          "stop": "20261221200000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14654,11 +14472,25 @@
           "category": "Krimi"
         },
         {
+          "start": "20261221200000 +0000",
+          "stop": "20261221210000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
+        },
+        {
           "start": "20261221210000 +0000",
           "stop": "20261221220500 +0000",
           "title": "Vraždy v Karibiku",
           "description": "S5 E2 — La Lézarde\nPatricka Dantina, známeho majiteľa reštaurácie, nájdu zavraždeného v jeho podniku. Mélissu prekvapí, keď na mieste činu stretne Man Doucelette, jednu z najlepších priateliek svojej starej mamy. Vyšetrovanie privedie Mélissu a Gaëlle k prípadu obťažovania, z ktorého bol Patrick v minulosti obvinený. Situácia sa však skomplikuje, keď sa Man Doucelette a ďalšia kuchárka nečakane priznajú k jeho vražde.",
           "category": "Krimi"
+        },
+        {
+          "start": "20261221210000 +0000",
+          "stop": "20261221220000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
         },
         {
           "start": "20261221211000 +0000",
@@ -14673,6 +14505,13 @@
           "title": "Vianočný Kameňák",
           "description": "Je advent a starosta Pepan má plné ruce práce s tím, aby s pomocí svého nového tajemníka Milouše včas nadělil občanům Kameňákova vánoční dárek. Tím má být skokanský můstek přímo na Řípu. Jenže Pepanovi jeho úžasný záměr komplikuje hned několik drobných problémků.. Starosta Pepan opravdu nemá klidné Vánoce. Kameňákov neproslaví, protože mu občanští aktivisté zhatili plán realizovat unikátní projekt sjezdovky s velkým skokanským můstkem na nedalekém Řípu. Nepomohla ani protekce pana prezidenta. Čím tedy na Vánoce překvapí občany Kameňákova? Zázraky se však dějí, zvláště přes Vánoce. Na místním trhu si otevře stánek největší celostátní celebrita, televizní věštkyně Růža. Součástí kameňákovského mumraje bude i vánoční večírek učitelek s pánským... striptýzem, pátrání po ztraceném Kohnovi, inovace Veselého domu a nalezený pes, kterému Franta Cloumal dá jmén o Chuck Norris. A učitelka Vlastička, která stále marně nadbíhá Pepanovi, se ve finále konečně dočká sblížení s milovaným starostou.",
           "category": "Komedie"
+        },
+        {
+          "start": "20261221220000 +0000",
+          "stop": "20261221230000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
         },
         {
           "start": "20261221220500 +0000",
