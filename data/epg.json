@@ -1,121 +1,9 @@
 {
-  "updatedAt": "2026-12-19T20:49:58.981242Z",
+  "updatedAt": "2026-12-20T03:25:42.262126Z",
   "channels": {
     "joj": {
       "name": "JOJ",
       "programmes": [
-        {
-          "start": "20261218230000 +0000",
-          "stop": "20261218233000 +0000",
-          "title": "Noviny TV JOJ",
-          "description": "",
-          "category": ""
-        },
-        {
-          "start": "20261218230500 +0000",
-          "stop": "20261219005500 +0000",
-          "title": "Ukolébavka",
-          "description": "Mladý muž žijící v Los Angeles se své bohaté newyorské rodině už dříve odcizil. Jednoho dne však dostane zprávu, že jeho nevyléčitelně nemocný otec si přeje, aby ho přišel navštívit, protože mu zbývá už jen 36 hodin života. Když souhlasí s návštěvou, ani netuší, jak velký rodinný konflikt tím spustí. Jonathan, který se své rodině už dávno odcizil, jednoho dne zjistí, že se jeho smrtelně nemocný otec rozhodl nechat v průběhu nadcházejících osmačtyřiceti hodin odpojit od přístrojů. Během této krátké doby se odehraje životní drama. Robert rozpoutá hru kdo s koho, aby získal zpět vše, o co jeho nemoc celou rodinu připravila. Rozvíří se debata kolem práv pacientů a také otázky, co to vlastně doopravdy znamená být svobodný. Jonathan se usmíří se svým otcem, znovu naváže kontakt se svou matkou,... sestrou i láskou a opět dokáže nalézt slova prostřednictvím dvou zcela nepravděpodobných katalyzáto rů - mladé pacientky, která je na svůj věk neobyčejně moudrá, a racionálně smýšlející zdravotní sestry. Příběh nahlížený prizmatem neochvějné radosti ze života odhalí nečekané a silné tajemství lásky, smíchu a odpuštění.",
-          "category": "Drama"
-        },
-        {
-          "start": "20261218230500 +0000",
-          "stop": "20261218231000 +0000",
-          "title": "Zabi nudu!",
-          "description": "",
-          "category": "Pro Děti"
-        },
-        {
-          "start": "20261218231000 +0000",
-          "stop": "20261218231500 +0000",
-          "title": "Zabi nudu!",
-          "description": "",
-          "category": "Pro Děti"
-        },
-        {
-          "start": "20261218231500 +0000",
-          "stop": "20261218232500 +0000",
-          "title": "Knihy od Stonožky",
-          "description": "Slovenská relácia (2022). Ponorte sa do sveta fantázie, nazrite na miesta, o ktorých ste ani nesnívali alebo sa naučte čosi nové s parádnymi knihami. Televízia Jojko vám prinesie tipy na pekné, užitočné či nové tituly. Deti sa zabavia a dospelí získajú cenné informácie o tom, ako čítať s deťmi a ako ich viesť k čítaniu. Knižka, to je kamoška.",
-          "category": ""
-        },
-        {
-          "start": "20261218232500 +0000",
-          "stop": "20261218234000 +0000",
-          "title": "Fidlivareška",
-          "description": "Mäsové guľôčky Kde bolo, tam bolo, za tromi horami jabĺk, za tromi vŕškami z tvarohu, kde sa mak lial a mlieko sypalo bola raz jedna vareška. Táto vareška mala čarovnú moc a každý, kto ju stretol, v okamihu vedel variť. Verte či neverte, Fidlikanti ju na svojich cestách stretli a ona ich naučila variť skvelé tradičné slovenské dobroty. Pozorne sledujte a naučte sa ich spolu s nimi. Dobru chuť, fidli-fidli. Slovenská hudobno-náučná relácia, 2021. (do 12 rokov).",
-          "category": ""
-        },
-        {
-          "start": "20261218233000 +0000",
-          "stop": "20261218234000 +0000",
-          "title": "Šport",
-          "description": "",
-          "category": ""
-        },
-        {
-          "start": "20261218233000 +0000",
-          "stop": "20261219003000 +0000",
-          "title": "Kráľovské záhrady",
-          "description": "S1 E1 — Hampton Court Palace\nObjevte fascinující historii, skrytá tajemství a nejkrásnější zákoutí královských zahrad paláce Hampton Court.",
-          "category": "Historický"
-        },
-        {
-          "start": "20261218233500 +0000",
-          "stop": "20261219003500 +0000",
-          "title": "Profesionáli",
-          "description": "S8 E7\nNedaleko policejní služebny postavili nový nevěstinec. Policisté Buček a Popelka to mají na starosti. Vůbec se jim to nelíbí a tak v domě neřesti vyšetřují nekalosti opravdu důkladně a zdržují se zde minimálně do pozdních nočních hodin. Pepe Gregor zatím chodí na služebnu přihlašovat mnoho svých nových sestřenic z Ukrajiny. Malér nastane, když si jedna z nich začne dělat zálusk na Frantu Popelku. Príslušníci policajnej jednotky kapitána Maroša Nagya majú problém. V ich meste sa rozmáhajú podvodníci, ktorí predávajú podozrivý tovar za vysoké ceny - šmejdi. Ukážkovým podvodníckym šmejdom je najmä Leoš Brblík, ktorý jednu z prezentácií usporiada aj v krčme Josého Dusíka. V prestrojení sa jej osobne zúčastnia Fero Fero Boborovský a Karol Hůka. Lenže namiesto toho, aby odhalili nekalé obchodné praktiky, sami sa stanú obeťami podvodu. Po odchode Skarlet nemá kto médiám poskytovať tlačové... správy a touto úlohou je poverený Miki Hric. O miesto hovorkyne sa však uchádza aj Skarletina mama, p ani Balážiková.",
-          "category": "Komedie"
-        },
-        {
-          "start": "20261218234000 +0000",
-          "stop": "20261218235000 +0000",
-          "title": "Najlepšie počasie",
-          "description": "",
-          "category": ""
-        },
-        {
-          "start": "20261218234000 +0000",
-          "stop": "20261219003000 +0000",
-          "title": "Kriminálka Kraj",
-          "description": "S1 E10 — Šance\nOspalost a mrzutá nálada budou Jana provázet celým případem úmrtí muže, který zemřel stejným způsobem, jako jeho otec. Nebo někdo spáchal totožný zločin, který se nedávno stal. Zuzana se nemůže dovolat Janovi. Když za ním osobně přijde uprostřed noci, zjistí o něm něco, co před ní dosud tajil. Ospalost a mrzutá nálada ho budou provázet během celého vyšetřování nového případu, ve kterém někdo buď zkopíroval minulý zločin, nebo syn neuvěřitelnou náhodou umřel úplně stejným způsobem jako před nedávnem jeho otec. Udělala policie při prvním vyšetřování chybu? Kriminalisté Zuzana Vicenová a Jano Tesár vyšetřují závažné zločiny na Záhorí. Přináší zajímavé případy, v nichž... závažné trestné činy sice páchají obyčejní lidé, ale na jejich realizaci či zahlazení stop vynaloží mimořádnou námahu. Dvojice vyšetřovatelů tak vždy stojí proti inteligentnímu pachateli. Kriminalisté Zuzana Vicenová a Jano Tesár přitom nejsou žádní superhrdinové, ale běžní lidé se svými osobními i pracovními problémy. Stejnými, jaké mají i oběti a pachatelé zločinů, které musí vypátrat a usvědčit. Zároveň nám dovolí nahlédnout i do soukromých životů hlavních hrdinů a jejich vztahů.",
-          "category": "Krimi"
-        },
-        {
-          "start": "20261218234000 +0000",
-          "stop": "20261218234500 +0000",
-          "title": "Naše prasiatko",
-          "description": "",
-          "category": "Animovaný"
-        },
-        {
-          "start": "20261218234000 +0000",
-          "stop": "20261219005000 +0000",
-          "title": "Hokej je na JOJke - Extra Shift",
-          "description": "Relácia o Tipsport lige Záznam športovo-publicistickej relácie Extra Shift.",
-          "category": ""
-        },
-        {
-          "start": "20261218234500 +0000",
-          "stop": "20261219000500 +0000",
-          "title": "Tani tani s Nely",
-          "description": "Slovenská náučno-zábavná relácia (2019). Roztancujte sa s nami v novej zábavnej relácii! Tanečníčka Nely vás naučí základné kroky rôznych tancov. Dozviete sa, ako bojovať s trémou, prečo je dôležitý pitný režim, čo všetko urobí vaše vystúpenie výnimočným, alebo aké sú rôzne národné tance. Zaspievajte si a zatancujte na veselé pesničky exkluzívne na TV JOJKO.",
-          "category": ""
-        },
-        {
-          "start": "20261218235000 +0000",
-          "stop": "20261219001500 +0000",
-          "title": "Krimi",
-          "description": "",
-          "category": ""
-        },
-        {
-          "start": "20261219000500 +0000",
-          "stop": "20261219001500 +0000",
-          "title": "Zabi nudu!",
-          "description": "",
-          "category": "Pro Děti"
-        },
         {
           "start": "20261219001000 +0000",
           "stop": "20261219021000 +0000",
@@ -12526,27 +12414,6 @@
       "name": "Markíza",
       "programmes": [
         {
-          "start": "20261218231500 +0000",
-          "stop": "20261218235500 +0000",
-          "title": "Kosti",
-          "description": "S4 E26 — Vražda v nočním klubu\nAgent Booth je po operaci v kómatu a zdá se mu sen. S doktorkou Brennanovou jsou manželé a vlastní noční klub, v němž dojde k vraždě muže. Všichni zaměstnanci jsou podezřelí, ale shodně tvrdí, že mrtvého neznají. Snaží se chránit Kůstku a Bootha, o kterých si myslí, že jsou do vraždy zapleteni. Doktorka Temperance Brennanová a agent Seeley Booth jsou manželé a vlastní noční klub Laboratoř. Zaměstnávají v něm celý tým Jeffersonova institutu. Angela Montenegrová pracuje jako hosteska, Lance Sweets jako barman, Colin Fisher je šéfkuchař, Zack Addy asistent, Vincent Nigel-Murray DJ a Wendell Bray portýr... Na toaletě klubu je nalezen zastřelený muž. V ráně se najdou vlákna něčeho, co ztlumilo výstřel. Vraždu přichází vyšetřovat detektiv Camille Saroyanová s parťákem Jaredem Boothem.... Všichni zaměstnanci klubu jsou podezřelí, ale všichni svorně tvrdí, že mrtvého muže neznají. Snaží se chránit Kůstku a Bootha, o kterých se domnívají, že jsou do vraždy zapleteni. Klub zastupuje advokátka Caroline Julianová. Policie se dozvídá, že se Booth pohádal s impresáriem Clarkem Edisonem, jehož vystoupení nechtěl pustit do klubu, protože Edison má vazby na gangy. Jeho bratr, Grayston Barasa, je vůdcem gangu. Městský radní Max Keenan je zase naštvaný, že nedostal odměnu za to, že v klubu povolil živé hraní. Perský realitní magnát Arastoo Vaziri má zájem o koupi klubu, z něhož chce udělat zlatý ráj. Na dobu vraždy však má alibi... DJ Vincent najde mezi svými věcmi vražednou zbraň. Zack na ní zanechá své otisky - a Camilla ho i s Vincentem zadrží. Autor známých detektivek Jack Hodgins prohlásí, že s mrtvým mluvil. Je přesvědčen, že to byl najatý zabiják a pistole patřila jemu. Muž je identifikován jako Dick Worstenback, bezpečnostní konzultant firmy pro likvidaci odpadů. Angela se přizná Kůstce, že Dickovi nakreslila plánek klubu a vyznačila na něm její kancelář. Kůstka s Boothem se dále dozvědí, že radní Keenan i Jared pracují pro Hrobníka. Díky tomu si uvědomí, že Dicka na Kůstku někdo poslal. Zack se Sweetsem se Kůstce přiznají, že v jejím kabátě našli otvor po kulce. Kabát spálili, protože si mysleli, že Booth Dickovi rozbil hlavu o zeď a Kůstka ho poté zastřelila. Kůstka však tvrdí, že byla ve své kanceláři, ale výstřel neslyšela. Pak odešla domů. Camille ji však podezírá z nevěry s Vazirim. Jared tvrdí Boothovi, že Kůstka Vazirimu často telefonovala a scházela se s ním.",
-          "category": "Krimi"
-        },
-        {
-          "start": "20261218231500 +0000",
-          "stop": "20261219001000 +0000",
-          "title": "Horná Dolná",
-          "description": "S13 E6\nČo všetko je potrebné, aby sa stihol úradný deadline? Súperivá nevraživosť medzi Hornou a Dolnou sa nezastaví pred ničím.",
-          "category": "Komedie"
-        },
-        {
-          "start": "20261218235500 +0000",
-          "stop": "20261219004000 +0000",
-          "title": "Vraždy v Kitzbühele",
-          "description": "S20 E4 — Perspektiven\nV kitzbühelském hotelu se koná antidiskriminační školení policejního oddílu, které vede Tobiasova matka Hanni Krallová. Jeden z členů jednotky Kurt Stubacher byl totiž kázeňsky trestán za \"použití nadměrné síly při úředním výkonu\". Vrhl se na muže černé pleti, který se mu zdál podezřelý a surově ho zmlátil. Teď byl ale Kurt nalezen ve svém pokoji mrtev. Patoložka Steffi zjistí, že ho někdo ve spánku udusil polštářem. V kitzbühelskom hoteli sa koná antidiskriminačné školenie policajného oddielu, ktoré vedie Tobiasova matka Hanni Krallová. Jeden z členov jednotky bol totiž disciplinárne trestaný za \"použitie nadmernej sily pri úradnom výkone\". Konkrétne: vrhol sa na muža čiernej pleti, ktorý postával pri metre a zdal sa mu podozrivý. Nebol to ale žiadny drogový díler, ale učiteľ angličtiny na medzinárodnej škole, ktorý na jeho výzvu nereagoval, pretože mal na ušiach slúchadlá. Kurt Stubacher na nič nečakal... a surovo ho zmlátil. Teraz bol ale Kurt nájdený vo svojej izbe mŕtvy. Patologička Steffi zistí, že ho niekto v spánku udusil vankúšom.",
-          "category": "Akční"
-        },
-        {
           "start": "20261219001000 +0000",
           "stop": "20261219014000 +0000",
           "title": "Aj múdry schybí",
@@ -12813,13 +12680,6 @@
           "category": "Komedie"
         },
         {
-          "start": "20261219150000 +0000",
-          "stop": "20261219160000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
-        },
-        {
           "start": "20261219151000 +0000",
           "stop": "20261219160000 +0000",
           "title": "Polícia Chicago",
@@ -12848,13 +12708,6 @@
           "category": "Akční"
         },
         {
-          "start": "20261219160000 +0000",
-          "stop": "20261219170000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
-        },
-        {
           "start": "20261219162000 +0000",
           "stop": "20261219172000 +0000",
           "title": "Horná Dolná",
@@ -12867,13 +12720,6 @@
           "title": "Polícia Chicago",
           "description": "S11 E4 — Escape\nTorres sa po návrate z dovolenky ujíma nebezpečného prípadu obchodovania s drogami, pri ktorom sa musí infiltrovať do zločineckého prostredia. Vyšetrovanie v utajení je plné napätia a rizika.",
           "category": "Akční"
-        },
-        {
-          "start": "20261219170000 +0000",
-          "stop": "20261219180000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
         },
         {
           "start": "20261219172000 +0000",
@@ -12911,13 +12757,6 @@
           "category": ""
         },
         {
-          "start": "20261219180000 +0000",
-          "stop": "20261219190000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
-        },
-        {
           "start": "20261219185500 +0000",
           "stop": "20261219195000 +0000",
           "title": "Bez stopy",
@@ -12936,13 +12775,6 @@
           "stop": "20261219191000 +0000",
           "title": "Počasie",
           "description": "Aktuálna predpoveď počasia na najbližšie dni.",
-          "category": ""
-        },
-        {
-          "start": "20261219190000 +0000",
-          "stop": "20261219200000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -13002,13 +12834,6 @@
           "category": "Krimi"
         },
         {
-          "start": "20261219200000 +0000",
-          "stop": "20261219210000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
-        },
-        {
           "start": "20261219201000 +0000",
           "stop": "20261219205000 +0000",
           "title": "Susedia",
@@ -13028,13 +12853,6 @@
           "title": "Špecialisti",
           "description": "S1 E226 — Sousedka\nMajitelka vietnamské restaurace je brutálně napadena a zemře. Specialisté se domnívají, že se stala obětí mafie, která vybírá výpalné, ale svědectví souseda je upře jiným směrem. Majiteľka vietnamskej reštaurácie Trán je brutálne napadnutá a zomrie. Špecialisti sa domnievajú, že sa stala obeťou mafie, ktorá vyberá výpalné. Svedectvo suseda však ukáže na násilníckeho Machara, ktorý v reštaurácii vyvolal konflikt s rasovým podtextom. Výpoveď ale nie je kompaktná a pri dôkladnejšom prešetrení dostáva trhliny. Sused si podľa všetkého prepadnutia vymyslel, zdá sa, že páchateľom je on sám. Vietnamská majiteľka Trán, sama vo finančných ťažkostiach, ho zrejme vydierala kvôli... jeho milenke, a preto sa rozhodol Trán odstrániť. Sused nakoniec prizná, že naozaj nič nevidel, pre padnutie sa však skutočne odohralo. Len ich namiesto neho videl niekto iný, kto sa však nechcel svedectvom kompromitovať.",
           "category": "Krimi"
-        },
-        {
-          "start": "20261219210000 +0000",
-          "stop": "20261219220000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
         },
         {
           "start": "20261219212000 +0000",
@@ -13063,13 +12881,6 @@
           "title": "Zmiznutí a zabití",
           "description": "",
           "category": "Dokument"
-        },
-        {
-          "start": "20261219220000 +0000",
-          "stop": "20261219230000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
         },
         {
           "start": "20261219225500 +0000",
@@ -14787,6 +14598,13 @@
           "category": "Komedie"
         },
         {
+          "start": "20261222150000 +0000",
+          "stop": "20261222160000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
+        },
+        {
           "start": "20261222160000 +0000",
           "stop": "20261222170000 +0000",
           "title": "Vraždy v Kitzbühele",
@@ -14805,6 +14623,13 @@
           "stop": "20261222162500 +0000",
           "title": "Prvé televízne noviny",
           "description": "Aktuálne a dynamické informácie z politickej a spoločensko-kultúrnej sféry z domova i zo zahraničia.",
+          "category": ""
+        },
+        {
+          "start": "20261222160000 +0000",
+          "stop": "20261222170000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14857,6 +14682,13 @@
           "category": "Akční"
         },
         {
+          "start": "20261222170000 +0000",
+          "stop": "20261222180000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
+        },
+        {
           "start": "20261222180000 +0000",
           "stop": "20261222185500 +0000",
           "title": "NCIS - Námorný vyšetrovací úrad",
@@ -14878,6 +14710,13 @@
           "category": ""
         },
         {
+          "start": "20261222180000 +0000",
+          "stop": "20261222190000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
+        },
+        {
           "start": "20261222185500 +0000",
           "stop": "20261222195000 +0000",
           "title": "NCIS - Námorný vyšetrovací úrad",
@@ -14896,6 +14735,13 @@
           "stop": "20261222191500 +0000",
           "title": "Počasie",
           "description": "Aktuálna predpoveď počasia na najbližšie dni.",
+          "category": ""
+        },
+        {
+          "start": "20261222190000 +0000",
+          "stop": "20261222200000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14941,6 +14787,13 @@
           "category": "Krimi"
         },
         {
+          "start": "20261222200000 +0000",
+          "stop": "20261222210000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
+        },
+        {
           "start": "20261222203500 +0000",
           "stop": "20261222220500 +0000",
           "title": "Partička",
@@ -14955,11 +14808,25 @@
           "category": "Krimi"
         },
         {
+          "start": "20261222210000 +0000",
+          "stop": "20261222220000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
+        },
+        {
           "start": "20261222215500 +0000",
           "stop": "20261223003500 +0000",
           "title": "Láska nebeská",
           "description": "Láska dostihne každého a většinou ve chvíli, kdy to nejméně čeká! V Londýně, pár týdnů před Štědrým dnem, začíná osm různých příběhů, jejichž protagonisté jsou více či méně spřízněni. Tyto londýnské životy se setkají, smísí a nakonec vše vyvrcholí na Štědrý večer poznáním, že láska je ve skutečnosti všude kolem nás i kolem těch, kteří o ní pochybují. Láska nebeská, nová romantická komedie ve stylu Čtyři svatby a jeden pohřeb, Notting Hill a Deník Bridget Jonesové, nás zavede do současného předvánočního Londýna, kde se odehraje příběh skládající se z mnoha nádherných milostných historek, někdy romantických, někdy smutných, někdy pošetilých. Žádná nepostrádá svůj osobitý humor. Všude, kam se podíváte, způsobuje láska chaos. Od nově jmenovaného ministerského předsedy, který se zamiluje 30 vteřin poté, co vejde do úřadu na Downing Street, až... po smolařského prodavače sendvičů, který nemá s dívkami ve Velké Británii prostě štěstí a raději pr oto odjíždí do Wisconsinu; od spisovatele, který dostal košem a vypaří se do jižní Francie utěšit své bolavé srdce, až po stárnoucí rockovou hvězdu, která se snaží o comeback za každou cenu; od nevěsty, které dělá starosti nejlepší přítel jejího muže, až po ženu, které dělá starosti její manžel; od chlapce, který se zakoukal do nejkrásnější dívky ve škole, až po jeho nevlastního otce, který se zakoukal do Claudie Schiffer. Tyto londýnské životy a lásky se setkají, smísí a nakonec vše vyvrcholí na štědrý večer s romantickými, dráždivými a komickými důsledky pro všechny zúčastněné.",
           "category": "Drama"
+        },
+        {
+          "start": "20261222220000 +0000",
+          "stop": "20261222230000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
         },
         {
           "start": "20261222220500 +0000",
