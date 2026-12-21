@@ -1,128 +1,9 @@
 {
-  "updatedAt": "2026-12-20T21:01:51.463424Z",
+  "updatedAt": "2026-12-21T03:45:13.633447Z",
   "channels": {
     "joj": {
       "name": "JOJ",
       "programmes": [
-        {
-          "start": "20261219230000 +0000",
-          "stop": "20261219233000 +0000",
-          "title": "Noviny TV JOJ",
-          "description": "",
-          "category": ""
-        },
-        {
-          "start": "20261219230000 +0000",
-          "stop": "20261220004500 +0000",
-          "title": "Miliardové výkupné",
-          "description": "Na odlehlém ostrově u skotského pobřeží jsou studenti nápravné školy pro nepřizpůsobivé děti z bohatých rodin nuceni rychle dospět a vzít věci do vlastních rukou poté, co je přepadne skupina únosců a zajme je jako rukojmí. Když po autonehodě dojde oběma jejich rodinám trpělivost, Kyle a Amy se ocitnou mezi ostatními rozmazlenými, nezvladatelnými syny a dcerami z miliardářských rodin ze všech koutů světa na odlehlém ostrově u skotského pobřeží, kam je jejich frustrovaní rodiče poslali na drsný kurz přežití. Zhýčkaní výrostci tak dostanou poslední příležitost dospět, vzdát se svého lehkomyslného života a konečně za něj přijmout odpovědnost - nebo riskovat, že budou vyděděni. Ostrov však zničehonic přepadne... skupina žoldáků, kteří zabijí učitele i hlídače a za propuštění privilegovaných studentů požadují nejvyšš í výkupné v historii - MILIARDU DOLARŮ. Když zajatci zjistí, že budou tak jako tak zabiti, jejich tvrdý výcvik jim skýtá jedinou naději, jak nad žoldáky vyzrát a zůstat naživu.",
-          "category": "Thriller"
-        },
-        {
-          "start": "20261219231000 +0000",
-          "stop": "20261219231500 +0000",
-          "title": "Zabi nudu!",
-          "description": "",
-          "category": "Pro Děti"
-        },
-        {
-          "start": "20261219231500 +0000",
-          "stop": "20261220000500 +0000",
-          "title": "Soudní síň - Nové případy",
-          "description": "Machr Soudní případy plné emocí, které jsou inspirovány skutečností (2017).",
-          "category": ""
-        },
-        {
-          "start": "20261219231500 +0000",
-          "stop": "20261219232000 +0000",
-          "title": "Zabi nudu!",
-          "description": "",
-          "category": "Pro Děti"
-        },
-        {
-          "start": "20261219232000 +0000",
-          "stop": "20261219232500 +0000",
-          "title": "Naše prasiatko",
-          "description": "",
-          "category": "Animovaný"
-        },
-        {
-          "start": "20261219232500 +0000",
-          "stop": "20261219233500 +0000",
-          "title": "Knihy od Stonožky",
-          "description": "Slovenská relácia (2026). Ponorte sa do sveta fantázie, nazrite na miesta, o ktorých ste ani nesnívali alebo sa naučte čosi nové s parádnymi knihami. Televízia Jojko vám prinesie tipy na pekné, užitočné či nové tituly. Deti sa zabavia a dospelí získajú cenné informácie o tom, ako čítať s deťmi a ako ich viesť k čítaniu. Knižka, to je kamoška.",
-          "category": ""
-        },
-        {
-          "start": "20261219233000 +0000",
-          "stop": "20261219234000 +0000",
-          "title": "Šport",
-          "description": "",
-          "category": ""
-        },
-        {
-          "start": "20261219233500 +0000",
-          "stop": "20261219234000 +0000",
-          "title": "Kikirikí",
-          "description": "S1 E1\nKohoutek a slepička se staly nerozlučnými kamarády. Mají se velmi rádi, v noci spí vedle sebe na bidýlku a přes den spolu gazdují na dvoře. Kohoutek neustále něco vymýšlí, je nespokojený a slepička s ním všechno trpělivě řeší. Každý příběh v sobě ukrývá ponaučení, jak se stát lepším a neubližovat lidem, kteří nás mají rádi.",
-          "category": "Animovaný"
-        },
-        {
-          "start": "20261219234000 +0000",
-          "stop": "20261219235000 +0000",
-          "title": "Najlepšie počasie",
-          "description": "",
-          "category": ""
-        },
-        {
-          "start": "20261219234000 +0000",
-          "stop": "20261220004000 +0000",
-          "title": "Katastrofy v priamom prenose",
-          "description": "S2 E7 — Kolize\nS neustálým rozvojem letecké, pozemní a námořní dopravy se složitá dopravní síť stále více zahušťuje a pravděpodobnost nehod narůstá. I když k těmto událostem nedochází často, vždy nás dokáží šokovat a připomínají nám, že život se může změnit v jediném okamžiku. Byla na vině technická závada, extrémní povětrnostní podmínky, lidský faktor nebo jen nešťastná souhra okolností? Sledujte deset nejtragičtějších a nejdramatičtějších kolizí v nedávné minulosti.",
-          "category": "Dokument"
-        },
-        {
-          "start": "20261219234000 +0000",
-          "stop": "20261219235000 +0000",
-          "title": "Kikirikí",
-          "description": "",
-          "category": "Animovaný"
-        },
-        {
-          "start": "20261219235000 +0000",
-          "stop": "20261220001500 +0000",
-          "title": "Krimi",
-          "description": "",
-          "category": ""
-        },
-        {
-          "start": "20261219235000 +0000",
-          "stop": "20261220005000 +0000",
-          "title": "Profesionáli",
-          "description": "S3 E2 — Sára a sexismus\nNa policejní stanici přichází Šaňova milenka Sára, aby udělala průzkum na téma \"Sexismus ve státní správě\". Hospodský Miňo rozprodává erotické pomůcky.",
-          "category": "Komedie"
-        },
-        {
-          "start": "20261219235000 +0000",
-          "stop": "20261220000000 +0000",
-          "title": "Sníček",
-          "description": "Slovenská náučno-zábavná relácia (2016). Hugo deťom splní každý sen! Vždy v noci snové víly prinášajú deťom sny. Hugo sa však cez deň nudí a zmyslí si, že Luciu a Damiána navštívi aj cez deň. Nevie sa však v našom svete správať, a tak ho deti učia, ako byť vychovaný. On im za to vysvetlí a ukáže, ako fungujú najznámejšie hodiny na svete Big Ben, či ako žijú rôzne zvieratá. Vezme ich do džungle, pod morskú hladinu, do vesmíru, a tiež do svojho snového sveta, kde je možné naozaj všetko. Deti si s Hugom zaspievajú, zatancujú a naučia... sa vždy niečo nové.",
-          "category": ""
-        },
-        {
-          "start": "20261220000000 +0000",
-          "stop": "20261220022000 +0000",
-          "title": "Kým si so mnou",
-          "description": "Film vychází ze života současného amerického zpěváka a skladatele křesťanské hudby Jeremy Campa a jeho první manželky Melissy, které diagnostikovali rakovinu krátce předtím než uzavřeli manželství. V září 1999 odjíždí Jeremy Camp z Indiany na Calvary Chapel College v Murrietě v Kalifornii. V noci po příjezdu jde na koncert kanadské křesťanské skupiny Kry a seznámí se se zpěvákem Jean-Lucem LaJoie. Oba se rychle spřátelí. Po koncertě se Jeremy setkává s Melissou Henningovou, spolužačkou z jeho školy a přítelkyní Jean-Luca. Jeremy s Melissou si padnou do oka a svým citům nedokážou zabránit. To způsobí mezi mladými muži roztržku. Melissa ale nechce zklamat Jeana-Luca. Jeremy se vrací na... vánoční prázdniny za rodinou do Indiany. Několik dní po Vánocích mu zatelefonuje Jean-Luc, že Meliss a je nemocná, a žádá Jeremyho, aby se vrátil do Kalifornie. Bude to pro všechny těžká zkouška.",
-          "category": "Biografický"
-        },
-        {
-          "start": "20261220000000 +0000",
-          "stop": "20261220001500 +0000",
-          "title": "Sníček",
-          "description": "Slovenská náučno-zábavná relácia (2016). Hugo deťom splní každý sen! Vždy v noci snové víly prinášajú deťom sny. Hugo sa však cez deň nudí a zmyslí si, že Luciu a Damiána navštívi aj cez deň. Nevie sa však v našom svete správať, a tak ho deti učia, ako byť vychovaný. On im za to vysvetlí a ukáže, ako fungujú najznámejšie hodiny na svete Big Ben, či ako žijú rôzne zvieratá. Vezme ich do džungle, pod morskú hladinu, do vesmíru, a tiež do svojho snového sveta, kde je možné naozaj všetko. Deti si s Hugom zaspievajú, zatancujú a naučia... sa vždy niečo nové.",
-          "category": ""
-        },
         {
           "start": "20261220000500 +0000",
           "stop": "20261220010500 +0000",
@@ -12477,27 +12358,6 @@
       "name": "Markíza",
       "programmes": [
         {
-          "start": "20261219230500 +0000",
-          "stop": "20261219235000 +0000",
-          "title": "Rodinné prípady",
-          "description": "Sekta Skutočné príbehy ľudí, ktorým sa život vymkol z rúk. Sekta: Šesťdesiatnička Alica sa stala vdovou len pred časom. Žije sama, jediný syn Peter kvôli práci býva s rodinou vo vzdialenom meste. Keďže sa často s matkou nevídajú, Alica si začala hľadať nových známych. Bývalá kolegyňa Vierka ju pozvala do centra, v ktorom aj začala tráviť svoj voľný čas..",
-          "category": ""
-        },
-        {
-          "start": "20261219233500 +0000",
-          "stop": "20261220001500 +0000",
-          "title": "Polícia Chicago",
-          "description": "S11 E4 — Escape\nTorres sa po návrate z dovolenky ujíma nebezpečného prípadu obchodovania s drogami, pri ktorom sa musí infiltrovať do zločineckého prostredia. Vyšetrovanie v utajení je plné napätia a rizika.",
-          "category": "Akční"
-        },
-        {
-          "start": "20261219235000 +0000",
-          "stop": "20261220003500 +0000",
-          "title": "Rodinné prípady",
-          "description": "Tajná známosť Skutočné príbehy ľudí, ktorým sa život vymkol z rúk. Tajná známosť: Karol je úspešným podnikateľom, ktorý vždy dokázal rodinu zabezpečiť. Je mu však ľúto, že jeho dospelé deti Klaudia a Roman nemajú k práci podobný postoj. Naopak ich laxný prístup mánegatívny vplyv na hospodárenie firmy. Karol sa preto rozhodne riešiť situáciu zásadným spôsobom..",
-          "category": ""
-        },
-        {
           "start": "20261220001000 +0000",
           "stop": "20261220015000 +0000",
           "title": "Nezastaviteľná",
@@ -12743,13 +12603,6 @@
           "category": "Komedie"
         },
         {
-          "start": "20261220150000 +0000",
-          "stop": "20261220160000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
-        },
-        {
           "start": "20261220150500 +0000",
           "stop": "20261220160500 +0000",
           "title": "Horná Dolná",
@@ -12778,13 +12631,6 @@
           "category": "Akční"
         },
         {
-          "start": "20261220160000 +0000",
-          "stop": "20261220170000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
-        },
-        {
           "start": "20261220160500 +0000",
           "stop": "20261220170500 +0000",
           "title": "Horná Dolná",
@@ -12797,13 +12643,6 @@
           "title": "Polícia Chicago",
           "description": "S11 E6 — Survival\nTím kriminálnej rozviedky spojí sily so zástupkyňou štátneho zástupcu Chapmanovou, aby vyšetrili prípad únosu tínedžera. Prípad sa osobne dotkne Voighta, ktorý je odhodlaný urobiť všetko pre to, aby sa obeť dočkala spravodlivosti.",
           "category": "Akční"
-        },
-        {
-          "start": "20261220170000 +0000",
-          "stop": "20261220180000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
         },
         {
           "start": "20261220170500 +0000",
@@ -12834,13 +12673,6 @@
           "category": ""
         },
         {
-          "start": "20261220180000 +0000",
-          "stop": "20261220190000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
-        },
-        {
           "start": "20261220185500 +0000",
           "stop": "20261220195000 +0000",
           "title": "Bez stopy",
@@ -12859,13 +12691,6 @@
           "stop": "20261220191500 +0000",
           "title": "Počasie",
           "description": "Aktuálna predpoveď počasia na najbližšie dni.",
-          "category": ""
-        },
-        {
-          "start": "20261220190000 +0000",
-          "stop": "20261220200000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -12911,13 +12736,6 @@
           "category": "Krimi"
         },
         {
-          "start": "20261220200000 +0000",
-          "stop": "20261220210000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
-        },
-        {
           "start": "20261220201000 +0000",
           "stop": "20261220205000 +0000",
           "title": "Kuchyňa",
@@ -12939,13 +12757,6 @@
           "category": "Krimi"
         },
         {
-          "start": "20261220210000 +0000",
-          "stop": "20261220220000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
-        },
-        {
           "start": "20261220213000 +0000",
           "stop": "20261220224000 +0000",
           "title": "Partička",
@@ -12958,13 +12769,6 @@
           "title": "Zmiznutí a zabití",
           "description": "",
           "category": "Dokument"
-        },
-        {
-          "start": "20261220220000 +0000",
-          "stop": "20261220230000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
         },
         {
           "start": "20261220221500 +0000",
@@ -14724,6 +14528,13 @@
           "category": "Komedie"
         },
         {
+          "start": "20261223150000 +0000",
+          "stop": "20261223160000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
+        },
+        {
           "start": "20261223151000 +0000",
           "stop": "20261223160000 +0000",
           "title": "Kosti",
@@ -14752,6 +14563,13 @@
           "category": "Pohádka"
         },
         {
+          "start": "20261223160000 +0000",
+          "stop": "20261223170000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
+        },
+        {
           "start": "20261223170000 +0000",
           "stop": "20261223180000 +0000",
           "title": "Vraždy v Kitzbühele",
@@ -14763,6 +14581,13 @@
           "stop": "20261223180000 +0000",
           "title": "Aj múdry schybí - Silvester 2003",
           "description": "",
+          "category": ""
+        },
+        {
+          "start": "20261223170000 +0000",
+          "stop": "20261223180000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14787,6 +14612,13 @@
           "category": ""
         },
         {
+          "start": "20261223180000 +0000",
+          "stop": "20261223190000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
+        },
+        {
           "start": "20261223185500 +0000",
           "stop": "20261223195000 +0000",
           "title": "NCIS - Námorný vyšetrovací úrad",
@@ -14805,6 +14637,13 @@
           "stop": "20261223191500 +0000",
           "title": "Počasie",
           "description": "",
+          "category": ""
+        },
+        {
+          "start": "20261223190000 +0000",
+          "stop": "20261223200000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14850,6 +14689,20 @@
           "category": "Krimi"
         },
         {
+          "start": "20261223200000 +0000",
+          "stop": "20261223210000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
+        },
+        {
+          "start": "20261223210000 +0000",
+          "stop": "20261223220000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
+        },
+        {
           "start": "20261223213000 +0000",
           "stop": "20261223233500 +0000",
           "title": "Špindl",
@@ -14868,6 +14721,13 @@
           "stop": "20261223225500 +0000",
           "title": "Vianočný koncert hviezd - Slovensko bez bariér",
           "description": "",
+          "category": ""
+        },
+        {
+          "start": "20261223220000 +0000",
+          "stop": "20261223230000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
