@@ -1,149 +1,9 @@
 {
-  "updatedAt": "2026-12-21T14:04:28.331146Z",
+  "updatedAt": "2026-12-21T23:59:11.103396Z",
   "channels": {
     "joj": {
       "name": "JOJ",
       "programmes": [
-        {
-          "start": "20261220230000 +0000",
-          "stop": "20261220233000 +0000",
-          "title": "Noviny TV JOJ",
-          "description": "",
-          "category": ""
-        },
-        {
-          "start": "20261220230000 +0000",
-          "stop": "20261221003000 +0000",
-          "title": "Stopa vraha",
-          "description": "Dan Lawson, detektiv z Chicaga, přijíždí do Skotska asistovat místnímu vyšetřovateli Boydovi s případem sériového vraha, jež připomíná Lawsonův nevyřešený případ. Chicagský detektiv Dan Lawson cestuje do Skotska, aby spolupracoval se skotským detektivem Glenem Boydem. Objevil se totiž sadistický sériový vrah, jehož zločiny se shodují s nevyřešeným případem, který Lawson vyšetřoval před pěti lety. Jak chytit toto geniální monstrum? Strašlivý vzorec vrahova jednání je stejný. Teď už jen najít způsob jak ho zastavit dříve, než si vyžádá svou další oběť.",
-          "category": "Akční"
-        },
-        {
-          "start": "20261220230000 +0000",
-          "stop": "20261220234500 +0000",
-          "title": "Robert Fitzgerald Kennedy: Stratený americký prezident",
-          "description": "",
-          "category": "Biografický"
-        },
-        {
-          "start": "20261220231000 +0000",
-          "stop": "20261220235000 +0000",
-          "title": "Soudní síň - cz",
-          "description": "Sex za práci Soudní případy plné emocí, které jsou inspirovány skutečností (2016).",
-          "category": ""
-        },
-        {
-          "start": "20261220231000 +0000",
-          "stop": "20261220231500 +0000",
-          "title": "Naše prasiatko",
-          "description": "",
-          "category": "Animovaný"
-        },
-        {
-          "start": "20261220231500 +0000",
-          "stop": "20261220232000 +0000",
-          "title": "Zabi nudu!",
-          "description": "",
-          "category": "Pro Děti"
-        },
-        {
-          "start": "20261220232000 +0000",
-          "stop": "20261220232500 +0000",
-          "title": "Zabi nudu!",
-          "description": "",
-          "category": "Pro Děti"
-        },
-        {
-          "start": "20261220232500 +0000",
-          "stop": "20261220233500 +0000",
-          "title": "Knihy od Stonožky",
-          "description": "Slovenská relácia (2026). Ponorte sa do sveta fantázie, nazrite na miesta, o ktorých ste ani nesnívali alebo sa naučte čosi nové s parádnymi knihami. Televízia Jojko vám prinesie tipy na pekné, užitočné či nové tituly. Deti sa zabavia a dospelí získajú cenné informácie o tom, ako čítať s deťmi a ako ich viesť k čítaniu. Knižka, to je kamoška.",
-          "category": ""
-        },
-        {
-          "start": "20261220233000 +0000",
-          "stop": "20261220234000 +0000",
-          "title": "Šport",
-          "description": "",
-          "category": ""
-        },
-        {
-          "start": "20261220233000 +0000",
-          "stop": "20261221013000 +0000",
-          "title": "Cesta za snom",
-          "description": "Když si věříš, dáš gól i naslepo. Manchester roku 1984. Jedenáctiletý Georgie je mimořádně nadaný fotbalista, který však díky menší trestní činnosti často končí v problémech. Když se pokusí ukrást Siru Mattovi Busbymu (postava založená na skutečném manažeru Manchester United) peněženku, Busby si jej najde a zjistí, že Georgie disponuje ohromným talentem. Rozhodne se, že bude Georgieho i jeho skupinu kamarádů trénovat a připraví je na soutěž Manchester Junior Cup. Velká soutěž se blíží a Georgie se musí snažit vybalancovat... povinnosti ve škole s jeho láskou pro fotbal, naučit se být sám sebou a nezklamat ani svou rodinu ani kamarády.",
-          "category": "Drama"
-        },
-        {
-          "start": "20261220233500 +0000",
-          "stop": "20261220234000 +0000",
-          "title": "Kikirikí",
-          "description": "",
-          "category": "Animovaný"
-        },
-        {
-          "start": "20261220234000 +0000",
-          "stop": "20261220235000 +0000",
-          "title": "Najlepšie počasie",
-          "description": "",
-          "category": ""
-        },
-        {
-          "start": "20261220234000 +0000",
-          "stop": "20261220235000 +0000",
-          "title": "Kikirikí",
-          "description": "",
-          "category": "Animovaný"
-        },
-        {
-          "start": "20261220234500 +0000",
-          "stop": "20261221003500 +0000",
-          "title": "Hitlerovo zlato",
-          "description": "S1 E3 — Válečný obchod\nS pomocí velkých korporací se Hitlerovi podařilo podrobit si téměř polovinu celé Evropy. Ve jménu nacistické válečné mašinérie byly zotročeny a zabity miliony lidí. Neutrální země nejenže před drancováním zavíraly oči, ale dokonce se staly spolupachateli válečných zločinů. Tento zisk za sebou zanechal nesmazatelnou krvavou stopu.",
-          "category": "Dokument"
-        },
-        {
-          "start": "20261220235000 +0000",
-          "stop": "20261221001500 +0000",
-          "title": "Krimi",
-          "description": "",
-          "category": ""
-        },
-        {
-          "start": "20261220235000 +0000",
-          "stop": "20261221003000 +0000",
-          "title": "Soudní síň - cz",
-          "description": "Veterinář Soudní případy plné emocí, které jsou inspirovány skutečností (2016).",
-          "category": ""
-        },
-        {
-          "start": "20261220235000 +0000",
-          "stop": "20261221000000 +0000",
-          "title": "Sníček",
-          "description": "Slovenská náučno-zábavná relácia (2016). Hugo deťom splní každý sen! Vždy v noci snové víly prinášajú deťom sny. Hugo sa však cez deň nudí a zmyslí si, že Luciu a Damiána navštívi aj cez deň. Nevie sa však v našom svete správať, a tak ho deti učia, ako byť vychovaný. On im za to vysvetlí a ukáže, ako fungujú najznámejšie hodiny na svete Big Ben, či ako žijú rôzne zvieratá. Vezme ich do džungle, pod morskú hladinu, do vesmíru, a tiež do svojho snového sveta, kde je možné naozaj všetko. Deti si s Hugom zaspievajú, zatancujú a naučia... sa vždy niečo nové.",
-          "category": ""
-        },
-        {
-          "start": "20261220235500 +0000",
-          "stop": "20261221005000 +0000",
-          "title": "Noviny TV JOJ",
-          "description": "",
-          "category": ""
-        },
-        {
-          "start": "20261220235500 +0000",
-          "stop": "20261221021000 +0000",
-          "title": "Volejbal CEV Liga Majstrov ženy",
-          "description": "Eczacibasi Istanbul - Scandicci Záznam zápasu volejbalovej CEV Ligy majstrov.",
-          "category": ""
-        },
-        {
-          "start": "20261221000000 +0000",
-          "stop": "20261221001500 +0000",
-          "title": "Sníček",
-          "description": "Slovenská náučno-zábavná relácia (2016). Hugo deťom splní každý sen! Vždy v noci snové víly prinášajú deťom sny. Hugo sa však cez deň nudí a zmyslí si, že Luciu a Damiána navštívi aj cez deň. Nevie sa však v našom svete správať, a tak ho deti učia, ako byť vychovaný. On im za to vysvetlí a ukáže, ako fungujú najznámejšie hodiny na svete Big Ben, či ako žijú rôzne zvieratá. Vezme ich do džungle, pod morskú hladinu, do vesmíru, a tiež do svojho snového sveta, kde je možné naozaj všetko. Deti si s Hugom zaspievajú, zatancujú a naučia... sa vždy niečo nové.",
-          "category": ""
-        },
         {
           "start": "20261221001500 +0000",
           "stop": "20261221004000 +0000",
@@ -12442,27 +12302,6 @@
       "name": "Markíza",
       "programmes": [
         {
-          "start": "20261220230000 +0000",
-          "stop": "20261220234000 +0000",
-          "title": "Polícia Chicago",
-          "description": "S11 E5 — Split Second\nSéria lúpežných prepadnutí klenotníctiev otrasie Atwaterovou sebadôverou, a tak hľadá podporu u niekoho, od koho by to najmenej čakal.",
-          "category": "Akční"
-        },
-        {
-          "start": "20261220232500 +0000",
-          "stop": "20261221024500 +0000",
-          "title": "Modré z neba",
-          "description": "Séria neobyčajných príbehov, ktoré chytia za srdce.. TV Markíza plní divákom ich túžby. Účinkujú obyčajní ľudia, ktorí by radi splnili svoj sen alebo sen niekoho iného. Divákov chytia za srdce príbehy, v ktorých nechýbajú slzy šťastia zo splnenia sna z lásky k najbližším, naplnenie túžby formou poďakovania, či stretnutie so známymi osobnosťami. Do plnenia snov sú zapojení aj členovia rodín, priatelia, blízki. Reláciu moderuje Vilo Rozboril.",
-          "category": ""
-        },
-        {
-          "start": "20261220234000 +0000",
-          "stop": "20261221001500 +0000",
-          "title": "Polícia Chicago",
-          "description": "S11 E6 — Survival\nTím kriminálnej rozviedky spojí sily so zástupkyňou štátneho zástupcu Chapmanovou, aby vyšetrili prípad únosu tínedžera. Prípad sa osobne dotkne Voighta, ktorý je odhodlaný urobiť všetko pre to, aby sa obeť dočkala spravodlivosti.",
-          "category": "Akční"
-        },
-        {
           "start": "20261221001500 +0000",
           "stop": "20261221010500 +0000",
           "title": "Špecialisti",
@@ -12575,13 +12414,6 @@
           "category": "Akční"
         },
         {
-          "start": "20261221070000 +0000",
-          "stop": "20261221080000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
-        },
-        {
           "start": "20261221072000 +0000",
           "stop": "20261221082000 +0000",
           "title": "Vraždy v Kitzbühele",
@@ -12617,25 +12449,11 @@
           "category": ""
         },
         {
-          "start": "20261221080000 +0000",
-          "stop": "20261221090000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
-        },
-        {
           "start": "20261221082000 +0000",
           "stop": "20261221092500 +0000",
           "title": "Slečna Holmesová",
           "description": "S1 E5 — -20 degrés\nMladá majsterka výroby zmrzliny Jiyoung je nájdená mŕtva, zamrznutá v mraziarni továrne, kde pracovala. Kým Chris sa zameriava na jej napäté pracovné vzťahy, Charlie sa snaží zistiť, kto vlastne Jiyoung bola. Postupne odhalí, že miesto činu pripomína improvizovanú kryoterapiu, ktorá sa zmenila na smrteľnú pascu. Vyšetrovanie privedie políciu k zisteniu, že Jiyoung mala mimomanželský pomer s Vincentom, riaditeľom továrne a práve on sa pre Chrisa stáva hlavným podozrivým. Charlie, ktorá sa... medzitým odcudzila Samymu po ich návrate z Londýna, stráca pôdu pod nohami a nedokáže Chrisa presvedčiť o Vincentovej nevine. Musí nájsť v sebe silu, aby prípad dotiahla do konca a zároveň napravila svoj vzťah so Samym. Spolu prídu v poslednej chvíli, aby zabránili ďalšej tragédii.",
           "category": "Mysteriozní"
-        },
-        {
-          "start": "20261221090000 +0000",
-          "stop": "20261221100000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
         },
         {
           "start": "20261221090500 +0000",
@@ -12657,13 +12475,6 @@
           "title": "Slečna Holmesová",
           "description": "S1 E6 — Le dernier probl?me\nGeorge leží v kóme po pokuse o vraždu. Celé oddelenie sa zmobilizuje, aby podporilo Charlie a vypátralo páchateľa. Kým Chris sleduje stopu nepodareného vlámania, komisár Billon sa snaží Charlie od prípadu odtiahnuť.",
           "category": "Mysteriozní"
-        },
-        {
-          "start": "20261221100000 +0000",
-          "stop": "20261221110000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
         },
         {
           "start": "20261221100500 +0000",
@@ -12701,13 +12512,6 @@
           "category": ""
         },
         {
-          "start": "20261221110000 +0000",
-          "stop": "20261221120000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
-        },
-        {
           "start": "20261221113000 +0000",
           "stop": "20261221124500 +0000",
           "title": "Policajné prípady",
@@ -12729,13 +12533,6 @@
           "category": "Akční"
         },
         {
-          "start": "20261221120000 +0000",
-          "stop": "20261221130000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
-        },
-        {
           "start": "20261221124500 +0000",
           "stop": "20261221140500 +0000",
           "title": "V mene zákona",
@@ -12748,20 +12545,6 @@
           "title": "Kučeravá Sue",
           "description": "Tulák a příležitostný podvodník Bill Dancer přijíždí do Chicaga se svojí devítiletou společnicí Sue. Za pomoci starého triku, když předstírá, že je sražen autem, se mu podaří vymámit z vyděšené řidičky Frey Ellisonové večeři. Po noci strávené v noclehárně se oba tuláci znovu setkávají s Grey, která tentokrát Billa srazí doopravdy. Mladá žena, která pracuje jako úspěšná advokátka, pozve Billa i jeho kudrnatou partnerku k sobě. Má pocit, že by se především o Sue měla postarat, i když se kvůli... tomu pohádá se svým upjatým přítelem Walkerem. Opatří oběma nové šaty a přinutí Billa, aby si sehnal práci. Walker, který vycítí vzrůstající náklonnost mezi Grey a Billem, se postará, aby se Bill, který se zcela nerozloučil se svojí podvodnickou minulostí, dostal do vězení. Sue skončí v dětském domově. Walker však podcenil Greyinu odhodlanost a probouzejí se city. Mladá advokátka dosáhne toho, že Sue je svěřena do její péče a ani Bill ve vězení dlouho nepobude .. Sentimentální rodinná komedie o tom, jak nečekané setkání změní život dvou tuláků a jedné úspěšné advokátky. Úsměvný a notně dojímavý příběh se odehrává v Chicagu, kam přijíždí tulák Bill Dancer s devítiletou holčičkou, které říká Kudrnatá Sue. Poté, co jsou vyhozeni z nóbl restaurace, přesvědčí Bill dívenku, aby ho praštila klackem a pak úspěšně předstírá, že ho srazilo auto, které řídila úspěšná mladá advokátka Grey Ellisonová. Vystrašená žena, která právě pracuje na... rozvodu vlivného politika Arnolda, je vezme na jídlo do blízkého podniku. Podivná dvojice jí nejde z hlav y a když Billa další den nešťastnou náhodou opravdu srazí, odveze oba do svého přepychového bytu. V noci se pohádá se svým milencem Walterem a později také s Billem, když zjistí, že dívka neumí číst. Vyjde najevo, že Bill není dívčin otec. Žil s její matkou a když zemřela, začal se o Sue starat. Právnička se začne s dívkou sbližovat a tráví hezké chvíle také s Billem, který si našel práci na stavbě. Po příjemném večeru, který si nenechají pokazit ani urážkami samolibého Waltera, se Grey a Bill poprvé políbí. Walter však zatelefonuje úřadům, po jejichž zásahu skončí Bill ve vězení a Sue v dětském domově. Grey dosáhne propuštění Billa na kauci a od politika Arnolda získá výměnou za kompromitující materiály slib, že Sue bude svěřena do její péče. Dívenka Grey prozradí, že Bill teď asi odejde, protože jen chtěl, aby o ni bylo postaráno, a to už se stalo. Obě spěchají domů, kde na ně čeká dopis od Billa.",
           "category": "Drama"
-        },
-        {
-          "start": "20261221130000 +0000",
-          "stop": "20261221140000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
-        },
-        {
-          "start": "20261221140000 +0000",
-          "stop": "20261221150000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
         },
         {
           "start": "20261221140500 +0000",
@@ -12782,13 +12565,6 @@
           "stop": "20261221160000 +0000",
           "title": "Rodinné prípady",
           "description": "Sesterské cesty Skutočné príbehy ľudí, ktorým sa život vymkol z rúk. Sesterské cesty: Klára a Bea sú sestry. Dvadsaťročná Klára je usilovnou študentkou, ktorá vrátane sestry rada všetkých komanduje. Keď dostane príležitosť rýchleho zárobku v pochybnom biznise, úplne tomu prepadne. O rok mladšia Bea sa vždy snažila Kláru dobehnúť, no nešlo jej to, pretože je povahovo iná. Situácia sa však začne obracať - Kláru vyhadzujú zo školy a Bea si naopak začne budovať kariéru..",
-          "category": ""
-        },
-        {
-          "start": "20261221150000 +0000",
-          "stop": "20261221160000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -12817,13 +12593,6 @@
           "stop": "20261221162500 +0000",
           "title": "Prvé televízne noviny",
           "description": "Aktuálne a dynamické informácie z politickej a spoločensko-kultúrnej sféry z domova i zo zahraničia.",
-          "category": ""
-        },
-        {
-          "start": "20261221160000 +0000",
-          "stop": "20261221170000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -12876,13 +12645,6 @@
           "category": "Akční"
         },
         {
-          "start": "20261221170000 +0000",
-          "stop": "20261221180000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
-        },
-        {
           "start": "20261221180000 +0000",
           "stop": "20261221185500 +0000",
           "title": "NCIS - Námorný vyšetrovací úrad",
@@ -12904,13 +12666,6 @@
           "category": ""
         },
         {
-          "start": "20261221180000 +0000",
-          "stop": "20261221190000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
-        },
-        {
           "start": "20261221185500 +0000",
           "stop": "20261221195000 +0000",
           "title": "NCIS - Námorný vyšetrovací úrad",
@@ -12929,13 +12684,6 @@
           "stop": "20261221191500 +0000",
           "title": "Počasie",
           "description": "Aktuálna predpoveď počasia na najbližšie dni.",
-          "category": ""
-        },
-        {
-          "start": "20261221190000 +0000",
-          "stop": "20261221200000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -12981,25 +12729,11 @@
           "category": "Krimi"
         },
         {
-          "start": "20261221200000 +0000",
-          "stop": "20261221210000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
-        },
-        {
           "start": "20261221210000 +0000",
           "stop": "20261221220500 +0000",
           "title": "Vraždy v Karibiku",
           "description": "S5 E2 — La Lézarde\nPatricka Dantina, známeho majiteľa reštaurácie, nájdu zavraždeného v jeho podniku. Mélissu prekvapí, keď na mieste činu stretne Man Doucelette, jednu z najlepších priateliek svojej starej mamy. Vyšetrovanie privedie Mélissu a Gaëlle k prípadu obťažovania, z ktorého bol Patrick v minulosti obvinený. Situácia sa však skomplikuje, keď sa Man Doucelette a ďalšia kuchárka nečakane priznajú k jeho vražde.",
           "category": "Krimi"
-        },
-        {
-          "start": "20261221210000 +0000",
-          "stop": "20261221220000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
         },
         {
           "start": "20261221210500 +0000",
@@ -13014,13 +12748,6 @@
           "title": "Vianočný Kameňák",
           "description": "Je advent a starosta Pepan má plné ruce práce s tím, aby s pomocí svého nového tajemníka Milouše včas nadělil občanům Kameňákova vánoční dárek. Tím má být skokanský můstek přímo na Řípu. Jenže Pepanovi jeho úžasný záměr komplikuje hned několik drobných problémků.. Starosta Pepan opravdu nemá klidné Vánoce. Kameňákov neproslaví, protože mu občanští aktivisté zhatili plán realizovat unikátní projekt sjezdovky s velkým skokanským můstkem na nedalekém Řípu. Nepomohla ani protekce pana prezidenta. Čím tedy na Vánoce překvapí občany Kameňákova? Zázraky se však dějí, zvláště přes Vánoce. Na místním trhu si otevře stánek největší celostátní celebrita, televizní věštkyně Růža. Součástí kameňákovského mumraje bude i vánoční večírek učitelek s pánským... striptýzem, pátrání po ztraceném Kohnovi, inovace Veselého domu a nalezený pes, kterému Franta Cloumal dá jmén o Chuck Norris. A učitelka Vlastička, která stále marně nadbíhá Pepanovi, se ve finále konečně dočká sblížení s milovaným starostou.",
           "category": "Komedie"
-        },
-        {
-          "start": "20261221220000 +0000",
-          "stop": "20261221230000 +0000",
-          "title": "No Data",
-          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
-          "category": ""
         },
         {
           "start": "20261221220500 +0000",
@@ -14577,6 +14304,13 @@
           "category": "Animovaný"
         },
         {
+          "start": "20261224070000 +0000",
+          "stop": "20261224080000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
+        },
+        {
           "start": "20261224070500 +0000",
           "stop": "20261224083500 +0000",
           "title": "Vraždy v raji: Vianočná pohľadnica",
@@ -14598,6 +14332,13 @@
           "category": "Komedie"
         },
         {
+          "start": "20261224080000 +0000",
+          "stop": "20261224090000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
+        },
+        {
           "start": "20261224080500 +0000",
           "stop": "20261224084000 +0000",
           "title": "Susedia",
@@ -14617,6 +14358,13 @@
           "title": "Susedia",
           "description": "S9 E19\nZuzana má problém, drobné poškodenie cudzieho auta na parkovisku pred domom. Aj Milka má problém: s Gergejom si rozdelili náklady, ale energie a voda čo mal na starosti ostali nezaplatené. Prosí Františka, aby sa porozprával s Lászlóom a vyriešili to. Zuzana sa však \"naštartuje\" a ide to riešiť ona. Aj Ildi má problém, na parkovisku jej niekto oškrel auto. László sa chystá, že odhalí páchateľa. Keď príde Zuzana s Milkinou sťažnosťou, Ildi preberá iniciatívu a ide vysvetliť Milke, že je to... nedorozumenie. Radšej by sa ona mala o Gergeja viac starať a najlepšie by bolo, keby počali spoločné d ieťa. Inak si bude Andrejka stále brúsiť zuby na svojho bývalého frajera. Andrejkin nový priateľ, doktor Vojtíšek, nie je žiadna záruka. Andrejka však potrebuje poradiť. Spozorovala náznaky, že Bobík, ju chce požiadať o ruku. Všetci sú opatrní a radia jej vyčkať. Len Ildikó ju chce okamžite presvedčiť, aby povedala áno! Lászlóa a Františka na lesnej správe prekvapí aj doktor, ktorý hľadá radu v rovnakej veci. Bude László proti vlastnému presvedčeniu tlačiť Andrejku a Bobíka do zásnub? Dozvie sa Ildikó, kto jej oškrel auto? Ako to dopadne, ak požiada Bobík Andrejku naozaj o ruku? A prečo sa u Františka koná ďalšie stretnutie o 3 dni neskôr.",
           "category": "Komedie"
+        },
+        {
+          "start": "20261224090000 +0000",
+          "stop": "20261224100000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
         },
         {
           "start": "20261224091500 +0000",
@@ -14675,6 +14423,13 @@
           "category": "Akční"
         },
         {
+          "start": "20261224100000 +0000",
+          "stop": "20261224110000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
+        },
+        {
           "start": "20261224104000 +0000",
           "stop": "20261224112500 +0000",
           "title": "NCIS - Námorný vyšetrovací úrad",
@@ -14686,6 +14441,13 @@
           "stop": "20261224114500 +0000",
           "title": "Rodinné prípady",
           "description": "Núdzový východ Skutočné príbehy ľudí, ktorým sa život vymkol z rúk. Núdzový východ: Ivana je slobodná matka, ktorá sa stará o šesťročného syna. Pracuje v miestnej krčme a z jej príjmu a maminho invalidného dôchodku žijú všetci vrátane brata. Ten však peniaze zväčša prepije alebo prehrá na automatoch. Ivana hľadá cestu ako z tohto kolotoča vystúpiť..",
+          "category": ""
+        },
+        {
+          "start": "20261224110000 +0000",
+          "stop": "20261224120000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
           "category": ""
         },
         {
@@ -14710,6 +14472,13 @@
           "category": ""
         },
         {
+          "start": "20261224120000 +0000",
+          "stop": "20261224130000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
+        },
+        {
           "start": "20261224121000 +0000",
           "stop": "20261224130000 +0000",
           "title": "Policajné prípady",
@@ -14731,6 +14500,13 @@
           "category": "Krimi"
         },
         {
+          "start": "20261224130000 +0000",
+          "stop": "20261224140000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
+        },
+        {
           "start": "20261224133000 +0000",
           "stop": "20261224152500 +0000",
           "title": "Pyšná princezna",
@@ -14745,11 +14521,25 @@
           "category": ""
         },
         {
+          "start": "20261224140000 +0000",
+          "stop": "20261224150000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
+        },
+        {
           "start": "20261224143000 +0000",
           "stop": "20261224151500 +0000",
           "title": "Kosti",
           "description": "S5 E3 — Zázračné dítě\nBooth s Brennanovou vyšetřují vraždu hudebního génia. Booth a Brennanová jsou povoláni k případu nálezu lidských ostatků v blízkosti kolejiště. Kosti patří Levi Yoderovi - členovi Amišské komunity, který zmizel 2 měsíce před svou Rumspringa. Brennanová a Booth zjistí, že Levi byl zázračným pianistou a že jeho výjimečný talent mohl vést až k jeho smrti. A mezitím se Cam pokouší zvládat stres z rodičovství a Booth jí pomáhá její nevlastní dceru Michelle zvládat.",
           "category": "Komedie"
+        },
+        {
+          "start": "20261224150000 +0000",
+          "stop": "20261224160000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
         },
         {
           "start": "20261224151500 +0000",
@@ -14801,11 +14591,25 @@
           "category": "Akční"
         },
         {
+          "start": "20261224160000 +0000",
+          "stop": "20261224170000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
+        },
+        {
           "start": "20261224162500 +0000",
           "stop": "20261224170500 +0000",
           "title": "Susedia",
           "description": "S1 E15 — Dárečky\nPredvianočný zhon zastihol aj našich Susedov. Zuzana mala síce úspešný pracovný mesiac, ale zarobené peniaze sa u nej dlho nezdržia. Všetky totiž investuje do spievajúcich-tlieskajúcich vencov, o ktoré nemá nikto záujem. František chce prekvapiť, a tak kúpi zimnú dovolenku, no vo finančnej tiesni si ju nemôžu dovoliť a storno je privysoké. František upadá do depresie, Zuza sa snaží zúfalo vyžehliť situáciu. László a Ildikó sa zase hádajú na tému, ktorá svokra bude s nimi... tráviť Vianoce. Najlepšou manželskou poradkyňou sa ukáže opäť Marta. Z finančnej krízy pomôžu Františkovi a Zuze susedia, ktorých Lázsló nahovorí na kúpu vencov. Vánoce jsou za dveřmi a Ildikó s Lászlóm řeší problém, nedomluvil se, kdo pozve svoji matku, a pozvali ji oba. Na pomoc přichází Marta, která se pokusí spor rozsoudit. Ve vedlejším bytě František řeší docela jiný problém, Zuzce jako dárek objednal zájezd do Alp, jenže ona mezitím koupila nové zboží a Stromokocúrovci jsou teď na mizině. Vše zajde až tak daleko, že František uvažuje o rozvodu.",
           "category": "Komedie"
+        },
+        {
+          "start": "20261224170000 +0000",
+          "stop": "20261224180000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
         },
         {
           "start": "20261224170500 +0000",
@@ -14843,6 +14647,13 @@
           "category": "Akční"
         },
         {
+          "start": "20261224180000 +0000",
+          "stop": "20261224190000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
+        },
+        {
           "start": "20261224182000 +0000",
           "stop": "20261224185500 +0000",
           "title": "Susedia",
@@ -14871,11 +14682,25 @@
           "category": "Pohádka"
         },
         {
+          "start": "20261224190000 +0000",
+          "stop": "20261224200000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
+        },
+        {
           "start": "20261224194000 +0000",
           "stop": "20261224212000 +0000",
           "title": "Vraždy v raji: Duch minulých Vianoc",
           "description": "Kriminální drama, jehož hlavním hrdinou je detektiv Londýnské Metropolitní policie, Richard Poole. Ten je vyslán na fiktivní ostrov Saint-Marie v Karibiku, kde má vyšetřit násilnou smrt bývalého kolegy. Po rozlousknutí případu pak samozřejmě zůstává a připojuje se k místní policejní jednotce, aby jim pomáhal v boji proti zločinu. Britsko-francouzský seriál Smrt v ráji, natočený pro BBC a France Télévisions, se odehrává na fiktivním karibském ostrově Saint-Marie, sluncem zalitém tropickém ráji s bujnou vegetací, obklopeném blankytným oceánem. Jak už ale název napovídá, ani takovému místu se nevyhýbá zločin. A jelikož ostrov spadá pod britskou správu, jednoho dne je sem nedobrovolně převelen detektiv inspektor Richard Poole z Londýnské metropolitní policie, aby vypomohl místnímu policejnímu sboru. Cyklus detektivních... příběhů, vycházející z premisy přesazení typicky anglicky akurátního a upjatého policejního inspektor a z deštivého Londýna na karibský ostrov s řekněme poněkud uvolněnějším přístupem k životu, je důstojným pokračováním britské tradice svérázných vyšetřovatelů v linii Hercula Poirota či slečny Marplové. Vedle jednotlivých případů, řešených dedukční metodou, představují hlavní atrakci seriálu postavy, jejich vývoj a vzájemná interakce, to vše podávané s řádnou dávkou suchého anglického humoru a francouzského šarmu. V roli inspektora Poolea exceluje Ben Miller, jemuž v roli seržantky Camille Bordeyové sekunduje francouzská herečka Sara Martinsová. Laxního policistu Dwayna Myerse ztvárnil Danny John-Jules, patrně nejznámější coby Kocour z Červeného trpaslíka. Seriál, dosud čítající dvě osmidílné řady, si v Británii získal značnou diváckou oblibu a v únoru letošního roku byl avizován vznik třetí řady.",
           "category": "Krimi"
+        },
+        {
+          "start": "20261224200000 +0000",
+          "stop": "20261224210000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
         },
         {
           "start": "20261224204500 +0000",
@@ -14892,11 +14717,25 @@
           "category": "Komedie"
         },
         {
+          "start": "20261224210000 +0000",
+          "stop": "20261224220000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
+        },
+        {
           "start": "20261224212000 +0000",
           "stop": "20261224221000 +0000",
           "title": "Kosti",
           "description": "S5 E4 — Nebezpečné předměstí\nBěhem slavnosti na předměstí se našly lidské ostatky. V sousedství plném špinavé politiky a tajných skandálů má motiv na vraždu téměř každý. Proto agent Booth, Dr. Brennanová a Dr. Sweets musí prověřit celý zástup podezřelých. Brennanová a Booth vyšetřují nález ostatků během oslavy v příměstské čtvrti. Místní politikaření a tajné skandály dávají každému obyvateli městečka motiv k vraždě, což komplikuje Brennanové, Boothovi a Sweetsovi cestu k nalezení viníka. Mezitím stážista Arastoo prozradí více o své minulosti a Boothův syn Parker se svému tátovi snaží najít přítelkyni.",
           "category": "Komedie"
+        },
+        {
+          "start": "20261224220000 +0000",
+          "stop": "20261224230000 +0000",
+          "title": "No Data",
+          "description": "No program data available for this channel. Source overview and current data: https://iptv-epg.org",
+          "category": ""
         },
         {
           "start": "20261224221000 +0000",
