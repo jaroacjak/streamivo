@@ -1,128 +1,9 @@
 {
-  "updatedAt": "2026-12-23T22:30:50.683853Z",
+  "updatedAt": "2026-12-24T04:41:32.408783Z",
   "channels": {
     "joj": {
       "name": "JOJ",
       "programmes": [
-        {
-          "start": "20261222230000 +0000",
-          "stop": "20261222233000 +0000",
-          "title": "Noviny TV JOJ",
-          "description": "",
-          "category": ""
-        },
-        {
-          "start": "20261222230500 +0000",
-          "stop": "20261222231000 +0000",
-          "title": "Zabi nudu!",
-          "description": "",
-          "category": "Pro Děti"
-        },
-        {
-          "start": "20261222231000 +0000",
-          "stop": "20261222231500 +0000",
-          "title": "Zabi nudu!",
-          "description": "",
-          "category": "Pro Děti"
-        },
-        {
-          "start": "20261222231500 +0000",
-          "stop": "20261222232500 +0000",
-          "title": "Knihy od Stonožky",
-          "description": "Slovenská relácia (2022). Ponorte sa do sveta fantázie, nazrite na miesta, o ktorých ste ani nesnívali alebo sa naučte čosi nové s parádnymi knihami. Televízia Jojko vám prinesie tipy na pekné, užitočné či nové tituly. Deti sa zabavia a dospelí získajú cenné informácie o tom, ako čítať s deťmi a ako ich viesť k čítaniu. Knižka, to je kamoška.",
-          "category": ""
-        },
-        {
-          "start": "20261222232500 +0000",
-          "stop": "20261222234500 +0000",
-          "title": "Fidlivareška",
-          "description": "Šošovicové polievky Kde bolo, tam bolo, za tromi horami jabĺk, za tromi vŕškami z tvarohu, kde sa mak lial a mlieko sypalo bola raz jedna vareška. Táto vareška mala čarovnú moc a každý, kto ju stretol, v okamihu vedel variť. Verte či neverte, Fidlikanti ju na svojich cestách stretli a ona ich naučila variť skvelé tradičné slovenské dobroty. Pozorne sledujte a naučte sa ich spolu s nimi. Dobru chuť, fidli-fidli. Slovenská hudobno-náučná relácia, 2021. (do 12 rokov).",
-          "category": ""
-        },
-        {
-          "start": "20261222233000 +0000",
-          "stop": "20261222235500 +0000",
-          "title": "Krimi",
-          "description": "",
-          "category": ""
-        },
-        {
-          "start": "20261222233000 +0000",
-          "stop": "20261223001500 +0000",
-          "title": "Doktor z hor",
-          "description": "",
-          "category": "Drama"
-        },
-        {
-          "start": "20261222233500 +0000",
-          "stop": "20261223002500 +0000",
-          "title": "Vojna vo Vietname",
-          "description": "S1 E1 — Vietnam and the War\nZástupný konflikt dvou světových mocností, USA a SSSR. Tisíce vojenských i civilních obětí na obou stranách, obrovské množství zničených životů a zdevastované země. Sledujte průběh války ve Vietnamu a jejích společensko-kulturních dopadů z pohledu historiků, novinářů a vojáků, přímých účastníků první války, která se vysílala v televizi.",
-          "category": "Dokument"
-        },
-        {
-          "start": "20261222234000 +0000",
-          "stop": "20261223003500 +0000",
-          "title": "Kutyil s.r.o.",
-          "description": "S3 E15 — Vánoce\nCelý rok sa Lacko pripravoval na chvíľu, kedy si vlastnoručne odpíli jedličku, ktorú pestuje na svojej záhrade. Je špeciálna, pretože rastie aj so stojanom. Takže ju stačí už len odpíliť a položiť do obývačky. Lajos a Tünde Gyönyörüovi bydlí spolu s dospívající 17-letou dcerou Emese ve svém domku ve vesničce Velký Šúr nedaleko Bratislavy. Tünde je žena v domácnosti, která neumí vařit, a Lajosovi skončila slibná kariéra showmana v televizním programu pro kutily s názvem Kutyil s.r.o. Pro dobré rady chodí Lajos k sousedovi, katolickému knězi na důchodu Petrovi Kohoutkovi. Klidnou hladinu stojatých vod malé vesničky však řádně rozvlní nová obyvatelka, snobská bratislavská dáma Anabela.",
-          "category": "Komedie"
-        },
-        {
-          "start": "20261222234500 +0000",
-          "stop": "20261223015500 +0000",
-          "title": "Vianoce sú zrušené",
-          "description": "Když Emmin otec a její spolužačka ze střední školy spolu začnou chodit, Emma se rozhodne, že je rozdělí. Jsou to dva roky, co Emma ztratila mámu, a stále to bolí. Cítí povinnost postarat se o svého otce Jacka, a když přichází domů, aby s ním strávila prázdniny, dozví se neuvěřitelně skličující zprávu, že její otec chodí s její spolužačkou Brandy. Emma je tímto odhalením přinejmenším zděšena, ale Brandy se ze všech sil snaží, aby to mezi nimi bylo přátelské. Navzdory úsilí Brandy a Jacka to Emma nedokáže přijmout. Rozhodne se, že se pokusí ty dva rozdělit ještě před Vánocemi. S neochotnou podporou své nejlepší kamarádky Charlyne a barmana Joshe... (Michael Naizu) se Emma pokusí uskutečnit několik relativně jednoduchých plánů, jak Brandy a jejího otce ro zdělit. Ať se ale snaží sebevíc, zdá se, že ti dva jsou odhodlaní to snést, i když je situace napjatá.",
-          "category": "Komedie"
-        },
-        {
-          "start": "20261222234500 +0000",
-          "stop": "20261223000000 +0000",
-          "title": "Tani tani s Nely",
-          "description": "Slovenská náučno-zábavná relácia (2019). Roztancujte sa s nami v novej zábavnej relácii! Tanečníčka Nely vás naučí základné kroky rôznych tancov. Dozviete sa, ako bojovať s trémou, prečo je dôležitý pitný režim, čo všetko urobí vaše vystúpenie výnimočným, alebo aké sú rôzne národné tance. Zaspievajte si a zatancujte na veselé pesničky exkluzívne na TV JOJKO.",
-          "category": ""
-        },
-        {
-          "start": "20261222235500 +0000",
-          "stop": "20261223004500 +0000",
-          "title": "Analýzy 24",
-          "description": "Diskusná relácia JOJ 24 o najzásadnejších spoločenských a politických témach dňa.",
-          "category": ""
-        },
-        {
-          "start": "20261222235500 +0000",
-          "stop": "20261223013000 +0000",
-          "title": "Volejbal - ME 2026 ženy",
-          "description": "Štvrťfinále: Srbsko - Grécko Záznam štvrťfinálového volejbalového zápasu Majstrovstiev Európy žien.",
-          "category": ""
-        },
-        {
-          "start": "20261223000000 +0000",
-          "stop": "20261223000500 +0000",
-          "title": "Medzi nami zvieratkami",
-          "description": "",
-          "category": "Animovaný"
-        },
-        {
-          "start": "20261223000500 +0000",
-          "stop": "20261223014000 +0000",
-          "title": "Dej si pohov, mladej",
-          "description": "Když byl Milann Rousseau malý kluk, přišel při automobilové nehodě o oba rodiče a vyrostl v dětském domově. Měl štěstí aspoň v tom, že tam mezi dalšími sirotky našel opravdového přítele. Ten se o něj staral tehdy a pečuje o něj ještě teď o 20 let později. Zatímco ale Sami vystudoval a stal se advokátem, Milann ani nedokončil 9. třídu a akorát celé dny pije pivo a jí chipsy a hraje na playstationu v jejich společném bytě. Pouze jednou jedinkrát zaplatil Samimu svoji část nájmu, ale naneštěstí... bez zaměstnání prachy sehnal pouze u místního lichváře. Milann Rousseau je třicátník a celý jeho život je problém. Jako kluk přišel o oba rodiče, vyrůstal v dětském domově a lásku nepoznal. Má jediného přítele Samiho, taky sirotka, který o něj pečuje ještě po dvaceti letech. Ten vystudoval a stal se advokátem, Milann nemá dokončenou ani základnou školu a celé dny jenom sedí a hraje videohry. Po incidentu v posledním zaměstnání je odsouzen na 300 dnů veřejnoprospěšných prací v domově důchodců. Zpočátku je to peklo. Nesnáší staré lidi a oni mu zas... dělají na oplátku naschvály. Po jedné události se nad ním slituje a ujme se ho skupinka osmdesátníků , které vede bývalý šampion v boxu. Každý z nich mu odevzdá svou životní zkušenost. Milann zase zjišťuje, že v tomhle zařízení využívají osamělost a zranitelnost svých klientů, aby je okrádali. A tak chce zorganizovat velký útěk.",
-          "category": "Komedie"
-        },
-        {
-          "start": "20261223000500 +0000",
-          "stop": "20261223001000 +0000",
-          "title": "Zabi nudu!",
-          "description": "",
-          "category": "Pro Děti"
-        },
-        {
-          "start": "20261223001000 +0000",
-          "stop": "20261223002000 +0000",
-          "title": "Zabi nudu!",
-          "description": "",
-          "category": "Pro Děti"
-        },
         {
           "start": "20261223001500 +0000",
           "stop": "20261223011000 +0000",
@@ -12413,27 +12294,6 @@
     "markiza": {
       "name": "Markíza",
       "programmes": [
-        {
-          "start": "20261222230000 +0000",
-          "stop": "20261223003500 +0000",
-          "title": "Aj múdry schybí",
-          "description": "Zábavná relácia s Elenou Vacvalovou a Oliverom Andrásym. Úctyhodných jedenásť rokov nezabudnuteľná moderátorská dvojica Elena Vacvalová a Oliver Andrásy moderovala divácky veľmi obľúbenú televíznu šou Aj múdry schybí, ktorá zábavným spôsobom sondovala znalosti slovenského národa v rôznych oblastiach.\\n\\nRelácia, ktorá sa nakrúcala v bratislavskom, dnes už neexistujúcom Divadle West, odkrývala smiešno-smutnú nevedomosť ľudí, ktorých pôvabná reportérka či šarmantný reportér náhodne oslovili na ulici a kládli im v podstate veľmi jednoduché otázky,... občas striedané nejakým tým chytákom. Elena a Oliver potom spolu so svojimi hosťami sledovali zostrih tých najzábavnejších, najzaujímavejších a najneuveriteľnejších odpovedí - a samozrejme ich nemenej vtipným spôsobom komentovali.",
-          "category": ""
-        },
-        {
-          "start": "20261222231500 +0000",
-          "stop": "20261223000000 +0000",
-          "title": "Kosti",
-          "description": "S5 E2 — Cennost v kufru\nBooth s Brennanovou vyšetřují vraždu tajného agenta. Brennanová a Booth vyšetřují nález těla muže, který byl zavržděn kvůli něčemu, co převážel ve svém kufříku. Prvotní důkazy zavedou tým k domněnce, že za vším stojí tajná služba a jejich teorii podpoří i nález zkapalněného těla agenta CIA v kufru auta. Když Booth s Brennanovou vyslýchají asistenta ředitele CIA, začnou pochybovat o jeho loajalitě vůči Spojeným státům americkým. Mezitím poslední kniha Brennanové slaví velký úspěch - i finanční, což poslouží jako záminka k neshodám s... Boothem. Kromě toho stážista Wendell Bray přijde o své stipendium a tým musí hledat alternativní zdroj jeho financování, aby si ho mohli udržet.",
-          "category": "Komedie"
-        },
-        {
-          "start": "20261223000000 +0000",
-          "stop": "20261223004000 +0000",
-          "title": "Vraždy v Kitzbühele",
-          "description": "S19 E13 — Opuštěný\nStředoškolští studenti Dani, Ronja, Joe a Niko obchodují v Kitzbühelu s pervitinem a svou drogovou laboratoř si zřídili ve zchátralé budově bývalého hotelu Alpenhof. A tam během jedné z jejich drogových seancí dojde k neštěstí. Lukasovi někdo pošle z mobilu fotku mrtvého Daniho ležícího na zádech pod schodištěm - anonymně, ze zašifrované IP adresy. Stredoškolskí študenti Dani, Ronja, Joe a Niko obchodujú v Kitzbühele s pervitínom a svoje drogové laboratórium si zriadili v schátranej budove bývalého hotela Alpenhof. A tam počas jednej z ich drogových seansí dôjde k nešťastiu. Lukasovi niekto pošle z mobilu fotku mŕtveho Daniho ležiaceho na chrbte pod schodiskom - anonymne, zo zašifrovanej IP adresy. Lukas s Ninou sa vydajú do školy, hovoria s Joom a Ronjou, ale veľa sa toho nedozvedia. Ronja im povie, že sa deň predtým s Danim rozišla.... Grófkin dom bol vykradnutý a grófka objaví svoje odcudzené rodinné poklady na internete, na portáli WillKaufen. Hannes s ňou spolupracuje, objedná si ponúkanú komodu a muž menom Otto Ranalter mu ju skutočne promptne dovezie a predá za 600 euro. Grófka s Hannesom ho potom sledujú do Alpenhofu. Hannes tajne vnikne dovnútra a nájde tam sklad ukradnutých vecí. Nič netušiaci Ranalter ho ale pri odchode zamkne a Hannes volá o pomoc Nine. Nina za ním pošle Kroisiho, ten Hannesa vyslobodí a pri odchode v budove objaví zdrogovaného Joea. Slučka okolo drogovej partičky sa uťahuje a v Alpenhofe je nájdená Daniho mŕtvola ukrytá v debne.",
-          "category": "Akční"
-        },
         {
           "start": "20261223003500 +0000",
           "stop": "20261223022000 +0000",
